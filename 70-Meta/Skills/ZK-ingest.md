@@ -90,11 +90,12 @@ Seiten aus `_raw/` (falls vorhanden) in den Zettelkasten überführen. Jede Date
 
 ---
 
-## Batch-Planung (große Ordner)
+## Sequentieller Ablauf (Eine nach der anderen)
 
-**Nur anwenden**, wenn `10-Raw/Waiting_For_Ingestion/` **mehr als 10 Dateien** enthält. Bei ≤10 Dateien: sequentiell verarbeiten.
-
-Bei >10 Dateien: Dateien in Stapel zu je 8–12 gruppieren und als **parallele Subagenten** abarbeiten. Jeder Subagent erhält seine Dateiliste und führt die Schritte 1–7 aus. Nach allen Subagenten: `cross-linker`-Lauf über die neu erzeugten Seiten.
+Alle Quelldateien müssen **nacheinander (sequentiell), d.h. eine nach der anderen**, ingestiert werden.
+- Niemals mehrere Dateien gleichzeitig, in Stapeln oder parallel (z. B. über parallele Subagenten) verarbeiten.
+- Für jede Datei müssen die Schritte 1–7 komplett durchgeführt, die Buchführung aktualisiert und die Datei verschoben werden, bevor die nächste Datei begonnen wird.
+- Dies verhindert Kontext-Überlauf, schützt vor Inkonsistenzen in der Buchführung und erlaubt eine präzise Überwachung.
 
 ---
 
@@ -306,9 +307,9 @@ NotebookLM dient als Denkpartner: Der Nutzer diskutiert ein Thema mit NotebookLM
 ### Zitierregeln für ai-chat-Quellen
 
 - **Standard**: Der ai-chat-Output selbst wird per Q-Refs belegt (`[[10-Raw/datei (Quelle).md#Überschrift|Qn]]`). **Voraussetzung:** Der Output ist mit `## Überschriften` strukturiert, sodass Q-Refs exakt auf eine bestimmte Stelle verweisen können. Ist die Rohdatei reiner Fließtext ohne Überschriften, wird als Fallback der dateiweite Q-Link verwendet, und in der Literature Note wird die ungefähre Position vermerkt (z.B. `(Abs. 3)` oder `(Zeile 5–7)`).
-- **Wenn NotebookLM externe Quellen zitiert**: NotebookLM setzt im Fließtext `($"..."`)-Marker, z.B. `($"Wikipedia-Artikel Trilobiten"`). Bei Quellen mit Link: `($"[Titel](url)")`. Die KI erkennt diese Marker an der Zeichenfolge **`($"`** (nicht am `$`-Zeichen allein, um Fehltreffer bei z.B. Geldbeträgen zu vermeiden) und konvertiert sie beim Ingest in Obsidian-Fußnoten:
-  - `($"Beschreibung")` → `[^1]: Beschreibung`
-  - `($"[Titel](url)")` → `[^1]: [Titel](url)`
+- **Wenn NotebookLM externe Quellen zitiert**: NotebookLM setzt im Fließtext Zitier-Marker `($"..."`)- oder `(&"..."`)-Marker (das Vorzeichen ist im Setup-Prompt konfigurierbar; Stand 2026-08-17: `&`, ältere Ausgaben enthalten `$`). Beispiele: `($"Wikipedia-Artikel Trilobiten"`), `(&"Wikipedia-Artikel Trilobiten"`). Bei Quellen mit Link: `($"[Titel](url)")` bzw. `(&"[Titel](url)")`. Die KI erkennt diese Marker an der Zeichenfolge **`($"` bzw. `(&"`** (nicht am `$`-/`&`-Zeichen allein, um Fehltreffer bei z.B. Geldbeträgen oder HTML-Entitäten zu vermeiden) und konvertiert sie beim Ingest in Obsidian-Fußnoten. **Hinweis:** Rohdateien können beide Marker-Varianten mischen (z.B. wenn NotebookLM teils aus älteren Sessions übernommen hat) — beide werden gleich behandelt:
+  - `($"Beschreibung")` / `(&"Beschreibung")` → `[^1]: Beschreibung`
+  - `($"[Titel](url)")` / `(&"[Titel](url)")` → `[^1]: [Titel](url)`
   - Die Fußnoten werden am Ende der jeweiligen Notiz gesammelt.
 - **Alias-Wikilinks im ai-chat-Output**: Enthält der NotebookLM-Output Alias-Wikilinks `[[Dateiname|Anzeigetext]]` auf bestehende Vault-Notizen (Konvention aus `Vault-Fulltext.md`), werden diese beim Ingest validiert: Existiert die referenzierte Datei, bleibt der Link — mit dem Anzeigetext als grammatikalisch angepasstem Fließtext (`[[...|Anzeigetext]]`). Existiert die Datei nicht, wird der Link aufgelöst: Der Anzeigetext bleibt als Klartext im Fließtext stehen (No-Broken-Links-Regel). Der Anzeigetext ist verbindlich, da nur er den Satz semantisch und grammatikalisch korrekt hält.
 
@@ -325,7 +326,7 @@ Vor dem Verschieben der Quelldatei nach `10-Raw/` (Schritt 6) muss folgende Chec
 - [ ] **Q-Anker vorhanden**: Jede KI-erzeugte Aussage (auch Synthesen, Analogien, Schlussfolgerungen in eigenen Worten) in Literature, Narrative und Permanent Notes hat einen (Q)- bzw. (V)-Anker.
 - [ ] **Q-Nummern eindeutig**: In jeder Datei ist jede Q-Nummer genau einer Rohquelle zugeordnet. Wird eine bestehende Note mit einer neuen Quelle ergänzt, prüfen: Welche Q-Nummern sind bereits belegt? Die neue Quelle erhält die nächste freie Nummer (Q2, Q3, …).
 - [ ] **Keine Broken Links**: Alle `[[Wikilinks]]` verweisen auf existierende Dateien. Besonders auf umbenannte Rohdateien achten (Kollisions-Suffix `(Quelle)`, `(NotebookLM 2)` etc.).
-- [ ] **Fußnoten gesammelt**: Bei ai-chat-Quellen sind alle `($"...")`-Marker in Obsidian-Fußnoten konvertiert und am Ende der Literature Note gesammelt.
+- [ ] **Fußnoten gesammelt**: Bei ai-chat-Quellen sind alle `($"..."`)- bzw. `(&"..."`)-Marker in Obsidian-Fußnoten konvertiert und am Ende der Literature Note gesammelt.
 - [ ] **Überschriften-Anker korrekt**: Verwendet die Rohdatei Überschriften, zeigen alle Q-Links mit `#Überschrift`-Anker auf die richtige Stelle. Bei reinem Fließtext: Literature Note enthält Positionsvermerk (Absatz- oder Zeilennummer).
 - [ ] **Summary gesetzt**: Jede neue/aktualisierte Seite hat ein `summary:`-Feld (1–2 Sätze, ≤200 Zeichen).
 - [ ] **Provenance geschätzt**: `provenance:`-Block mit groben Anteilen (extracted/inferred/ambiguous) ist auf neuen und substanziell aktualisierten Seiten vorhanden.

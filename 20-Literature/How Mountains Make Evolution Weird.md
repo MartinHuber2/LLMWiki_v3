@@ -4,8 +4,6 @@ tags:
 - geowissenschaften/palaeontologie
 - biowissenschaften/evolutionsbiologie
 - biowissenschaften/mammalogie
-links:
-  related: ["[[How Brawn Led to Brains]]", type: related_to}'"]
 source-type: video
 source-ref: https://www.youtube.com/watch?v=C6koLzdSves
 author: PBS Eons

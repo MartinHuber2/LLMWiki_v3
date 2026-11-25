@@ -1,4 +1,4 @@
-﻿---
+---
 type: literature
 tags:
   - Paläontologie

@@ -1,11 +1,14 @@
 ---
 title: Vault-Index
-updated: 2026-08-15
+updated: 2026-08-25
 ---
 
 # Vault-Index
 
-## 20-Literature (Literature Notes)
+## 20-Literature
+- [[20-Literature/Alpen (Froitzheim).md|Alpen (Froitzheim)]] ? Vorlesungsskript von N. Froitzheim zur Geologie, Tethys-Ozeanen und Deckenstruktur der Alpen.
+- [[20-Literature/Kultur- und Naturf?hrer Ennstal (In Flussrichtung).md|Kultur- und Naturf?hrer Ennstal (In Flussrichtung)]] ? Interdisziplin?res Kultur- und Naturregister des Ennstals von Radstadt bis Lauriacum/Enns.
+- [[20-Literature/Episode 8 - Die Enns als dynamisches ?kosystem ? Feuchtgebiete und modernes Flussraummanagement.md|Episode 8 - Die Enns als dynamisches ?kosystem ? Feuchtgebiete und modernes Flussraummanagement]] ? Achte Folge der Ennstal-Podcast-Reihe: Flussraummanagement, P?rgschachen Moor und St?rungs?kologie. (Literature Notes)
 
 | Datei | Typ | Beschreibung |
 |---|---|---|
@@ -16,18 +19,51 @@ updated: 2026-08-15
 | [[Landshuter Erbfolgekrieg]] | buch | Truppen- und Gefangenentransporte auf dem Inn im 17. Jhd. |
 | [[Landshuter Erbfolgekrieg (Wikipedia)]] | artikel | Wikipedia-Artikel zum Landshuter Erbfolgekrieg 1503–1505 |
 | [[Maximilian I. (Wikipedia)]] | artikel | Wikipedia-Artikel zu Maximilian I. (HRR) |
+| [[Podcast Bad Aussee Folge 2]] | ai-chat | NotebookLM-Synthese: Bad-Aussee-Anomalie, Höhlenbären-Isotopie, Michlhallberg |
+| [[Podcast 1 bis 3]] | ai-chat | NotebookLM-Synthese: ostalpines Salinar, Quartär/Übertiefung, Ursiden-Paläoökologie |
+| [[Podcast 4 bis 17]] | ai-chat | NotebookLM-Synthese: Römer, Salinenlogistik, Raubkunst, Sommerfrische, Musik, Fasching, Architektur, Wandel |
 | [[Reissenschuh (NotebookLM)]] | ai-chat | NotebookLM /produce: DSGSD, lithologische Inversion, Monitoring |
 | [[Reissenschuh (NotebookLM 2)]] | ai-chat | Erweiterte 2. Ausgabe: EMOD-SLAP-Details, Transferierbarkeit |
 | [[Schmirn Podcasts]] | ai-chat | NotebookLM-Synthese: 5 Podcast-Skripte zum Schmirntal |
 | [[Tauern Window (Field Guide)]] | artikel | GSA Field Guide 22: TRANSALP-Exkursion durchs Tauernfenster |
 | [[Tauernfenster (Exkursion Pfitschtal)]] | buch | Exkursionsführer Pfitschtal: Deckenbau, Methodik, 4-Phasen-Geschichte |
+| [[Tektonik Bad Aussee]] | ai-chat | NotebookLM-Synthese: Haselgebirge als Abscherhorizont, Diapirismus, Exhumierung im Salzkammergut |
 | [[The Trouble With Trilobites]] | video | PBS Eons: Herausforderungen der Trilobiten-Forschung |
 | [[There's An Invisible Ocean Between These Fossils]] | video | PBS Eons: Iapetus-Ozean und Trilobiten-Faunenprovinzen |
 | [[Trilobiten (Wikipedia)]] | artikel | Wikipedia-Artikel zur Paläontologie der Trilobiten |
 | [[Truppen- und Gefangenentransporte auf dem Inn]] | buch | Innschifffahrt als militärischer Transportweg |
 | [[Warum 99% aller Tiere symmetrisch sind]] | video | LivingZoo: Symmetrie als Folge von Bewegung und Achsen, Links-Rechts-Festlegung, Asymmetrie |
+| [[Lernskript 1 Habsburger Machtpolitik in Salz und Stein]] | ai-chat | Folge 1: Sakralpolitik, Pfarrkirche Ägidius, Barbarakapelle 1935, Heilquelle 1938 |
+| [[Lernskript 3 Das Ausseerland als Infrastruktur der Moderne]] | ai-chat | Folge 3: Bahn 1877, intellektuelle Infrastruktur, Villa Castiglioni, Via Artis |
+| [[Lernskript 4 Das Salzkammergut als grüne Industriemaschine]] | ai-chat | Folge 4: Pflegamt/Hallamt, Energetik, Seeklaus, Fossilisierung 1877 |
+| [[Lernskript 5 Die Salzofenhöhle als Archiv der letzten Eiszeit]] | ai-chat | Folge 5: Isotopenbiogeochemie, AMS-Grenze, Hibernation im Kollagen |
+| [[Lernskript 9 Wie Salz die Alpen technisch bezwang]] | ai-chat | Folge 9: Extraktionsmechanik, hydraulische Infrastruktur, Kolbendruckpumpe, Kammerhof |
+| [[Lernskript Episode 2 Radikale Frauennetzwerke]] | ai-chat | Folge 2: Sommerfrische-Transformation, Villen, Arisierung 1938, Alpenfestung, Igel |
+| [[Lernskript Folge 7 Schlamm statt Salz unter Bad Aussee]] | ai-chat | Folge 7: Beckengenese, Reitern-Bohrung, Hole of Bad Aussee, Traungletscher |
+| [[Lernskript Folge 12 Topographie der Moderne - Der Jung-Wien-Kreis]] | ai-chat | Folge 12: Topographie der Moderne, Adressen, Villa Kerry, Palimpsest |
+| [[Lernskript 11 Ethnologische Analyse des Ausseer Faschings]] | ai-chat | Folge 11: Fasching-Ethnologie, Akteurstypologie (Auerböck 2009), UNESCO 2017 |
+| [[Lernskript 12 Die Alpen gleiten auf fließendem Salz]] | ai-chat | Folge 12 (2. Ausg.): Salztektonik, Polyhalit-40Ar/39Ar, Rheologie des Haselgebirges |
+| [[Lernskript 13 Juchzer Paschen und das weiße Gold]] | ai-chat | Folge 13: Musikethnologie, Juchzer, Paschen, Salinenmusik |
+| [[Lernskript Folge 13 Stratigraphie des Glaubens - Sakrale Architektur im Ausseerland]] | ai-chat | Folge 13 (2. Ausg.): Sakraltopographie, Ägidius-Neubau 1434, Vikariat 1770 |
+| [[Lernskript 15 Roms industrielle Salzgewinnung am Michlhallberg]] | ai-chat | Folge 15: römische Salzproduktion am Michlhallberg, Knüppelwege, Hipposandalen |
+| [[Lernskript Folge 15 Profane Herrschaftsarchitektur und Kammergut-Verwaltung]] | ai-chat | Folge 15 (2. Ausg.): Burg Pflindsberg, Landgericht, Kammergut-Verwaltung |
+| [[Lernskript Folge 16 Biogeographie und Natura 2000-Netzwerk im Toten Gebirge]] | ai-chat | Folge 16: Biogeographie, FFH-Richtlinie 92/43/EWG, Natura 2000 AT2243000 |
+| [[Lernskript Folge 17 Strukturwandel und Identität im modernen Ausseerland]] | ai-chat | Folge 17: Strukturwandel-Statistik, Dienstleistungswirtschaft, DLA 28,5 % |
+| [[17 Raubkunst zwischen Bomben und Aktenbergen]] | ai-chat | Folge 17 (2. Ausg.): Raubkunst-Administration, Restitutionsjurisprudenz, Raubgold |
+| [[Zettelkasten-Notiz Sozioökonomische Transformation des Ausseerlandes]] | ai-chat | ZK-Notiz: Tourismus, Zweitwohnsitze 38,7 %, Immobilienpreisinflation, Entmischung |
+| [[Montanarchäologische Exkursion Der Sandling - Bergbaugeschichte und Kunstrettung in Altaussee]] | ai-chat | Exkursion: Sandling, Bergbaugeschichte, Kunstrettung-Sabotage 1945 |
+| [[The epic hiking trail across Europe’s last great wilderness]] | artikel | Der Peaks of the Balkans Trail führt über 120 Meilen durch Albanien, Kosovo und Montenegro und verbindet Naturtourismus mit der geopolitischen Aussöhnung einer ehemals isolierten Cold-War-Grenzregion |
+| [[Episode 2 - Der Sölkpass als prähistorischer Korridor]] | ai-chat | Sölkpass als 6000-jährige Nord-Süd-Achse: Transhumanz, Brandopferplatz 1999/2000, sakrale Liminalität, bewusste Höhenweg-Wahl (Ennstal) |
+| [[Episode 3 - Die Erschließung des Hochgebirges – Bronzezeitliche Almwirtschaft auf dem Dachstein]] | ai-chat | Dachsteinalmen als Bronzezeit-Transhumanz-Wirtschaft: Königreich-Alm (3500J Kontinuität), ANISA/Petroglyphen, Almhütten-Bautypologie (Ennstal) |
+| [[Episode 4 - Die römische Präsenz im Ennstal – Fluchtburgen, Passstraßen und Geopolitik]] | ai-chat | Römischer Norischer Limes: Annona militaris an Virunum→Iuvavum; spätantike Fluchtburgen (Burgstall Knallwand/Luserwasserfall), Opus spicatum, ANISA (Ennstal) |
+| [[Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]] | sonstiges | Projektübersicht der Podcast-Reihe über Natur, Raum und Geschichte am Ennsfluss, die die Enns als gestaltenden Akteur in Geomorphologie, Archäologie und Humangeographie analysiert |
+| [[Episode 5 - Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr]] | ai-chat | Mittelalterliche Ringmauern (Radstadt, Spornstadt Steyr): Doppelturmtore, Wachtürme, Rundtürme, schmale/breite Mauern, Opus spicatum, Babenberger-Ostarrîchi (Ennstal) |
+| [[Episode 6 - Das Recht und der Zorn der Knappen - Schladminger Bergbau und Bauernkrieg 1525]] | ai-chat | Schladminger Bergbrief 1408, Metallurgie (Reichbleischmelzen, Saigern), süddeutsches Kapital, Bauernkrieg 1525, Niederbrennen Schladmings, Gabbrief 1526 (Ennstal) |
 
-## 30-Narrative (Narrative Notes)
+## 30-Narrative
+- [[30-Narrative/Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen.md|Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen]] ? Synthese der alpinen Gebirgsbildung: Rifting, dreifache Subduktion und kontinentale Kollision.
+- [[30-Narrative/Die Kulturachse Ennstal ? Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor.md|Die Kulturachse Ennstal ? Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor]] ? Entwicklungsstrang des Ennstals von pr?historischen Schutz- und Almr?umen zum Industrie- und Kulturkorridor.
+- [[30-Narrative/Die Enns zwischen Fixierung und Revitalisierung ? Flussraummanagement im oberen Ennstal.md|Die Enns zwischen Fixierung und Revitalisierung ? Flussraummanagement im oberen Ennstal]] ? Synthese: Die Enns als System in Rekalibrierung zwischen infrastruktureller Fixierung und ?kologischer Revitalisierung. (Narrative Notes)
 
 | Datei | Beschreibung |
 |---|---|
@@ -36,14 +72,22 @@ updated: 2026-08-15
 | [[Asymmetrie als bewusste Abweichung vom billigen Standard]] | Asymmetrie als teure Überschreibung des billigen Symmetrie-Standards |
 | [[Das Schmirntal als geologisches Labor des Tauernfensters]] | Exhumation → Hangbewegung → Quellenchemie |
 | [[Das Tauernfenster als tektonisches Exhumationsfenster]] | Wie tief versenktes Grundgebirge an die Oberfläche kam |
+| [[Das Haselgebirge als Abscherhorizont der Nördlichen Kalkalpen]] | Salz-Gleitfilm, Mélange, Deformationsmechanik |
+| [[Diapirismus und Exhumierung der Salzkörper des Salzkammerguts]] | Piercement-Modelle, Strike-Slip in Hallstatt, Tauernfenster-Hebung |
 | [[Der Inn als militärischer Transportweg]] | Fluss als Logistikachse |
 | [[Der Pfitscher Bergsturz und der verschwundene Stausee]] | Bergsturz, 8-km-Stausee, katastrophale Entleerung um 1100 n. Chr. |
 | [[Der Kölner Schiedsspruch als territoriale Neuordnung]] | Wittelsbacher Erbe und Habsburger Gewinne |
+| [[Der Michlhallberg - Salzproduktion im Römischen Reich]] | Salz, Militär und Handelslogistik der Antike |
 | [[Der Niedergang der Trilobiten]] | Aussterbeereignisse und ihre Folgen |
 | [[Der Reissenschuh als Referenzmodell tiefgreifender Hangdeformationen]] | Von der Tektonik zum Risikomanagement |
+| [[Der Sonderauftrag Linz und die Rettung der Kunstschätze von Altaussee]] | Raubkunst-Depot, Sabotage 1945, MFA&A/TVK-Restitution |
+| [[Der Ausseer Fasching - Rügegericht im G'wand]] | Trommelweiber, Flinserl, Pleß, Faschingsbriefe, Arbeiter-Trommelweiber 1928 |
 | [[Die acht Phasen des Wilson-Zyklus]] | Ozeanöffnung und -schließung |
+| [[Die Bad-Aussee-Anomalie - Vom vermuteten Salzstock zum übertieften Becken]] | Geophysik vs. Bohr-Evidenz: übertieftes Becken statt Salzstock |
 | [[Die Deformationsgeschichte des Tauernfensters in vier Phasen]] | Überschiebung → Versenkung → Caterpillar-Kompression, mit Methodik |
 | [[Die Brenner-Normalverwerfung und die Exhumation der Ostalpen]] | Extension parallel zur Kompression |
+| [[Die Höhlenfauna des Ausseerlandes als paläoökologisches Archiv]] | Isotopie, MIS-3-Refugien, Moustérien-Jagdstationen |
+| [[Vom bergmännischen Geheimnis zur isotopischen Diagnose - Das ostalpine Salinar]] | Wissenschaftsgeschichte (1598, Leopold von Buch) und δ³⁴S-Diagnostik des Haselgebirges |
 | [[Die Reichsreform von 1495]] | Ewiger Landfrieden, Kammergericht, Kreise |
 | [[Entstehung der Ostalpen entlang des TRANSALP-Profils]] | Sieben Schritte von Pangaea zum Orogen |
 | [[Gefangene und Galeeren auf dem Inn]] | Galeerenstrafe und Zwangsarbeit |
@@ -56,9 +100,50 @@ updated: 2026-08-15
 | [[Wie Trilobiten den Wilson-Zyklus aufdeckten]] | Fossilien als tektonische Marker |
 | [[Wie Gebirge die Evolutionsgeschichte schreiben]] | Gebirgsdiversität, Speziation, Refugien |
 | [[Wie Muskeln zu Gehirnen führten]] | Brawn → Brains: Muskeln als Treiber der Gehirnevolution |
+| [[Sommerfrische und Wiener Moderne im Ausseerland]] | Erzherzog-Johann-Ehe 1829, Frauennetzwerke, Salzburger Festspiele, Kollaps 1938 |
+| [[Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument]] | Gnadenstuhlaltar, Reformation, Schwarzenbachloch, Barbarakapelle 1935 |
+| [[Profane Architektur des Kammergutes - Kammerhof, Hofer-Haus und Fludergraben-Marmor]] | Salzamt, Bürgerhäuser, Ruine Pflindsberg |
+| [[Totes Gebirge - Karstplateau, Natura 2000 und Almwirtschaft]] | 16 FFH-Lebensraumtypen, Steinadler, Raufußhühner, Almnutzung |
+| [[Vom Triftkanal zur Soleleitung - Die Logistik der Saline Aussee]] | Sudpfannen 1280, Triftkanal 1549, Reiflinger Rechen, Soleleitung 1595–1607, Salinenende 1983 |
+| [[Vom weißen Gold zur Erlebnislandschaft - Der sozioökonomische Wandel des Ausseerlandes]] | Tourismus statt Salz, Gentrifizierung, Narzissenfest, Trachtenhauptstadt |
+| [[Volksmusik des Ausseerlandes - Vom Rasplwerk zum Pfeifertag]] | Sonnleithner-Sammlung, Mautner, Paschen, Schwegelmusik |
 | [[Zwischen Pass und Pfarre - Wie politische Grenzen den Totenweg erzwangen]] | Vom Tuxer Joch zum Totenweg |
+| [[Das Ausseerland als funktionales Subsystem der Moderne]] | Bahn, Netzwerk, Denkraum, Sesshaftigkeit — die Peripherie versorgt das Zentrum |
+| [[Das Salzkammergut als grüne Industriemaschine - Vom Holzenergiesystem zur Fossilisierung]] | Energiesystem, Seeklaus-Trift, Nachhaltigkeitsparadigma, Kohle-Zäsur 1877 |
+| [[Die Salzofenhöhle als Archiv der letzten Eiszeit]] | Karstarchiv, δ¹³C/δ¹⁵N, AMS-50k-Grenze, Hibernation |
+| [[Die Topographie der Moderne im Ausseerland - Vom Labor der Moderne zum Palimpsest]] | Adressen der Moderne, Frauennetzwerke, 1938er-Umnutzung, Reinscription |
+| [[Frauennetzwerke und Widerstand - Vom Großbürgertum zur Zweiten Republik im Ausseerland]] | Villenkultur, Arisierung von 29 Villen, Igel-Versteck, Literaturmuseum |
+| [[Landesfürstliche Sakralpolitik im Ausseerland - Vom Sakramentshäuschen zur Barbarakapelle]] | Herrschaftssakralität 1147–1938: Ägidius-Kirche, Pflegamt, Steinsalzmonument |
+| [[Schlamm statt Salz - Die geologische Anatomie des Ausseer Beckens]] | Glazialgenese, Reitern-Bohrung, subaquatische Dynamik, Sedimentherkunft |
+| [[Wie Salz die Alpen technisch bezwang - Hydraulik, Verwaltung und Distribution]] | Extraktionsmechanik, Kolbendruckpumpe, Hallamt/Kammerhof, Salzstraßen |
+| [[Der Sölkpass als prähistorischer Korridor und Kulturraum]] | Prähistorische Nord-Süd-Achse: Transhumanz, Brandopferplatz, Liminalraum, Höhenweg-Logik (Ennstal) |
+| [[Die Dachsteinalmen als Bronzezeit-Lohnzinsinstitution der alpinen Wirtschaft]] | Dachstein-Bronzezeit: Klima-optimum, Königreich-Alm (3500J), ANISA-Forschung, Bautypologie (Ennstal) |
+| [[Vom Transit zur Fluchtburg – Die römische und spätantike Transformations des Ennstals]] | Norischer Limes → Annona militaris → Fluchtburgen (Knallwand); römische Technik für zivile Resilienz (Ennstal) |
+| [[Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]] | Radstadt (Rundtürmer Ringmauer), Steyr (Spornstadt); Doppelturmtore, Wachtürme, Holz→Stein, Babenberger-Ostarrîchi (Ennstal) |
+| [[Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]] | Bergbrief 1408 → süddeutsches Kapital → Bauernkrieg 1525 (24 Artikel, Bund/Covenant) → Niederbrennen, Gabbrief 1526 (Ennstal) |
+| [[Der Peaks of the Balkans Trail - Vom Konfliktgebiet zum Friedenspfad]] | Die Etablierung des Peaks of the Balkans Trail zeigt den Wandel einer ehemaligen Cold-War-Militärgrenze hin zu einem transnationalen Ökotourismus-Projekt, das zur wirtschaftlichen Stabilisierung und Imageverbesserung beiträgt |
 
-## 40-Permanent (Permanent Notes)
+## 40-Permanent
+- [[40-Permanent/Unterostalpin.md|Unterostalpin]] ? Tiefste ostalpine Deckeneinheit am kontinentalen Schelfrand zum Penninikum.
+- [[40-Permanent/Zentralostalpin.md|Zentralostalpin]] ? Kontinentales Grundgebirgskristallin des ostalpinen Deckenstapels s?dlich der Kalkalpen.
+- [[40-Permanent/Ophiolith.md|Ophiolith]] ? Bruchst?cke ozeanischer Lithosph?re als charakteristische Suturzeiger in Kollisionsgebirgen.
+- [[40-Permanent/Valais-Ozean.md|Valais-Ozean]] ? Nordpenninischer Ozeanarm der Unterkreide; Schlie?ung leitete die eoz?ne Hauptkollision ein.
+- [[40-Permanent/Piemont-Ligurischer Ozean.md|Piemont-Ligurischer Ozean]] ? S?dpenninischer Ozeanarm der alpinen Tethys; Subduktion ab der Oberkreide.
+- [[40-Permanent/Alpine Orogenese.md|Alpine Orogenese]] ? Gebirgsbildung der Alpen durch Tethys-Subduktion und Kollision Adria?Europa seit dem Jura.
+- [[40-Permanent/Lauriacum.md|Lauriacum]] ? R?misches Legionslager und logistisches Drehkreuz an der M?ndung der Enns in die Donau.
+- [[40-Permanent/Eisenwurzen.md|Eisenwurzen]] ? Historische Montanregion der 'Schwarzen Grafen' zur Erzeugung und Veredelung steirischen Eisens.
+- [[40-Permanent/Trattenbacher Taschenfeitel.md|Trattenbacher Taschenfeitel]] ? 500-j?hrige UNESCO-Kulturerbe-Handwerkstradition der Feitel-Erzeugung mittels Wasserkraft.
+- [[40-Permanent/?blarn (Walchental-Bergbau).md|?blarn (Walchental-Bergbau)]] ? Hochspezialisiertes Montanrevier im Walchental f?r Kupferkies-R?stung, Verh?ttung und Vitriolerzeugung.
+- [[40-Permanent/Ennsburg (Mandling).md|Ennsburg (Mandling)]] ? Mittelalterliche Grenzfestung und hoheitliche Pforte zu den Bergrevieren am Mandlingpass.
+- [[40-Permanent/Denkmalschutz und Flussrevitalisierung.md|Denkmalschutz und Flussrevitalisierung]] ? Spannungsfeld zwischen Flussdynamik und statischem Schutz arch?ologischer Bodendenkm?ler.
+- [[40-Permanent/?kologische Trittsteine.md|?kologische Trittsteine]] ? Biotopvernetzung zur Aufrechterhaltung der Konnektivit?t in fragmentierten Flusslandschaften.
+- [[40-Permanent/Talbach (Schladming).md|Talbach (Schladming)]] ? Energetische und sediment?re Schnittstelle der Enns mit Bergbaualtlasten und Entwaldungsfolgen.
+- [[40-Permanent/Infrastrukturelle Fixierung der Enns.md|Infrastrukturelle Fixierung der Enns]] ? Einengung der Enns durch Bahn und B320 (Pass Mandling) und Fragmentierung der Auen.
+- [[40-Permanent/St?rungsereignisse als Motor der Nischenbildung.md|St?rungsereignisse als Motor der Nischenbildung]] ? ?kologisches Paradoxon: Katastrophale St?rungen als Quelle hoher biologischer Nischendichte.
+- [[40-Permanent/Biber als ?kosystem-Ingenieur.md|Biber als ?kosystem-Ingenieur]] ? Lebensraumgestaltung durch Biberbauten als Schl?ssel zur Auen-Biodiversit?t.
+- [[40-Permanent/ReNatur Enns.md|ReNatur Enns]] ? Paradigmenwechsel zum kooperativen Flussraummanagement mit Auendynamik und Leitart Biber.
+- [[40-Permanent/Moorentw?sserung und Wiedervern?ssung.md|Moorentw?sserung und Wiedervern?ssung]] ? Mechanismen der Torfoxidation durch Entw?sserung und aktives hydrologisches Wiedervern?ssungsmanagement.
+- [[40-Permanent/P?rgschachen Moor.md|P?rgschachen Moor]] ? Talhochmoor im oberen Ennstal (Ramsar-Gebiet), zentral f?r Biodiversit?t und Kohlenstoffsequestrierung. (Permanent Notes)
 
 | Datei | Tags | Beschreibung |
 |---|---|---|
@@ -69,6 +154,15 @@ updated: 2026-08-15
 | [[Bilaterale Symmetrie]] | Biologie | Die übrig gebliebene Spiegelachse; Vorteile bei Bewegung und Encoding |
 | [[Bilateria]] | Biologie | Gruppe der front-habenden, seiten-gleichen Tiere (Protostomia/Deuterostomia) |
 | [[Alpine Deckentektonik]] | Geologie | Deckenstapelung und Krustenverdickung |
+| [[Bad Aussee Anomalie]] | Geologie, Geomorphologie | Glazial übertieftes Becken; Bohrung Reitern 1 widerlegte Salzstock |
+| [[Abscherhorizont]] | Geologie, Tektonik | Das décollement des Haselgebirges als Salz-Gleitfilm |
+| [[Deformation und Paläopiezometrie im Steinsalz]] | Geologie, Tektonik | 2,5 MPa Paläospannung, Ultramylonite, antitaxiale Klüfte |
+| [[Diapirismus von Salzkörpern]] | Geologie, Tektonik | Reaktives, aktives und passives Piercement; Hallstatt-Strike-Slip |
+| [[Exhumierung der Salzlagerstätten]] | Geologie, Tektonik | Tauernfenster-Hebung und laterale Extrusion |
+| [[Haselgebirge (Oberostalpin)]] | Geologie, Tektonik | Evaporitische Mélange als tektonostratigraphisches Fundament |
+| [[Polyhalit]] | Geologie, Tektonik | Sulfatmineral des Haselgebirges; 40Ar/39Ar-Datierung (Trias/Jura, 210–135 Ma) |
+| [[Meliata-Ozean]] | Geologie, Tektonik | Ozeanschließung 150–90 Ma und Überprägungshorizonte |
+| [[Nördliche Kalkalpen]] | Geologie, Tektonik | Der kalkalpine Deckenstapel über dem Salz-Gleitfilm |
 | [[Adapoidea]] | Paläontologie | Größere, lemurenartige eozäne Primaten |
 | [[Anaptomorphine und Omomyine]] | Paläontologie | Zwei Untergruppen der Omomyoiden; Konflikt als Tiefland-/Hochlagen-Erzählung |
 | [[Alpine Metamorphose]] | Geologie | Versenkung bis 35–40 km, Höhepunkt ~25–30 Ma |
@@ -104,7 +198,9 @@ updated: 2026-08-15
 | [[Gemeiner Pfennig]] | Rechtsgeschichte | Reichssteuer 1495 |
 | [[Gebirge als Motoren der Biodiversität]] | Evolutionsbiologie | Höhen- und Habitatvariation treiben Speziation und Refugien |
 | [[Hox-Gene]] | Biologie | Gense, die Körpersegmente entlang der Kopf-Schwanz-Achse zuordnen |
+| [[Höhlenbär (Ursus spelaeus eremus)]] | Paläontologie, Zoologie | Rein herbivorer pleistozäner Großbär; Suckling-Effekt |
 | [[Geothermobarometrie]] | Geologie | Minerale als Thermometer und Uhren des P-T-Zeit-Pfads |
+| [[Glaziale Übertiefung]] | Geologie, Geomorphologie | Gletschererosion unterhalb des Bettniveaus; Ausseer Becken |
 | [[Gesichtsnaht und Häutung der Trilobiten]] | Paläontologie | Häutungsmechanismus |
 | [[Gravitative Kaskadenprozesse am Reissenschuh]] | Geologie | DSGSD → Mure |
 | [[Habsburgische Heiratspolitik]] | Geschichte | Strategische Ehen |
@@ -112,6 +208,7 @@ updated: 2026-08-15
 | [[Hall in Tirol als Zentrum der Militärschifffahrt]] | Militärgeschichte | Inn als Logistikachse |
 | [[Haootia]] | Paläontologie | Frühestes Muskelgewebe, Ediacarium ~560 Mio. Jahre |
 | [[Iapetus-Sutur]] | Geologie, Paläontologie | Ehemalige Ozeangrenze |
+| [[Isotopenbiogeochemie]] | Paläontologie, Ökologie | δ¹³C/δ¹⁵N an Knochenkollagen als Ernährungsdetektiv |
 | [[Ikaria wutjita]] | Biologie, Paläontologie | Ältester bekannter Bilaterier, ~555 Ma, mit Bewegung verknüpft |
 | [[Innschifffahrt als militärischer Transportweg]] | Militärgeschichte | Fluss als Nachschublinie |
 | [[John Tuzo Wilson]] | Geologie | Entdecker des Wilson-Zyklus |
@@ -130,6 +227,7 @@ updated: 2026-08-15
 | [[Maximilians Gebietsgewinne im Landshuter Erbfolgekrieg]] | Geschichte | Territoriale Expansion |
 | [[Maximilians Selbstinszenierung]] | Geschichte | Imagepolitik |
 | [[Metamorphe Schieferhülle (Tauernfenster)]] | Geologie | Glockner-Decke, Kalkglimmerschiefer |
+| [[Michlhallberg]] | Archäologie, Antike | Einzige alpine Salzstation des Römischen Reiches |
 | [[Molybdänbergwerk Alpeiner Scharte]] | Tirol, Geschichte | NS-Zwangsarbeit |
 | [[Monitoring gravitativer Hangdeformationen]] | Geologie | TLS, DGNSS, EMOD-SLAP |
 | [[Nodal-Cilien]] | Biologie | Rotierende Härchen, deren Strömung die Lage links/rechts festlegt |
@@ -151,9 +249,14 @@ updated: 2026-08-15
 | [[Reichskreise]] | Rechtsgeschichte | Reichsverwaltung |
 | [[Reichsregiment]] | Rechtsgeschichte | Reichsregierung |
 | [[Refugia]] | Ökologie | Überlebensregionen nach Arealrückgang (z. B. in Gebirgen) |
+| [[Reichenhall-Formation]] | Geologie, Tektonik | Untertriassischer Evaporit; über δ³⁴S vom Haselgebirge unterscheidbar |
+| [[Dachstein-Decke]] | Geologie, Tektonik | Juvavische Decke; Grenzlinie als Bahn der glazialen Ausschürfung (15 km) |
+| [[Untere Brettsteinbärenhöhle]] | Paläontologie | Sympatrische Koexistenz zweier Höhlenbären-Formen ohne Gen-Austausch |
 | [[Reichsreform von 1495]] | Rechtsgeschichte | Worms: Frieden, Recht, Steuer |
+| [[Römische Salzproduktion in den Ostalpen]] | Archäologie, Antike | Industrielle Salzgewinnung unter militärischer Aufsicht |
 | [[Reissenschuh-Rutschung]] | Geologie | DSGSD durch lithologische Inversion |
 | [[Sakrale Landschaft des Schmirntals]] | Tirol, Geschichte | St. Joseph, Kalte Herberge |
+| [[Salzofenhöhle]] | Paläontologie | Höhlenbären-Fundstelle im Toten Gebirge (2.005 m) |
 | [[Sekundäre Radialsymmetrie der Echinodermen]] | Biologie | Larven bilateral, Adult sekundär radial |
 | [[Schulden Maximilians I.]] | Geschichte | Finanzielle Belastung |
 | [[Schwaighöfe]] | Tirol, Geschichte | Mittelalterliche Alpwirtschaft |
@@ -181,6 +284,81 @@ updated: 2026-08-15
 | [[Wilson-Zyklus]] | Geologie | Ozeanöffnung und -schließung |
 | [[Wittelsbacher Hausvertrag von Pavia]] | Geschichte | Erbteilung 1329 |
 | [[Zerrklüfte]] | Geologie | Dehnungsklüfte der Hebungsphase als Mineral-Fenster |
+| [[Soleleitung]] | Geschichte, Hydrologie | Älteste aktive Industrie-Pipeline der Welt (1595–1607, 36 km) |
+| [[Auseer Hallamtsordnung]] | Rechtsgeschichte | Forstordnung von 1523 gegen den Raubbau der Saline |
+| [[Reiflinger Rechen]] | Geschichte, Hydrologie | Größte Holzfangkonstruktion der Monarchie (1567–1570) |
+| [[Kronprinz-Rudolf-Bahn]] | Geschichte | Eisenbahn-Zäsur von 1877: Braunkohle statt Holztrift |
+| [[Sonderauftrag Linz]] | Geschichte, Politik | NS-Raubkunst-Programm, Depot im Salzbergwerk Altaussee |
+| [[Salzbergwerk Altaussee]] | Geschichte, Geologie | Größtes aktives Salzbergwerk Österreichs; Raubkunst-Depot; Barbarakapelle |
+| [[Sommerfrische]] | Geschichte, Soziologie | Sommerliche Elite-Residenz; Transformation des Ausseerlandes |
+| [[Wiener Moderne]] | Geschichte, Kunstgeschichte | Ausseerland als intellektuelle Infrastruktur; Salzburger Festspiele |
+| [[Arisierung]] | Geschichte, Politik | Besitzraub 1938: 29 jüdische Villen in Altaussee |
+| [[Paschen]] | Geschichte, Soziologie | Polyhythmisches Händeklatschen der ländlerischen Tänze |
+| [[Ausseer Tracht]] | Geschichte, Soziologie | Alltägliches 'G'wand'; Trachtenhauptstadt 2012 |
+| [[Ausseer Fasching]] | Geschichte, Soziologie | UNESCO-Immaterielles Kulturerbe 2017; Trommelweiber, Faschingsbriefe |
+| [[Trommelweiber]] | Soziologie | Lärmende Maskengruppe seit 1928; akustische Dominanz und soziale Klassengrenze |
+| [[Salinenmusik Altaussee]] | Musikwissenschaft | Berg-/Salinenkapelle (1852); Verflechtung von Salzindustrie und kultureller Identität |
+| [[Hierlatzkalk]] | Geologie, Kunstgeschichte | Roter Werkstein ('Fludergraben-Marmor') der Denkmäler Bad Aussees |
+| [[Gnadenstuhlaltar]] | Kunstgeschichte | Spätgotische Stiftung Friedrichs III. (1449), A.E.I.O.U. |
+| [[Kammerhof]] | Geschichte | Salzverwaltung, Kaisersaal-Fresken, Nächte Friedrichs III./Maximilians I. |
+| [[Totes Gebirge]] | Alpen, Geomorphologie | Größtes Karsthochplateau der Nördlichen Kalkalpen; Europaschutzgebiet |
+| [[Totes Gebirge mit Altausseer See (Natura 2000)]] | Ökologie | Natura-2000-Gebiet AT2243000 (23.953 ha); 16 FFH-Lebensraumtypen; Alpenkonvention, Welterbe-Pufferzone |
+| [[FFH-Richtlinie]] | Ökologie | Fauna-Flora-Habitat-Richtlinie 92/43/EWG; Grundlage von Natura 2000 |
+| [[Schönberg-Höhlensystem]] | Geologie, Geomorphologie | Größtes Karsthöhlensystem des Toten Gebirges, ca. 140 km (Stand 2014) |
+| [[Natura 2000]] | Ökologie, Politik | EU-Schutzgebietsnetz; Europaschutzgebiet AT2206000 (71.328 ha) |
+| [[Alpenfestung]] | Geschichte, Politik | NS-Konzept des Ausseerlandes als Elite-Refugium; Kaltenbrunner in der Villa Kerry |
+| [[Barbarakapelle]] | Geschichte, Kunstgeschichte | Dollfuß-Memorialbau im Steinbergstollen (1935), Materialästhetik des Steinsalzes |
+| [[Gradieranlage]] | Geschichte, Hydrologie | Solenkonzentration über Tannenreisig in der Salinenwirtschaft |
+| [[Hallamt]] | Geschichte | Salinenverwaltung; Personalunion mit dem Pflegamt des Ausseerlandes |
+| [[Herrschaft Pflindsberg]] | Geschichte | Landesfürstliches Pflegamt; rund 90 % Güterkontrolle der Salz-Monowirtschaft |
+| [[Burg Pflindsberg]] | Geschichte | Salzburgische Grenzfeste (um 1250); Landgericht 1460–1490, Bergfried als Kerker; 1755 aufgegeben |
+| [[Hole of Bad Aussee]] | Geologie, Hydrologie | Subaquatische Prozesse und rezente Beckenmorphologie |
+| [[Intellektuelle Infrastruktur]] | Soziologie | Erweitertes Infrastrukturkonzept: Netzwerke, die Diskursräume verlagern |
+| [[Jung-Wien-Kreis]] | Literaturwissenschaft | Akteursgruppe der Moderne; strukturgebend im Ausseerland, Adressen-Topographie |
+| [[Kolbendruckpumpe]] | Geschichte, Technik | Barocke Hebetechnik; Grubenwasserhebung im Salzbergwerk |
+| [[Literaturmuseum Altaussee]] | Literaturwissenschaft | Gedächtnisinstitution (1970); Barbara Frischmuth als langjährige Leiterin |
+| [[Natriumsulfat-Heilquelle (Scheibenstollen)]] | Hydrologie | Hypertonische Natriumsulfat-Chlorid-Quelle (1938) als Fluid-Proxy |
+| [[Pfarrkirche hl. Ägidius (Altaussee)]] | Kunstgeschichte | Sakrales Korrelat der Herrschaft; Sakramentshäuschen 1520, Umbau 1859–1861 |
+| [[Reiterner Aufschlussbohrung]] | Geologie | Tiefenbohrung: Schlamm statt Salz — Beleg der glazialen Beckenfüllung |
+| [[Salztransport und Salzstraßen]] | Geschichte | Kontinentale Distribution des Ausseer Salzes |
+| [[Knüppelweg]] | Archäologie | Ingenieurstraße aus Rundhölzern in Moor-/Karstgebieten; Indikator römischer Infrastruktur |
+| [[Hipposandalen]] | Archäologie | Abnehmbarer Hufschutz für Lasttiere; fast 200 Exemplare am Michlhallberg |
+| [[Fanum Laiancorum]] | Geschichte, Antike | Hypothese: spätantike Fana → bajuwarische Kultkontinuität um den Ägidius-Kult |
+| [[Seeklaus]] | Hydrologie | Trift-Absperrbauwerk; Just-in-time-Brennstofflogistik der Saline |
+| [[Soziale Privilegien der Salinenbelegschaft]] | Soziologie | Privilegien, Altersversorgung, Bruderlade als soziale Klammer |
+| [[Traungletscher]] | Geologie | Würm-zeitlicher Gletscher; Übertiefung und Sedimenttransport |
+| [[Via Artis]] | Literaturwissenschaft, Alpen | Kulturwanderweg der literarischen Moderne |
+| [[Villa Castiglioni]] | Geschichte, Kunstgeschichte | Festspielkonzeption 1918/19; Führerbibliothek-Depot der NS-Zeit |
+| [[Villa Kerry]] | Geschichte | Kaltenbrunner-Residenz; 60 kg Raubgold bei Kriegsende |
+| [[Villenarchitektur des Großbürgertums]] | Kunstgeschichte, Soziologie | Identitätsanker der Sommerfrische; höchste Millionärsdichten Österreichs |
+| [[Wald als industrielle Kernressource]] | Soziologie, Alpen | Energiebasis der Saline; institutioneller Raubbau-Schutz |
+| [[Widerstandsversteck Igel]] | Geschichte, Politik | Dauerversteck im Toten Gebirge; Frauen als logistisches Bindeglied |
+| [[Dialog Lebenswertes Altaussee]] | Politik | Bürgerliste (2020: 28,5 %); Widerstand gegen Overtourism und Investorenprojekte |
+| [[Ein Dorf wehrt sich]] | Medien | Film (2019) über die Sabotage des Zerstörungsbefehls 1945 im Kunstdepot Altaussee |
+| [[Strukturwandel im modernen Ausseerland]] | Soziologie | Montanmonostruktur → Dienstleistungsgesellschaft; Bergbau 4,5 %, Dienstleistung 71,3 % |
+| [[Tourismus und Zweitwohnsitze im Ausseerland]] | Soziologie | 38,7 % Zweitwohnsitzquote, Preis-Inflation, Entmischung, Geisterstadt-Effekte |
+| [[Sölkpass]] | Geologie, Archäologie, Alpen | Prähistorische Nord-Süd-Achse: Transhumanz, Brandopferplatz, Liminalraum |
+| [[Transhumanz]] | Archäologie, Alpen | Getriebener Viehwechsel als Triebkraft alpiner Saumpfade |
+| [[Hochalpiner Brandopferplatz]] | Archäologie | Rituelle Feuerstätte in Höhenlage: Kalzinierung, Votivgaben, Liminalität |
+| [[Liminalraum]] | Archäologie | Schwellenzone als sakrale Transit-Sicherung; passiert an Passscheiteln |
+| [[Dachstein (Hochgebirge)]] | Archäologie, Geologie, Alpen | Bronzezeitliche Hochalm-Wirtschaft, Karstbedingungen, Petroglyphen |
+| [[Königreich-Alm]] | Archäologie, Alpen | 3500-jährige Nutzungskontinuität, radiokarbondatierte Feuerstellen, Salzlogistik-Anbindung |
+| [[Bronzezeitliche Almhütte]] | Archäologie, Alpen | Bautypologie: Einödige Hütte → Kochhütte → Heuhütte (Material/Grundriss/Kapazität) |
+| [[Norischer Limes]] | Geschichte, Archäologie, Alpen | Römische Grenzschutzachsen transitierend zur Annona militaris (Virunum→Iuvavum); Kollaps → Fluchtburgen |
+| [[Fluchtburg]] | Geschichte, Archäologie, Alpen | Zivile Resilienz-Siedlung: Talboden → unzugängliche Rückfallkuppe; Noricum-Beispiel Knallwand |
+| [[Annona militaris]] | Geschichte, Logistik | Römische Militärs versorgungslogistik; bestimmt Transitstraßen-geometrie am Limes |
+| [[Burgstall]] | Archäologie | Archäologischer Begriff: Fundamente/Mauern auf unzugänglichen Positionen (Fluchtburg-Substrat) |
+| [[Peaks of the Balkans Trail]] | Geowissenschaften/Regionen/Balkan, Gesellschaft/Tourismus | Der Peaks of the Balkans Trail ist ein 120 Meilen langer transnationaler Rundwanderweg, der Albanien, Kosovo und Montenegro verbindet |
+| [[Verwunschene Berge (Balkan)]] | Geowissenschaften/Regionen/Balkan, Geowissenschaften/Geologie/Geomorphologie | Die Verwunschenen Berge (Prokletije / Bjeshkët e Nemuna) sind ein verkarstetes Kalksteingebirge im Westbalkan, geprägt durch extreme Saisonalität |
+| [[Bunkerlandschaft in Albanien]] | Geowissenschaften/Regionen/Balkan, Geisteswissenschaften/Geschichte, Gesellschaft/Politik | Die albanische Bunkerlandschaft besteht aus Betonbunkern, die unter Enver Hoxha als Relikte einer extremen isolationistischen Militärdoktrin errichtet wurden |
+| [[Tourismusoekonomie im Westbalkan]] | Geowissenschaften/Regionen/Balkan, Gesellschaft/Soziologie, Gesellschaft/Tourismus | Der sanfte Tourismus im Westbalkan führt zu einem sozioökonomischen Strukturwandel, indem er pastorale Subsistenzwirtschaften diversifiziert |
+| [[Doppelturmtor]] | Geschichte/Renaissance, Architektur | Stadttor zwischen zwei Türmen: Kontrolle, Zählung und repräsentative Machtsymbolik (Radstadt, Hainburg, Aachen) |
+| [[Wachturm]] | Geschichte/Renaissance, Architektur | Türm zur permanenten Überwachung (15./16. Jh.); beherbergt den Wächter |
+| [[Rundturm (Stadtbefestigung)]] | Geschichte/Renaissance, Architektur, Regionen/Alpen | Rundturm der Radstädter Ringmauer: Beobachtung + aktive Flankierung |
+| [[Spornstadt]] | Geschichte/Renaissance, Architektur, Regionen/Alpen | Promontory Town: Befestigung am Sporn-„Hals", Flanken nutzen Natur als Barriere (Steyr) |
+| [[Schladminger Bergbrief]] | Geschichte/Frühneuzeit, Recht, Regionen/Alpen | Bergbrief 1408: Gewohnheitsrecht→Kodifizierung; Feuersetzen, Raitungen, Frone |
+| [[Reichbleischmelzen]] | Ressourcen/Exploration, Metamorphose, Regionen/Alpen, Technik/Material | Silber-Blei-Trennverfahren: Abtreiben, Feinbrennen, Brandsilber (>15 Loth) |
+| [[Bauernkrieg 1525]] | Geschichte/Frühneuzeit, Sozialgeschichte, Regionen/Alpen | Schladminger Aufstand: Priester Franz, Bund/Covenant, 24 Artikel, Niederbrennen, Gabbrief 1526 |
 
 ## 50-MOC (Maps of Content)
 
@@ -194,6 +372,10 @@ updated: 2026-08-15
 | [[Symmetrie im Tierreich]] | Evolutionsbiologie: Körperachsen, Symmetrie, Links-Rechts-Festlegung, Asymmetrie |
 | [[Evolution der Gehirne]] | Neurobiologie/Evolutionsbiologie: Nervensysteme, Gehirne, Haootia, fossile Hirne des Kambriums |
 | [[Eozäne Primaten und Gebirgsdiversität]] | Paläontologie/Mammalogie: eozäne Primaten, Omomyoiden, Gebirgsdiversität, Refugia |
+| [[Ausseerland]] | Regionale Steiermark: Bad-Aussee-Anomalie, Höhlenbären, Michlhallberg |
+| [[Kulturgeschichte des Ausseerlandes]] | Sommerfrische, Wiener Moderne, Fasching, Volksmusik, Architektur, Arisierung |
+| [[Salinenlogistik und Montangeschichte]] | Soleleitung, Hallamtsordnung, Reiflinger Rechen, Salzbergwerk, Sonderauftrag Linz |
+| [[Salztektonik im Salzkammergut]] | Alpengeologie: Haselgebirge, Abscherhorizont, Diapirismus, Exhumierung |
 | [[Tauernfenster und Ostalpen]] | Alpengeologie |
 | [[Trilobiten als Fossilgruppe]] | Paläontologie |
 | [[Wilson-Zyklus und Ozeanreinkarnation]] | Geologie/Paläontologie |

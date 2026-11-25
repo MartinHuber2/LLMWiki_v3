@@ -28,10 +28,11 @@ Ein **molekularer Zettelkasten** für gemischte Wissensquellen (PDFs, Videos, B�
 | `50-MOC/` | Maps of Content — reine Navigations-Hubs, entstehen emergent ab ≥5 Permanent Notes zu einem Thema. |
 | `60-PARA/Projects/` | Zeitgebundene Projekte (Diplomarbeiten, Vault-Aufbau, ...). |
 | `60-PARA/Areas/` | Dauerhaft relevante Lebensbereiche (HTL-Unterricht, Forschungsinteressen, ...). |
-| `60-PARA/Resources/` | Referenzmaterial, KI-Anweisungen, Vorlagen-Ideen. |
+| `60-PARA/Resources/` | Referenzmaterial, Vorlagen-Ideen, generierte Übersichten (Vault-Inventar, Vault-Fulltext). |
 | `60-PARA/Archive/` | Abgeschlossene Projekte und inaktive Notizen. |
-| `70-Meta/` | `Templates/`, `Skills/`, Vault Guide und KI-Anweisungen. |
+| `70-Meta/` | `Templates/`, Vault Guide, Nutzerprofil und Tag-Taxonomie. |
 | `80-Assets/` | Bilder, Anhänge, exportierte Dateien. |
+| `99-System/` | Maschinenraum, strikt getrennt von Inhalt und PARA: `Skills/` (Skill-Anweisungen), `Skripte/` (Python-Skripte), `Config/` (KI-Anweisungen, System-Skills-Register, `scratch_skills.json`). |
 
 ---
 
@@ -81,7 +82,7 @@ Beantwortet: *Was denke ich darüber?*
 - Entsteht emergent wenn ≥5 Notes sinnvoll zusammengefasst werden können
 
 ### AI Instruction (`type: ai_instruction`)
-- Beinhaltet Verhaltensregeln, Prompts und Handlungsanweisungen für KI-Modelle im Vault (z. B. `70-Meta/KI-Anweisungen.md` sowie archivierte KI-Anweisungsdateien in `60-PARA/Resources/Alte_KI-Anweisungen/`).
+- Beinhaltet Verhaltensregeln, Prompts und Handlungsanweisungen für KI-Modelle im Vault (z. B. `99-System/Config/KI-Anweisungen.md`). Historische Anweisungen wurden in der aktuellen Version V4 gelöscht.
 
 ---
 

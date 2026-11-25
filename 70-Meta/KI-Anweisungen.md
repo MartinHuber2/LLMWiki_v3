@@ -266,8 +266,8 @@ Nach **jeder Aussage**, die aus einer bestimmten Aussage in einem Video hergelei
 AI-Chat-Quellen (NotebookLM) sind Sonderfälle, da das Rohmaterial selbst eine KI-Synthese ist:
 
 - **Primärbeleg**: Der ai-chat-Output selbst wird wie jede andere Quelle per Q-Ref belegt — die Rohdatei liegt in `10-Raw/`, der Q-Anker zeigt auf die Stelle im Fließtext.
-- **Sekundärbelege (NotebookLM zitiert externe Quellen)**: Im NotebookLM-Output sind Quellenangaben als `($"..."`)-Marker gesetzt (z.B. `($"Wikipedia-Artikel Trilobiten"`)). Diese werden während des Ingests **unverändert in Fußnoten** konvertiert. Sie bleiben Fußnoten, weil sie Belege zweiter Hand sind — die KI hat die referenzierte Quelle nicht direkt gelesen.
-- **Konvertierung beim Ingest**: Die KI wandelt `($"Beschreibung")` in `[^n]: Beschreibung` um. Bei Markern mit Link — `($"[Titel](url)")` — bleibt der Link erhalten: `[^n]: [Titel](url)`. Die Fußnoten werden am Ende der jeweiligen Notiz gesammelt, nicht im Fließtext verteilt.
+- **Sekundärbelege (NotebookLM zitiert externe Quellen)**: Im NotebookLM-Output sind Quellenangaben als Zitier-Marker `($"..."`)- oder `(&"..."`)-Marker gesetzt (Vorzeichen konfigurierbar, Stand 2026-08-17: `&`; z.B. `(&"Wikipedia-Artikel Trilobiten"`)). Diese werden während des Ingests **unverändert in Fußnoten** konvertiert. Sie bleiben Fußnoten, weil sie Belege zweiter Hand sind — die KI hat die referenzierte Quelle nicht direkt gelesen.
+- **Konvertierung beim Ingest**: Die KI wandelt `($"Beschreibung")` bzw. `(&"Beschreibung")` in `[^n]: Beschreibung` um. Bei Markern mit Link — `($"[Titel](url)")` bzw. `(&"[Titel](url)")` — bleibt der Link erhalten: `[^n]: [Titel](url)`. Beide Marker-Varianten werden gleich behandelt (Rohdateien können sie mischen). Die Fußnoten werden am Ende der jeweiligen Notiz gesammelt, nicht im Fließtext verteilt.
 
 ---
 

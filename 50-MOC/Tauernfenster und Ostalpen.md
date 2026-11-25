@@ -55,6 +55,9 @@ updated: 2026-08-10
 - [[Furtschaglschiefer]] — >700 Mio. Jahre alte Schwarzschiefer der Greiner Serie
 - [[Diskordanz am Pfitscher Joch]] — der Viertelmilliarden-Jahre-Sprung im Gelände
 - [[Pfitscher Bergsturz]] — nacheiszeitliche Talverriegelung mit katastrophalem Dammbruch um 1100 n. Chr.
+- [[Haselgebirge (Oberostalpin)]] — die evaporitische Mélange als Abscherhorizont der Nördlichen Kalkalpen
+- [[Abscherhorizont]] — der Salz-Gleitfilm, auf dem die Deckenstapelung abglitt
+- [[Exhumierung der Salzlagerstätten]] — miozäne Tauernfenster-Hebung bringt das Steinsalz an die Oberfläche
 
 ## Narrative Notes
 
@@ -74,5 +77,6 @@ updated: 2026-08-10
 ## Verwandte MOCs
 
 - [[Wilson-Zyklus und Ozeanreinkarnation]] — die Alpen als Wilson-Zyklus: Ozeanöffnung und -schließung
+- [[Salztektonik im Salzkammergut]] — Salztektonik: Haselgebirge, Diapirismus, Exhumierung der Salzlagerstätten
 - [[Schmirntal]] — Regionalgeschichte Tirols am Westrand des Tauernfensters
 - [[_Index MOC]]

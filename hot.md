@@ -1,22 +1,26 @@
 ---
 title: Hot Cache
-updated: 2026-08-17
+updated: 2026-08-25
 ---
 ## Recent Activity
 
-- 2026-08-17: Cross-linker — Vault-Scan durchgeführt: 37 ungebundene Erwähnungen über 18 Notizseiten identifiziert und Querverweise/Relationships vorbereitet; 0 Waisen-Notizen verbleiben.
-- 2026-08-15: ZK-ingest — PBS-Eons-Videos "How Brawn Led to Brains" und "How Mountains Make Evolution Weird" ingestiert. 2 Literature-, 2 Narrative-, 23 Permanent-Notes zur Nervensystem-/Gehirnevolution (Brawn→Brains, Kambrium-Explosion, Haootia) und zur Gebirgsdiversität (eozäne Primaten, Omomyoiden, Refugia) + 2 neue MOCs (Evolution der Gehirne, Eozäne Primaten und Gebirgsdiversität).
-- 2026-08-15: ZK-ingest — LivingZoo-Video "Why 99% Of Animals Are Symmetrical" ingestiert. 1 Literature-, 3 Narrative-, 14 Permanent-Notes zum Thema Tierkörperbaupläne erstellt (Körperachsen, bilaterale/radiale Symmetrie, Hox-Gene, Nodal/Pitx2, Nodal-Cilien, Situs inversus, Asymmetrie) + neuer MOC "Symmetrie im Tierreich".
-- 2026-08-15: ZK-ingest — Detaillierte Version der Quelle „17_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf“ ingestiert. Neue Notizen zum Bildungsbegriff, zur historischen Begriffsentwicklung, zur Subjektkonstitution und zu Paideia/selbstüberschreitender Bildung ergänzt; Fokus auf die Begriffs- und Wissensgrundlagen.
-- 2026-08-15: ZK-ingest — Waiting-PDF „17_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf“ nach gleichem Namen in Markdown konvertiert, in das Raw-Archiv verschoben und als verarbeitete Quelle im Manifest registriert. Da die inhaltliche Quelle bereits durch die vorhandenen Bildungs-Notizen abgedeckt ist, wurde kein zweiter Note-Satz erzeugt.
-- 2026-08-15: ZK-ingest — Finaler Reingest der PDF „Bildung in der digitalisierten Gesellschaft“ nach sauberem Reset. 1 Literature-Note, 1 Narrative-Note und 2 Permanent-Notes neu erstellt; Fokus auf Digitalisierung, Mediatisierung, Vernetzung und Seamless Learning.
-- 2026-08-10: ZK-ingest — Tauernfenster (Exkursion Pfitschtal) ingestiert. OCR-Extrakt eines gescannten PDFs (neues Skript 60-PARA/Resources/Skripte/pdf-ocr.py, Tesseract + deu). 1 Literature-, 2 Narrative-, 6 Permanent-Notes erstellt, 3 Permanent-/Narrative-Notes aktualisiert, MOC erweitert.
-- 2026-08-10: ZK-ingest — Reissenschuh (NotebookLM 2) ingestiert. Erweiterte Ausgabe mit EMOD-SLAP-Details, DGNSS, Kalktuff/SAL als Stabilitätsindikatoren, Transferierbarkeit auf Steinlehnen-Rutschung. 1 Literature-, 1 Narrative-, 1 Permanent-Note erstellt, 4 Permanent-Notes aktualisiert.
-- 2026-08-10: Wiki-lint — Vault Health Check. 0 Orphans, 0 Broken Links, 0 Frontmatter-Issues. 2 fragmentierte Tag-Cluster (#Geschichte 0.103, #Tirol 0.148).
+- 2026-10-10: ZK-ingest ? Ingest von 'Alpen.pdf' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 6 Permanent-Notes (8 Seiten): Alpine Orogenese (Adria/Europa Kollision), Piemont-Ligurischer Ozean, Valais-Ozean, Ophiolithe, Zentralostalpin, Unterostalpin. Updates: N?rdliche Kalkalpen, Meliata-Ozean. Manifest: 35 Sources.
+- 2026-10-10: ZK-ingest ? Ingest von 'Kultur- und Naturführer Ennstal (In Flussrichtung).md' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 5 Permanent-Notes (7 Seiten): Ennsburg Mandling, ?blarn Walchental-Bergbau, Trattenbacher Taschenfeitel (UNESCO), Eisenwurzen (Hammerherren), Lauriacum (Enns). Manifest: 34 Sources.
+- 2026-10-10: ZK-ingest ? Ingest von 'Episode 8_ Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 9 Permanent-Notes (11 Seiten): P?rgschachen Moor, ReNatur Enns (Biber), St?rungs?kologie (Knallwand), Infrastrukturelle Fixierung (Mandling/B320), Talbach (Bergbaualtlast), Moorentw?sserung, Trittsteine, Denkmalschutz. Manifest: 33 Sources.
+- 2026-08-25: ZK-ingest — Ingest von 'Episode 6_ Das Recht und der Zorn der Knappen – Schladminger Bergbau und Bauernkrieg 1525.md' (Waiting_For_Ingestion → 10-Raw). 1 Literature-, 1 Narrative- und 3 Permanent-Notes (5 Seiten): Schladminger Bergbrief 1408 (Feuersetzen/Raitungen/Frone, Froner vs. Gewerke), Metallurgie (Reichbleischmelzen→Abtreiben→Feinbrennen→Brandsilber >15 Loth; Saigern/Krummöfen→Scheibenkupfer), süddeutsches Kapital (Sitzinger/Prantmair/Weitmoser), Bauernkrieg 1525 (Priester Franz, Bund/Covenant-Spieß, 24 Artikel, Gaishorn, Niederbrennen durch Salm, Gabbrief 1526). Cross-refs: Reichsreform 1495 / Ewiger Landfrieden. Manifest: 32 Sources / 172 Pages.
+- 2026-08-25: ZK-ingest — Ingest Episode 5: Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr (Waiting_For_Ingestion → 10-Raw). 1 Literature-, 1 Narrative- und 4 Permanent-Notes (6 Seiten): Radstadt Ringmauer (Rundtürme), Steyr Spornstadt/Promontory Town, schmale/breite Mauer, Opus spicatum, Doppelturmtore/Barbakane/Wachtürme, Babenberger-Ostarrîcchi. Manifest: 31 Sources / 167 Pages.
+- 2026-08-25: ZK-ingest — Ingest Episode 4 (Waiting_For_Ingestion → 10-Raw). Norischer Limes (Annona militaris an Virunum→Iuvavum), Fluchtburg (zivil nicht militärisch), Annona militaris (Logistik bestimmt Straßen-Geometrie), Burgstall. Manifest: 30 Sources / 161 Pages.
 
 ## Active Threads
 
+- Ennstal / Sölkpass-Korridor: prähistorische Transhumanz-Route (6000 Jahre), Brandopferplatz 1999/2000, sakrale Liminalität; neuer Cluster im geisteswissenschaftlichen Archäologie-Tektonik-Overhead. Verknüpfung mit Peaks-of-the-Balkans-Transformation und den Hochalpin-Studien.
+- Peaks of the Balkans & Westbalkan-Transformation: Geopolitischer Friedenspfad, Abbau von Grenzbarrieren im Hochgebirge, Wandel von befestigten Cold-War-Zonen (Hoxha-Bunker in Albanien) zu transnationaler Kooperation und Tourismusökonomie.
 - Tauernfenster-Exkursion Pfitschtal: 4-Phasen-Deformationsgeschichte, Zerrklüfte/Mineralisation, Pfitscher Bergsturz als Katastrophenarchiv.
+- Salztektonik im Salzkammergut: Haselgebirge als Abscherhorizont, Diapirismus-Modelle (Piercement), Hallstatt-Strike-Slip, Exhumierung über die Tauernfenster-Hebung — neuer Themenstrang, Verknüpfung mit Reissenschuh-/Tauernfenster-Netz läuft an.
+- Ausseerland: Bad-Aussee-Anomalie (übertieftes Becken statt Salzstock, Traungletscher 15 km entlang Dachstein-Decke, Gilbert-Typ-Delta), Höhlenbären-Isotopie (MIS-3-Refugien, sympatrische Koexistenz zweier Bärenformen), Michlhallberg (einzige alpine römische Salzstation) — regionaler Cluster im Aufbau.
+- Kulturgeschichte des Ausseerlandes: Sommerfrische/Wiener Moderne (Frauennetzwerke, Salzburger Festspiele, Kollaps 1938/Arisierung), Volksmusik (Paschen, Rasplwerk, Pfeifertag), Fasching (UNESCO 2017), Sakral-/Profanarchitektur, Sonderauftrag Linz/Altaussee — neuer Cluster, Montangeschichte als Unterbau (Salinenlogistik-MOC).
+- Lernskript-Reihe (Folgen 1–17, vollständig ingestiert): Herrschafts-/Sakralpolitik (Burg Pflindsberg, Ägidius-Neubau 1434), Frauennetzwerke und Widerstand, Infrastruktur der Moderne (Jung-Wien-Kreis-Hub neu), Energiesystem (Seeklaus, Gradieranlage), Salinentechnik (Kolbendruckpumpe), Beckengeologie (Reitern-Bohrung, Hole of Bad Aussee), Fasching-Ethnologie (Trommelweiber, Auerböck-Typologie), Salztektonik (Polyhalit-40Ar/39Ar, Q3-Rheologie), Biogeographie (FFH-Richtlinie, Schönberg-Höhlensystem 140 km), römische Salzlogistik (Knüppelwege, Hipposandalen, Fanum-Laiancorum-Hypothese), Strukturwandel-Cluster (DLA 28,5 %, Zweitwohnsitze 38,7 % — Gentrifizierung/Geisterstadt-Effekte). Barbarakapelle: Jahresangabe 1934 (Folge 12) vs. 1935 (Folge 1) — als `^[ambiguous]` markiert, 1935 übernommen. Salzofenhöhle-Seite nach versehentlicher Überschreibung um Details (Ehrenberg-Grabung 1950–64, Moustérien-Jagdstation, MIS-3-Datierung) rekonstruiert. Offen: Natura-2000-Gebietsdaten-Divergenz AT2206000/71.328 ha vs. AT2243000/23.953 ha — ^[ambiguous], beide Varianten quellengetreu.
+- Salinenlogistik und Montangeschichte: Sudpfannen 1280 → Hallamtsordnung 1523 → Triftkanal 1549 → Reiflinger Rechen 1567–70 → Soleleitung 1595–1607 → Bahn 1877 → Salinenende 1983; Sonderauftrag-Linz-Depot 1943–45 mit Bergleute-Sabotage April 1945 — neuer Cluster, verknüpft Salztektonik und Kulturgeschichte.
 - Reissenschuh-Rutschung: Bewegungsraten divergieren zwischen Quellen (0,6–0,8 / >3 m vs. ~0,6 / >1,2 m) — als `^[ambiguous]` markiert. Klärung durch weitere Quellen wünschenswert.
 - Geologische Tiefenstruktur Schmirntal: Tauernfenster-Exhumation, Brenner-Normalverwerfung, Quellhydrochemie weiter im Aufbau.
 
@@ -27,7 +31,16 @@ updated: 2026-08-17
 - Gebirge verzerren den Fossilbericht: Höhen- und Habitatvariation treiben Speziation und schaffen Refugia — Aussterben ist kein An/Aus-Schalter (How Mountains Make Evolution Weird).
 - Der Pfitscher Bergsturz staute einen 8-km-See, dessen Dammbruch um 1100 n. Chr. 70 Mio m³ Wasser über Nacht entleerte — Seesedimente und Ortsnamen (Überwasser) konservieren das Ereignis.
 - Die Reissenschuh-Rutschung ist das am besten dokumentierte DSGSD-Beispiel der Ostalpen und methodischer Vorreiter für Monitoring-Transferierbarkeit.
+- Das Haselgebirge (Oberperm bis Untertrias, ca. 255–251 Ma) ist kein einfaches Salzlager, sondern ein tektonischer Salz-Gleitfilm: Als Abscherhorizont der Nördlichen Kalkalpen deformierte es bei nur ~2,5 MPa Paläospannung und >240 °C zu Ultramyloniten; seine Exhumierung hängt kausal an der miozänen Tauernfenster-Hebung und der lateralen Ost-Extrusion.
+- Die Bad-Aussee-Anomalie ist ein Lehrstück geophysikalischer Ambiguität: Gravimetrie/Magnetik suggerierten einen Salzstock, die Bohrung Reitern 1 (1998, 880 m) fand keinerlei Evaporite — stattdessen eines der tiefsten glazial übertieften Becken der Ostalpen.
 
 ## Flagged Contradictions
 
+- Deformationstemperatur des Haselgebirges: Tektonik-Bad-Aussee-Quelle (Q1) nennt > 240 °C, Podcast-1-bis-3-Quelle (Q2) 180–240 °C — beide berufen sich auf Paläopiezometrie am Steinsalz; in „Deformation und Paläopiezometrie im Steinsalz" als ^[ambiguous]-Callout ausgewiesen, offen.
 - Reissenschuh Bewegungsraten: Schmirn-Podcasts-Quelle (0,6–0,8 m/Jahr, Spitzen >3 m) vs. NotebookLM-2-Ausgabe (~0,6 m/Jahr, Spitzen >1,2 m). Offen, ob Messzeitraum- oder Sektor-abhängig.
+
+## Ingest: Alpen (Froitzheim) [2026-10-10]
+- **Quelle**: `10-Raw/Alpen.pdf` (52 Seiten Markdown in `10-Raw/Alpen.md`)
+- **Erstellte Notizen**: 58 Notizen (1 Literature Note, 4 Narrative Notes, 51 Permanent Notes, 2 MOCs)
+- **MOCs**: [[50-MOC/Alpentektonik und Geodynamik]], [[50-MOC/Ostalpiner Deckenstapel]]
+- **Status**: Vollständig verifiziert (Staging leer, Archvierung vollständig, Q-Links valide, Rel_AI: 1, Log aktualisiert).

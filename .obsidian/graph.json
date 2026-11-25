@@ -3,20 +3,35 @@
   "search": "",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:20-Literature  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:30-Narrative  ",
+      "color": {
+        "a": 1,
+        "rgb": 255
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.314934099692796,
+  "repelStrength": 8.00614408879199,
+  "linkStrength": 0.886631651967099,
   "linkDistance": 250,
-  "scale": 0.12835338448510475,
-  "close": false
+  "scale": 3.1294376594987705,
+  "close": true
 }

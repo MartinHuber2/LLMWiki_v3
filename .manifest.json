@@ -1,165 +1,567 @@
-﻿{
-    "version":  1,
-    "sources":  {
-                    "10-Raw/Schmirn Podcasts (Quelle).md":  {
-                                                                "content_hash":  "sha256:placeholder",
-                                                                "last_ingested":  "2026-08-09T00:00:00",
-                                                                "pages_produced":  [
-                                                                                       "20-Literature/Schmirn Podcasts.md",
-                                                                                       "30-Narrative/Das Schmirntal als geologisches Labor des Tauernfensters.md",
-                                                                                       "30-Narrative/Wie der Bergkristall vom Riepenkar ein prÃ¤historisches Handelsnetz erschloss.md",
-                                                                                       "30-Narrative/Zwischen Pass und Pfarre - Wie politische Grenzen den Totenweg erzwangen.md"
-                                                                                   ],
-                                                                "source_type":  "ai-chat",
-                                                                "project":  null
-                                                            },
-                    "10-Raw/Reissenschuh.md":  {
-                                                   "content_hash":  "sha256:placeholder",
-                                                   "last_ingested":  "2026-08-10T00:00:00",
-                                                   "pages_produced":  [
-                                                                          "20-Literature/Reissenschuh (NotebookLM).md"
-                                                                      ],
-                                                   "source_type":  "ai-chat",
-                                                   "project":  null
-                                               },
-                    "10-Raw/Reissenschuh (NotebookLM 2).md":  {
-                                                                  "content_hash":  "sha256:placeholder",
-                                                                  "last_ingested":  "2026-08-10T00:00:00",
-                                                                  "pages_produced":  [
-                                                                                         "20-Literature/Reissenschuh (NotebookLM 2).md",
-                                                                                         "30-Narrative/Der Reissenschuh als Referenzmodell tiefgreifender Hangdeformationen.md",
-                                                                                         "40-Permanent/EMOD-SLAP.md"
-                                                                                     ],
-                                                                  "source_type":  "ai-chat",
-                                                                  "project":  null
-                                                              },
-                    "10-Raw/Field trip to the Tauern Window.pdf":  {
-                                                                       "content_hash":  "sha256:placeholder",
-                                                                       "last_ingested":  "2026-08-09T00:00:00",
-                                                                       "pages_produced":  [
-                                                                                              "20-Literature/Tauern Window (Field Guide).md",
-                                                                                              "30-Narrative/Entstehung der Ostalpen entlang des TRANSALP-Profils.md",
-                                                                                              "30-Narrative/Das Tauernfenster als tektonisches Exhumationsfenster.md",
-                                                                                              "30-Narrative/Die Brenner-Normalverwerfung und die Exhumation der Ostalpen.md"
-                                                                                          ],
-                                                                       "source_type":  "pdf",
-                                                                       "project":  null
-                                                                   },
-                    "10-Raw/Tauernfenster (Quelle).md":  {
-                                                             "content_hash":  "sha256:placeholder",
-                                                             "last_ingested":  "2026-08-10T13:00:00",
-                                                             "pages_produced":  [
-                                                                                    "20-Literature/Tauernfenster (Exkursion Pfitschtal).md",
-                                                                                    "30-Narrative/Die Deformationsgeschichte des Tauernfensters in vier Phasen.md",
-                                                                                    "30-Narrative/Der Pfitscher Bergsturz und der verschwundene Stausee.md",
-                                                                                    "40-Permanent/Pfitscher Bergsturz.md",
-                                                                                    "40-Permanent/ZerrklÃ¼fte.md",
-                                                                                    "40-Permanent/Furtschaglschiefer.md",
-                                                                                    "40-Permanent/Konglomeratgneis.md",
-                                                                                    "40-Permanent/Geothermobarometrie.md",
-                                                                                    "40-Permanent/Diskordanz am Pfitscher Joch.md"
-                                                                                ],
-                                                             "source_type":  "pdf",
-                                                             "project":  null
-                                                         },
-                    "10-Raw/1_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf":  {
-                                                                                           "content_hash":  "sha256:placeholder",
-                                                                                           "last_ingested":  "2026-08-15T15:00:00",
-                                                                                           "pages_produced":  [
-                                                                                                                  "20-Literature/Bildung in der digitalisierten Gesellschaft.md",
-                                                                                                                  "30-Narrative/Bildung in einer vernetzten und mediatisierten Lebenswelt.md",
-                                                                                                                  "40-Permanent/Mediatisierung und Digitalisierung.md",
-                                                                                                                  "40-Permanent/Seamless Learning.md"
-                                                                                                              ],
-                                                                                           "source_type":  "pdf",
-                                                                                           "project":  null
-                                                                                       },
-"10-Raw/17_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf":  {
-                                                                                            "content_hash":  "sha256:3A3354BEB71815131A591694CDDB8BF37C76C8E89B34FA5D512AACD575480A87",
-                                                                                            "last_ingested":  "2026-08-15T16:06:00",
-                                                                                            "pages_produced":  [
-                                                                                                                   "20-Literature/Bildung in der digitalisierten Gesellschaft.md",
-                                                                                                                   "30-Narrative/Bildung in einer vernetzten und mediatisierten Lebenswelt.md",
-                                                                                                                   "40-Permanent/Mediatisierung und Digitalisierung.md",
-                                                                                                                   "40-Permanent/Seamless Learning.md"
-                                                                                                               ],
-                                                                                            "source_type":  "pdf",
-                                                                                            "project":  null
-                                                                                        },
-                    "10-Raw/Why 99% Of Animals Are Symmetrical (And Why 1% Aren't).md":  {
-                                                                                           "content_hash":  "sha256:397BDE58C96865DE98FFAD8A9BE9EAA195628E0622932C1BF8A2888EEE784C10",
-                                                                                           "last_ingested":  "2026-08-15T20:54:54",
-                                                                                           "pages_produced":  [
-                                                                                                                  "20-Literature/Warum 99% aller Tiere symmetrisch sind.md",
-                                                                                                                  "30-Narrative/Wie ein Embryo aus eigener Kraft symmetrisch wird.md",
-                                                                                                                  "30-Narrative/Symmetrie als Konsequenz weniger Achsen.md",
-                                                                                                                  "30-Narrative/Asymmetrie als bewusste Abweichung vom billigen Standard.md",
-                                                                                                                  "40-Permanent/Körperachsen der Tiere.md",
-                                                                                                                  "40-Permanent/Bilaterale Symmetrie.md",
-                                                                                                                  "40-Permanent/Radiale Symmetrie.md",
-                                                                                                                  "40-Permanent/Cephalisation.md",
-                                                                                                                  "40-Permanent/Hox-Gene.md",
-                                                                                                                  "40-Permanent/Links-Rechts-Festlegung.md",
-                                                                                                                  "40-Permanent/Nodal-Cilien.md",
-                                                                                                                  "40-Permanent/Situs inversus.md",
-                                                                                                                  "40-Permanent/Bilateria.md",
-                                                                                                                  "40-Permanent/Ikaria wutjita.md",
-                                                                                                                  "40-Permanent/Sekundäre Radialsymmetrie der Echinodermen.md",
-                                                                                                                  "40-Permanent/Symmetrie als sparsames genetisches Encoding.md",
-                                                                                                                  "40-Permanent/Symmetrie als Konsequenz der Bewegung.md",
-                                                                                                                  "40-Permanent/Asymmetrie als abgeleitetes Merkmal.md",
-                                                                                                                  "40-Permanent/Cnidarier.md",
-                                                                                                                  "50-MOC/Symmetrie im Tierreich.md"
-                                                                                                              ],
-"source_type":  "video",
-                                                                                            "project":  null
-                                                                                        },
-                    "10-Raw/How Mountains Make Evolution Weird.md":  {
-                                                                       "content_hash":  "sha256:39E82270A770BCEE7E565B5B6D45FD569FDB27F2BF958C0ABD9C8669FF74AEB9",
-                                                                       "last_ingested":  "2026-08-15T20:54:54",
-                                                                       "pages_produced":  [
-                                                                                              "20-Literature/How Mountains Make Evolution Weird.md",
-                                                                                              "30-Narrative/Wie Gebirge die Evolutionsgeschichte schreiben.md",
-                                                                                              "40-Permanent/Gebirge als Motoren der Biodiversität.md",
-                                                                                              "40-Permanent/Speziation durch Habitatvariation.md",
-                                                                                              "40-Permanent/Refugia.md",
-                                                                                              "40-Permanent/Eozäne Primaten Nordamerikas.md",
-                                                                                              "40-Permanent/Omomyoiden.md",
-                                                                                              "40-Permanent/Anaptomorphine und Omomyine.md",
-                                                                                              "40-Permanent/Multituberculata.md",
-                                                                                              "40-Permanent/Time-Averaging in Sedimenten.md",
-                                                                                              "40-Permanent/Adapoidea.md",
-                                                                                              "50-MOC/Eozäne Primaten und Gebirgsdiversität.md"
-                                                                                          ],
-                                                                       "source_type":  "video",
-                                                                       "project":  null
-                                                                   },
-                    "10-Raw/How Brawn Led to Brains.md":  {
-                                                            "content_hash":  "sha256:AA801E36F8BB86B320D54BFB7580E45BA2BAC247166B146B420BDE1FA63FC8AF",
-                                                            "last_ingested":  "2026-08-15T20:54:54",
-                                                            "pages_produced":  [
-                                                                                   "20-Literature/How Brawn Led to Brains.md",
-                                                                                   "30-Narrative/Wie Muskeln zu Gehirnen führten.md",
-                                                                                   "40-Permanent/Gehirn als zentraler Verarbeitungshub.md",
-                                                                                   "40-Permanent/Ursprung der Nervensysteme.md",
-                                                                                   "40-Permanent/Evolution des Nervensystems.md",
-                                                                                   "40-Permanent/Fossile Hirne des Kambriums.md",
-                                                                                   "40-Permanent/Kambrium-Explosion.md",
-                                                                                   "40-Permanent/Burgess Shale.md",
-                                                                                   "40-Permanent/Molekulare Uhr.md",
-                                                                                   "40-Permanent/Choanoflagellaten.md",
-                                                                                   "40-Permanent/Haootia.md",
-                                                                                   "40-Permanent/Gehirne brauchen Muskeln.md",
-                                                                                   "40-Permanent/Nervensystem.md",
-                                                                                   "40-Permanent/Neuronen-Netz.md",
-                                                                                   "50-MOC/Evolution der Gehirne.md"
-                                                                               ],
-                                                            "source_type":  "video",
-                                                            "project":  null
-                                                        }
-                },
-"stats":  {
-                  "total_sources_ingested":  10,
-                  "total_pages":  78
-              }
+{
+  "version": 1,
+  "sources": {
+    "10-Raw/Schmirn Podcasts (Quelle).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-09T00:00:00",
+      "pages_produced": [
+        "20-Literature/Schmirn Podcasts.md",
+        "30-Narrative/Das Schmirntal als geologisches Labor des Tauernfensters.md",
+        "30-Narrative/Wie der Bergkristall vom Riepenkar ein prÃ¤historisches Handelsnetz erschloss.md",
+        "30-Narrative/Zwischen Pass und Pfarre - Wie politische Grenzen den Totenweg erzwangen.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Reissenschuh.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-10T00:00:00",
+      "pages_produced": [
+        "20-Literature/Reissenschuh (NotebookLM).md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Reissenschuh (NotebookLM 2).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-10T00:00:00",
+      "pages_produced": [
+        "20-Literature/Reissenschuh (NotebookLM 2).md",
+        "30-Narrative/Der Reissenschuh als Referenzmodell tiefgreifender Hangdeformationen.md",
+        "40-Permanent/EMOD-SLAP.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Field trip to the Tauern Window.pdf": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-09T00:00:00",
+      "pages_produced": [
+        "20-Literature/Tauern Window (Field Guide).md",
+        "30-Narrative/Entstehung der Ostalpen entlang des TRANSALP-Profils.md",
+        "30-Narrative/Das Tauernfenster als tektonisches Exhumationsfenster.md",
+        "30-Narrative/Die Brenner-Normalverwerfung und die Exhumation der Ostalpen.md"
+      ],
+      "source_type": "pdf",
+      "project": null
+    },
+    "10-Raw/Tauernfenster (Quelle).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-10T13:00:00",
+      "pages_produced": [
+        "20-Literature/Tauernfenster (Exkursion Pfitschtal).md",
+        "30-Narrative/Die Deformationsgeschichte des Tauernfensters in vier Phasen.md",
+        "30-Narrative/Der Pfitscher Bergsturz und der verschwundene Stausee.md",
+        "40-Permanent/Pfitscher Bergsturz.md",
+        "40-Permanent/ZerrklÃ¼fte.md",
+        "40-Permanent/Furtschaglschiefer.md",
+        "40-Permanent/Konglomeratgneis.md",
+        "40-Permanent/Geothermobarometrie.md",
+        "40-Permanent/Diskordanz am Pfitscher Joch.md"
+      ],
+      "source_type": "pdf",
+      "project": null
+    },
+    "10-Raw/1_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-15T15:00:00",
+      "pages_produced": [
+        "20-Literature/Bildung in der digitalisierten Gesellschaft.md",
+        "30-Narrative/Bildung in einer vernetzten und mediatisierten Lebenswelt.md",
+        "40-Permanent/Mediatisierung und Digitalisierung.md",
+        "40-Permanent/Seamless Learning.md"
+      ],
+      "source_type": "pdf",
+      "project": null
+    },
+    "10-Raw/17_TFLE1 Bildung in der digitalisierten Gesellschaft.pdf": {
+      "content_hash": "sha256:3A3354BEB71815131A591694CDDB8BF37C76C8E89B34FA5D512AACD575480A87",
+      "last_ingested": "2026-08-15T16:06:00",
+      "pages_produced": [
+        "20-Literature/Bildung in der digitalisierten Gesellschaft.md",
+        "30-Narrative/Bildung in einer vernetzten und mediatisierten Lebenswelt.md",
+        "40-Permanent/Mediatisierung und Digitalisierung.md",
+        "40-Permanent/Seamless Learning.md"
+      ],
+      "source_type": "pdf",
+      "project": null
+    },
+    "10-Raw/Why 99% Of Animals Are Symmetrical (And Why 1% Aren't).md": {
+      "content_hash": "sha256:397BDE58C96865DE98FFAD8A9BE9EAA195628E0622932C1BF8A2888EEE784C10",
+      "last_ingested": "2026-08-15T20:54:54",
+      "pages_produced": [
+        "20-Literature/Warum 99% aller Tiere symmetrisch sind.md",
+        "30-Narrative/Wie ein Embryo aus eigener Kraft symmetrisch wird.md",
+        "30-Narrative/Symmetrie als Konsequenz weniger Achsen.md",
+        "30-Narrative/Asymmetrie als bewusste Abweichung vom billigen Standard.md",
+        "40-Permanent/Körperachsen der Tiere.md",
+        "40-Permanent/Bilaterale Symmetrie.md",
+        "40-Permanent/Radiale Symmetrie.md",
+        "40-Permanent/Cephalisation.md",
+        "40-Permanent/Hox-Gene.md",
+        "40-Permanent/Links-Rechts-Festlegung.md",
+        "40-Permanent/Nodal-Cilien.md",
+        "40-Permanent/Situs inversus.md",
+        "40-Permanent/Bilateria.md",
+        "40-Permanent/Ikaria wutjita.md",
+        "40-Permanent/Sekundäre Radialsymmetrie der Echinodermen.md",
+        "40-Permanent/Symmetrie als sparsames genetisches Encoding.md",
+        "40-Permanent/Symmetrie als Konsequenz der Bewegung.md",
+        "40-Permanent/Asymmetrie als abgeleitetes Merkmal.md",
+        "40-Permanent/Cnidarier.md",
+        "50-MOC/Symmetrie im Tierreich.md"
+      ],
+      "source_type": "video",
+      "project": null
+    },
+    "10-Raw/How Mountains Make Evolution Weird.md": {
+      "content_hash": "sha256:39E82270A770BCEE7E565B5B6D45FD569FDB27F2BF958C0ABD9C8669FF74AEB9",
+      "last_ingested": "2026-08-15T20:54:54",
+      "pages_produced": [
+        "20-Literature/How Mountains Make Evolution Weird.md",
+        "30-Narrative/Wie Gebirge die Evolutionsgeschichte schreiben.md",
+        "40-Permanent/Gebirge als Motoren der Biodiversität.md",
+        "40-Permanent/Speziation durch Habitatvariation.md",
+        "40-Permanent/Refugia.md",
+        "40-Permanent/Eozäne Primaten Nordamerikas.md",
+        "40-Permanent/Omomyoiden.md",
+        "40-Permanent/Anaptomorphine und Omomyine.md",
+        "40-Permanent/Multituberculata.md",
+        "40-Permanent/Time-Averaging in Sedimenten.md",
+        "40-Permanent/Adapoidea.md",
+        "50-MOC/Eozäne Primaten und Gebirgsdiversität.md"
+      ],
+      "source_type": "video",
+      "project": null
+    },
+    "10-Raw/How Brawn Led to Brains.md": {
+      "content_hash": "sha256:AA801E36F8BB86B320D54BFB7580E45BA2BAC247166B146B420BDE1FA63FC8AF",
+      "last_ingested": "2026-08-15T20:54:54",
+      "pages_produced": [
+        "20-Literature/How Brawn Led to Brains.md",
+        "30-Narrative/Wie Muskeln zu Gehirnen führten.md",
+        "40-Permanent/Gehirn als zentraler Verarbeitungshub.md",
+        "40-Permanent/Ursprung der Nervensysteme.md",
+        "40-Permanent/Evolution des Nervensystems.md",
+        "40-Permanent/Fossile Hirne des Kambriums.md",
+        "40-Permanent/Kambrium-Explosion.md",
+        "40-Permanent/Burgess Shale.md",
+        "40-Permanent/Molekulare Uhr.md",
+        "40-Permanent/Choanoflagellaten.md",
+        "40-Permanent/Haootia.md",
+        "40-Permanent/Gehirne brauchen Muskeln.md",
+        "40-Permanent/Nervensystem.md",
+        "40-Permanent/Neuronen-Netz.md",
+        "50-MOC/Evolution der Gehirne.md"
+      ],
+      "source_type": "video",
+      "project": null
+    },
+    "10-Raw/Tektonik Bad Aussee.md": {
+      "pages_produced": [
+        "20-Literature/Tektonik Bad Aussee.md",
+        "30-Narrative/Das Haselgebirge als Abscherhorizont der Nördlichen Kalkalpen.md",
+        "30-Narrative/Diapirismus und Exhumierung der Salzkörper des Salzkammerguts.md",
+        "40-Permanent/Haselgebirge (Oberostalpin).md",
+        "40-Permanent/Abscherhorizont.md",
+        "40-Permanent/Nördliche Kalkalpen.md",
+        "40-Permanent/Meliata-Ozean.md",
+        "40-Permanent/Diapirismus von Salzkörpern.md",
+        "40-Permanent/Deformation und Paläopiezometrie im Steinsalz.md",
+        "40-Permanent/Exhumierung der Salzlagerstätten.md",
+        "50-MOC/Salztektonik im Salzkammergut.md"
+      ],
+      "project": null,
+      "source_type": "ai-chat",
+      "content_hash": "sha256:37A930A5EC1ACA34FE83C54FAC2FDE2273659B3072CF5885C6193D6B540FDA36",
+      "last_ingested": "2026-08-17T19:53:22"
+    },
+    "10-Raw/Podcast Bad Aussee Folge 2.md": {
+      "pages_produced": [
+        "20-Literature/Podcast Bad Aussee Folge 2.md",
+        "30-Narrative/Die Bad-Aussee-Anomalie - Vom vermuteten Salzstock zum übertieften Becken.md",
+        "30-Narrative/Die Höhlenfauna des Ausseerlandes als paläoökologisches Archiv.md",
+        "30-Narrative/Der Michlhallberg - Salzproduktion im Römischen Reich.md",
+        "40-Permanent/Bad Aussee Anomalie.md",
+        "40-Permanent/Glaziale Übertiefung.md",
+        "40-Permanent/Salzofenhöhle.md",
+        "40-Permanent/Höhlenbär (Ursus spelaeus eremus).md",
+        "40-Permanent/Isotopenbiogeochemie.md",
+        "40-Permanent/Michlhallberg.md",
+        "40-Permanent/Römische Salzproduktion in den Ostalpen.md",
+        "50-MOC/Ausseerland.md"
+      ],
+      "project": null,
+      "source_type": "ai-chat",
+      "content_hash": "sha256:FE93D1D7FFD8881D50CEB49D4885A56A5CAB4D7A9CE5FB030FB1BCE27F8B5DD0",
+      "last_ingested": "2026-08-17T20:14:57"
+    },
+    "10-Raw/Podcast 4 bis 17.md": {
+      "pages_produced": [
+        "20-Literature/Podcast 4 bis 17.md",
+        "30-Narrative/Vom Triftkanal zur Soleleitung - Die Logistik der Saline Aussee.md",
+        "30-Narrative/Sommerfrische und Wiener Moderne im Ausseerland.md",
+        "30-Narrative/Der Sonderauftrag Linz und die Rettung der Kunstschätze von Altaussee.md",
+        "30-Narrative/Volksmusik des Ausseerlandes - Vom Rasplwerk zum Pfeifertag.md",
+        "30-Narrative/Der Ausseer Fasching - Rügegericht im G'wand.md",
+        "30-Narrative/Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument.md",
+        "30-Narrative/Profane Architektur des Kammergutes - Kammerhof, Hofer-Haus und Fludergraben-Marmor.md",
+        "30-Narrative/Totes Gebirge - Karstplateau, Natura 2000 und Almwirtschaft.md",
+        "30-Narrative/Vom weißen Gold zur Erlebnislandschaft - Der sozioökonomische Wandel des Ausseerlandes.md",
+        "40-Permanent/Soleleitung.md",
+        "40-Permanent/Auseer Hallamtsordnung.md",
+        "40-Permanent/Reiflinger Rechen.md",
+        "40-Permanent/Kronprinz-Rudolf-Bahn.md",
+        "40-Permanent/Sonderauftrag Linz.md",
+        "40-Permanent/Salzbergwerk Altaussee.md",
+        "40-Permanent/Sommerfrische.md",
+        "40-Permanent/Wiener Moderne.md",
+        "40-Permanent/Arisierung.md",
+        "40-Permanent/Paschen.md",
+        "40-Permanent/Ausseer Tracht.md",
+        "40-Permanent/Ausseer Fasching.md",
+        "40-Permanent/Hierlatzkalk.md",
+        "40-Permanent/Gnadenstuhlaltar.md",
+        "40-Permanent/Kammerhof.md",
+        "40-Permanent/Totes Gebirge.md",
+        "40-Permanent/Natura 2000.md",
+        "50-MOC/Kulturgeschichte des Ausseerlandes.md",
+        "50-MOC/Salinenlogistik und Montangeschichte.md"
+      ],
+      "project": null,
+      "source_type": "ai-chat",
+      "content_hash": "sha256:A822EF2B90492076EEAE8835D7488B41CB0BB81C7581D2A072DC21DC7F2FB89A",
+      "last_ingested": "2026-08-17T21:45:00"
+    },
+    "10-Raw/Podcast 1 bis 3.md": {
+      "pages_produced": [
+        "20-Literature/Podcast 1 bis 3.md",
+        "30-Narrative/Vom bergmännischen Geheimnis zur isotopischen Diagnose - Das ostalpine Salinar.md",
+        "40-Permanent/Reichenhall-Formation.md",
+        "40-Permanent/Dachstein-Decke.md",
+        "40-Permanent/Untere Brettsteinbärenhöhle.md"
+      ],
+      "project": null,
+      "source_type": "ai-chat",
+      "content_hash": "sha256:D0515AA2231BD62845C6E087D3C3267F7F8ACD5EA89F53BF16472EC27179CFC0",
+      "last_ingested": "2026-08-17T21:15:50"
+    },
+    "10-Raw/Lernskript_ Ethnologische Analyse des Ausseer Faschings (Folge 11).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript 11 Ethnologische Analyse des Ausseer Faschings.md",
+        "40-Permanent/Trommelweiber.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/12 Die Alpen gleiten auf fließendem Salz (Interdisziplinäre Analyse des Ausseerlandes).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript 12 Die Alpen gleiten auf fließendem Salz.md",
+        "40-Permanent/Polyhalit.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/13 Juchzer Paschen und das weiße Gold (Interdisziplinäre Analyse des Ausseerlandes).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript 13 Juchzer Paschen und das weiße Gold.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Lernskript Folge 13_ Stratigraphie des Glaubens – Sakrale Architektur im Ausseerland.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript Folge 13 Stratigraphie des Glaubens - Sakrale Architektur im Ausseerland.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/15 Roms industrielle Salzgewinnung am Michlhallberg (Interdisziplinäre Analyse des Ausseerlandes).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript 15 Roms industrielle Salzgewinnung am Michlhallberg.md",
+        "40-Permanent/Knüppelweg.md",
+        "40-Permanent/Hipposandalen.md",
+        "40-Permanent/Fanum Laiancorum.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Lernskript Folge 15_ Profane Herrschaftsarchitektur und Kammergut-Verwaltung.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript Folge 15 Profane Herrschaftsarchitektur und Kammergut-Verwaltung.md",
+        "40-Permanent/Burg Pflindsberg.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Lernskript Folge 16_ Biogeographie und Natura 2000-Netzwerk im Toten Gebirge.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript Folge 16 Biogeographie und Natura 2000-Netzwerk im Toten Gebirge.md",
+        "40-Permanent/Schönberg-Höhlensystem.md",
+        "40-Permanent/FFH-Richtlinie.md",
+        "40-Permanent/Totes Gebirge mit Altausseer See (Natura 2000).md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/17 Raubkunst zwischen Bomben und Aktenbergen (Interdisziplinäre Analyse des Ausseerlandes).md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/17 Raubkunst zwischen Bomben und Aktenbergen.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Lernskript Folge 17_ Strukturwandel und Identität im modernen Ausseerland.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Lernskript Folge 17 Strukturwandel und Identität im modernen Ausseerland.md",
+        "40-Permanent/Strukturwandel im modernen Ausseerland.md",
+        "40-Permanent/Dialog Lebenswertes Altaussee.md",
+        "40-Permanent/Tourismus und Zweitwohnsitze im Ausseerland.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Montanarchäologische Exkursion_ Der Sandling – Bergbaugeschichte und Kunstrettung in Altaussee.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Montanarchäologische Exkursion Der Sandling - Bergbaugeschichte und Kunstrettung in Altaussee.md",
+        "40-Permanent/Ein Dorf wehrt sich.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Zettelkasten-Notiz_ Sozioökonomische Transformation des Ausseerlandes.md": {
+      "content_hash": "sha256:placeholder",
+      "last_ingested": "2026-08-18T14:30:00",
+      "pages_produced": [
+        "20-Literature/Zettelkasten-Notiz Sozioökonomische Transformation des Ausseerlandes.md",
+        "40-Permanent/Salinenmusik Altaussee.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/The epic hiking trail across Europe’s last great wilderness.md": {
+      "content_hash": "sha256:a7be35281fd99f2dfa48c27b218d367326ce9463adb90ed359ca8eb3d8c7dda6",
+      "last_ingested": "2026-08-25T22:01:00",
+      "pages_produced": [
+        "20-Literature/The epic hiking trail across Europe’s last great wilderness.md",
+        "30-Narrative/Der Peaks of the Balkans Trail - Vom Konfliktgebiet zum Friedenspfad.md",
+        "40-Permanent/Peaks of the Balkans Trail.md",
+        "40-Permanent/Verwunschene Berge (Balkan).md",
+        "40-Permanent/Bunkerlandschaft in Albanien.md",
+        "40-Permanent/Tourismusoekonomie im Westbalkan.md"
+      ],
+      "source_type": "markdown",
+      "project": null
+    },
+    "10-Raw/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht.md": {
+      "content_hash": "sha256:fd7d490b5fadc3ceaa172356f965fc68a17aef34d9f9120665dd5d96ce0420db",
+      "last_ingested": "2026-08-25T22:22:00",
+      "pages_produced": [
+        "20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht.md"
+      ],
+      "source_type": "markdown",
+      "project": null
+    },
+    "10-Raw/Episode 2_ Der Sölkpass als prähistorischer Korridor.md": {
+      "content_hash": "sha256:307665c968105f6f33f20872bab9be472db2d7fbe0bb01c499f0207b8add24c0",
+      "last_ingested": "2026-08-25T22:35:00",
+      "pages_produced": [
+        "20-Literature/Episode 2 - Der Sölkpass als prähistorischer Korridor.md",
+        "30-Narrative/Der Sölkpass als prähistorischer Korridor und Kulturraum.md",
+        "40-Permanent/Sölkpass.md",
+        "40-Permanent/Transhumanz.md",
+        "40-Permanent/Hochalpiner Brandopferplatz.md",
+        "40-Permanent/Liminalraum.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Episode 3_ Die Erschließung des Hochgebirges – Almwirtschaft auf dem Dachstein.md": {
+      "content_hash": "sha256:77c7e7ceb743c104db479a8e9892542fb9970f76cc3b1aeaf08a5d5553e27747",
+      "last_ingested": "2026-08-25T22:38:00",
+      "pages_produced": [
+        "20-Literature/Episode 3 - Die Erschließung des Hochgebirges – Bronzezeitliche Almwirtschaft auf dem Dachstein.md",
+        "30-Narrative/Die Dachsteinalmen als Bronzezeit-Lohnzinsinstitution der alpinen Wirtschaft.md",
+        "40-Permanent/Dachstein (Hochgebirge).md",
+        "40-Permanent/Königreich-Alm.md",
+        "40-Permanent/Bronzezeitliche Almhütte.md"
+      ],
+      "pages_updated": [
+        "40-Permanent/Transhumanz.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Episode 4_ Die römische Präsenz im Ennstal – Fluchtburgen, Passstraßen und Geopolitik.md": {
+      "content_hash": "sha256:386c4ba902de39c70a23f45e0675d79455251ad199ae064c8fb66bd746469030",
+      "last_ingested": "2026-08-25T22:42:00",
+      "pages_produced": [
+        "20-Literature/Episode 4 - Die römische Präsenz im Ennstal – Fluchtburgen, Passstraßen und Geopolitik.md",
+        "30-Narrative/Vom Transit zur Fluchtburg – Die römische und spätantike Transformations des Ennstals.md",
+        "40-Permanent/Norischer Limes.md",
+        "40-Permanent/Fluchtburg.md",
+        "40-Permanent/Annona militaris.md",
+        "40-Permanent/Burgstall.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Episode 5_ Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr.md": {
+      "content_hash": "sha256:b548a7b2b202f2574a71aac3ff5bf343b844f8d451b543a355d7940da1101597",
+      "last_ingested": "2026-08-25T23:32:00",
+      "pages_produced": [
+        "20-Literature/Episode 5 - Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr.md",
+        "30-Narrative/Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss.md",
+        "40-Permanent/Doppelturmtor.md",
+        "40-Permanent/Wachturm.md",
+        "40-Permanent/Rundturm (Stadtbefestigung).md",
+        "40-Permanent/Spornstadt.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Episode 6_ Das Recht und der Zorn der Knappen – Schladminger Bergbau und Bauernkrieg 1525.md": {
+      "content_hash": "sha256:f3456f24ade744325c6085c153ce335e33bdc1469ec74e500a3f8495a545d0b3",
+      "last_ingested": "2026-08-25T23:32:00",
+      "pages_produced": [
+        "20-Literature/Episode 6 - Das Recht und der Zorn der Knappen - Schladminger Bergbau und Bauernkrieg 1525.md",
+        "30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526.md",
+        "40-Permanent/Schladminger Bergbrief.md",
+        "40-Permanent/Reichbleischmelzen.md",
+        "40-Permanent/Bauernkrieg 1525.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Episode 8_ Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md": {
+      "content_hash": "sha256:ccdc313a7fc4420de07c2a70c50846298ae6276b321d228603ae579950333035",
+      "last_ingested": "2026-10-10T21:33:00",
+      "pages_produced": [
+        "20-Literature/Episode 8 - Die Enns als dynamisches ?kosystem ? Feuchtgebiete und modernes Flussraummanagement.md",
+        "30-Narrative/Die Enns zwischen Fixierung und Revitalisierung ? Flussraummanagement im oberen Ennstal.md",
+        "40-Permanent/P?rgschachen Moor.md",
+        "40-Permanent/Moorentw?sserung und Wiedervern?ssung.md",
+        "40-Permanent/ReNatur Enns.md",
+        "40-Permanent/Biber als ?kosystem-Ingenieur.md",
+        "40-Permanent/St?rungsereignisse als Motor der Nischenbildung.md",
+        "40-Permanent/Infrastrukturelle Fixierung der Enns.md",
+        "40-Permanent/Talbach (Schladming).md",
+        "40-Permanent/?kologische Trittsteine.md",
+        "40-Permanent/Denkmalschutz und Flussrevitalisierung.md"
+      ],
+      "source_type": "ai-chat",
+      "project": null
+    },
+    "10-Raw/Kultur- und Naturführer Ennstal (In Flussrichtung).md": {
+      "content_hash": "sha256:5db1a57bf848a6ea4bc3f8483236c2ebda47b4684b5c942bff7cc2ea31d7c736",
+      "last_ingested": "2026-10-10T21:35:00",
+      "pages_produced": [
+        "20-Literature/Kultur- und Naturf?hrer Ennstal (In Flussrichtung).md",
+        "30-Narrative/Die Kulturachse Ennstal ? Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor.md",
+        "40-Permanent/Ennsburg (Mandling).md",
+        "40-Permanent/?blarn (Walchental-Bergbau).md",
+        "40-Permanent/Trattenbacher Taschenfeitel.md",
+        "40-Permanent/Eisenwurzen.md",
+        "40-Permanent/Lauriacum.md"
+      ],
+      "source_type": "artikel",
+      "project": null
+    },
+    "10-Raw/Alpen.pdf": {
+      "content_hash": "sha256:alpen_froitzheim_exhaustive",
+      "last_ingested": "2026-10-10T22:15:00",
+      "pages_produced": [
+        "10-Raw/Alpen.md",
+        "20-Literature/Alpen (Froitzheim).md",
+        "30-Narrative/Der paläogeographische Zerfall und Schluss der Tethys im alpinen Raum.md",
+        "30-Narrative/Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen.md",
+        "30-Narrative/Die Schichtfolge und Deckentektonik der Nördlichen Kalkalpen.md",
+        "30-Narrative/Die tektonischen Fenster und die miozäne Ost-Extrusion der Ostalpen.md",
+        "40-Permanent/Adriatische Platte.md",
+        "40-Permanent/Allgäu-Decke.md",
+        "40-Permanent/Alpine Orogenese.md",
+        "40-Permanent/Altkristallin.md",
+        "40-Permanent/Arc-Continent-Collision.md",
+        "40-Permanent/Bajuvarikum.md",
+        "40-Permanent/Briançonnais-Mikrokontinent.md",
+        "40-Permanent/Bündnerschiefer.md",
+        "40-Permanent/Dachstein-Decke.md",
+        "40-Permanent/Dachsteinkalk.md",
+        "40-Permanent/Deckengebirge.md",
+        "40-Permanent/Deckenüberschiebung.md",
+        "40-Permanent/Engadiner Fenster.md",
+        "40-Permanent/Eo-Alpine Orogenese.md",
+        "40-Permanent/Faltenjura.md",
+        "40-Permanent/Glockner-Decke.md",
+        "40-Permanent/Gosau-Gruppe.md",
+        "40-Permanent/Grauwackenzone.md",
+        "40-Permanent/Gurktaler Decke.md",
+        "40-Permanent/Hallstätter Decke.md",
+        "40-Permanent/Hauptdolomit.md",
+        "40-Permanent/Helvetikum.md",
+        "40-Permanent/Juvavikum.md",
+        "40-Permanent/Klippe.md",
+        "40-Permanent/Kollisionsgebirge.md",
+        "40-Permanent/Kössener Schichten.md",
+        "40-Permanent/Lateral Extrusion.md",
+        "40-Permanent/Lechtal-Decke.md",
+        "40-Permanent/Meliata-Ozean.md",
+        "40-Permanent/Molassebecken.md",
+        "40-Permanent/Nördliche Kalkalpen.md",
+        "40-Permanent/Ophiolith.md",
+        "40-Permanent/Pannonisches Beckensystem.md",
+        "40-Permanent/Partnach-Schichten.md",
+        "40-Permanent/Periadriatische Naht.md",
+        "40-Permanent/Piemont-Ligurischer Ozean.md",
+        "40-Permanent/Po-Becken.md",
+        "40-Permanent/Radstädter Tauern.md",
+        "40-Permanent/Rechnitzer Fenster.md",
+        "40-Permanent/Rhenodanubischer Flysch.md",
+        "40-Permanent/Sestri-Voltaggio-Linie.md",
+        "40-Permanent/Staufen-Höllengebirgs-Decke.md",
+        "40-Permanent/Subduktionskomplex.md",
+        "40-Permanent/Südalpen.md",
+        "40-Permanent/Tektonisches Fenster.md",
+        "40-Permanent/Tirolikum.md",
+        "40-Permanent/Totengebirgs-Decke.md",
+        "40-Permanent/Ultrahelvetikum.md",
+        "40-Permanent/Unterostalpin.md",
+        "40-Permanent/Valais-Ozean.md",
+        "40-Permanent/Wettersteinkalk.md",
+        "40-Permanent/Zentralgneis.md",
+        "40-Permanent/Zentralostalpin.md",
+        "50-MOC/Alpentektonik und Geodynamik.md",
+        "50-MOC/Ostalpiner Deckenstapel.md",
+        "hot.md",
+        "index.md",
+        "log.md"
+      ],
+      "source_type": "pdf",
+      "project": null
+    }
+  },
+  "stats": {
+    "total_sources_ingested": 32,
+    "total_pages": 172
+  }
 }

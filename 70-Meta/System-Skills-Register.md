@@ -224,3 +224,8 @@ tags:
 * **Pfad**: `C:\Users\Martin Huber\.agents\skills\zk-ingest\SKILL.md`
 * **Zweck & Beschreibung**: Ingest raw sources into the Zettelkasten vault using the vault-local ZK-ingest workflow. Use this skill when the user says "zk-ingest", wants to process files in `10-Raw/Waiting_For_Ingestion/`, or asks to ingest documents into their Zettelkasten.
 * **Proaktiver KI-Vorschlag**: Sobald eine Aufgabe (z. B. zk-ingest) ansteht, soll die KI diesen Skill aktiv zur Ausführung empfehlen.
+
+### `wiki-zip` (vault-lokal)
+* **Pfad**: `70-Meta/Skills/wiki-zip.md` (verbindliche Anweisung) + `60-PARA/Resources/Skripte/wiki-zip.py` (Skript) + `.opencode/command/wiki-zip.md` (opencode-Command `/wiki-zip`)
+* **Zweck & Beschreibung**: Alle Markdown-Dateien des Vaults unter Beibehaltung der Verzeichnisstruktur in `LLMWiki_v4.zip` zippen. Use when the user says "/wiki-zip", "zipp den Vault", "erstelle ein Backup", or asks any KI to create a vault backup archive.
+* **Proaktiver KI-Vorschlag**: Sobald eine Backup-/Archivierungsaufgabe ansteht, soll die KI diese Anweisung lesen und den Lauf ausführen.

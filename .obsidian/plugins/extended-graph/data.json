@@ -91,25 +91,40 @@
   "additionalProperties": {},
   "backupGraphOptions": {
     "collapse-filter": false,
-    "search": "",
+    "search": "tag:#geowissenschaften/regionen/balkan  ",
     "showTags": false,
     "showAttachments": false,
-    "hideUnresolved": false,
+    "hideUnresolved": true,
     "showOrphans": true,
     "collapse-color-groups": false,
-    "colorGroups": [],
+    "colorGroups": [
+      {
+        "query": "path:20-Literature  ",
+        "color": {
+          "a": 1,
+          "rgb": 14701138
+        }
+      },
+      {
+        "query": "path:30-Narrative  ",
+        "color": {
+          "a": 1,
+          "rgb": 255
+        }
+      }
+    ],
     "collapse-display": true,
     "showArrow": false,
     "textFadeMultiplier": 0,
     "nodeSizeMultiplier": 1,
     "lineSizeMultiplier": 1,
-    "collapse-forces": true,
-    "centerStrength": 0.518713248970312,
-    "repelStrength": 10,
-    "linkStrength": 1,
+    "collapse-forces": false,
+    "centerStrength": 0.314934099692796,
+    "repelStrength": 8.00614408879199,
+    "linkStrength": 0.886631651967099,
     "linkDistance": 250,
-    "scale": 0.12835338448510475,
-    "close": false
+    "scale": 0.6631367744415402,
+    "close": true
   },
   "openInNewTab": true,
   "canonicalizePropertiesWithDataview": true,
@@ -118,9 +133,24 @@
       "id": "default-vault",
       "name": "Default state",
       "engineOptions": {
-        "colorGroups": [],
-        "search": "",
-        "hideUnresolved": false,
+        "colorGroups": [
+          {
+            "query": "path:20-Literature  ",
+            "color": {
+              "a": 1,
+              "rgb": 14701138
+            }
+          },
+          {
+            "query": "path:30-Narrative  ",
+            "color": {
+              "a": 1,
+              "rgb": 255
+            }
+          }
+        ],
+        "search": "tag:#geowissenschaften/regionen/balkan  ",
+        "hideUnresolved": true,
         "showAttachments": false,
         "showOrphans": true,
         "showTags": false,
@@ -128,10 +158,10 @@
         "nodeSizeMultiplier": 1,
         "showArrow": false,
         "textFadeMultiplier": 0,
-        "centerStrength": 0.518713248970312,
+        "centerStrength": 0.314934099692796,
         "linkDistance": 250,
-        "linkStrength": 1,
-        "repelStrength": 10
+        "linkStrength": 0.886631651967099,
+        "repelStrength": 8.00614408879199
       },
       "toggleTypes": {
         "tag": [],

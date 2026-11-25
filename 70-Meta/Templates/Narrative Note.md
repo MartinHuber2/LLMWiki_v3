@@ -12,8 +12,8 @@ links:
 Rel_AI: 2
 Rel_User:
 # Lernpfad: 1 = zentraler Grundbaustein; 2 = wichtige Verbindung; 3 = vertiefende Wiederholung; 4 = Detail; 5 = Randaspekt
-created: {{date:YYYY-MM-DD HH:mm:ss}}
-updated: {{date:YYYY-MM-DD HH:mm:ss}}
+created: "{{date:YYYY-MM-DD HH:mm:ss}}"
+updated: "{{date:YYYY-MM-DD HH:mm:ss}}"
 status: auto
 ---
 

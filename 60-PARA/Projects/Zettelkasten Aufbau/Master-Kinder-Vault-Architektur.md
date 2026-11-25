@@ -17,7 +17,7 @@ tags:
 
 Beim Betrieb mehrerer Obsidian-Vaults (z. B. Vault für Geowissenschaften/Biologie, Vault für Recht/Finanzen, Vault für persönliche Notizen) entstehen zwei Zielkonflikte:
 
-1. **Redundanz vermeiden**: Neue Obsidian-Plugins (`.obsidian/plugins`), CSS-Snippets (`.obsidian/snippets`) und KI-System-Skills (`70-Meta/Skills/`) sollen **nur einmal zentral im Master-Vault** gepflegt und automatisch auf alle Kinder-Vaults übertragen werden.
+1. **Redundanz vermeiden**: Neue Obsidian-Plugins (`.obsidian/plugins`), CSS-Snippets (`.obsidian/snippets`) und KI-System-Skills (`99-System/Skills/`) sollen **nur einmal zentral im Master-Vault** gepflegt und automatisch auf alle Kinder-Vaults übertragen werden.
 2. **Lokale Autonomie wahren**: 
    - **Plugin-Einstellungen (`data.json`)**: Jedes Plugin speichert seine spezifischen Konfigurationen (Pfade, Hotkeys, API-Keys) in `data.json`. Diese Einstellungen müssen in jedem Kinder-Vault **individuell anpassbar** bleiben und dürfen nicht überschrieben werden.
    - **Tag-Taxonomie (`Tag-Taxonomie.md`)**: Der Fachbereichs-Tag-Stamm ist vaultspezifisch. Ein Biologie-Vault benötigt andere Domain-Tags als ein Jurastudium-Vault. Die Taxonomie muss daher pro Kinder-Vault lokal wachsen.
@@ -65,7 +65,7 @@ Beim Betrieb mehrerer Obsidian-Vaults (z. B. Vault für Geowissenschaften/Biolog
 
 ## 3. Technische Umsetzung: Das Sync-Skript (`sync_master.py`)
 
-Statt des Gesamtexporte-Junctions (die `data.json` erzwingen würden) wird ein Python-Synchronisationsskript im Master-Vault eingesetzt (`60-PARA/Resources/Skripte/sync_master.py`).
+Statt des Gesamtexporte-Junctions (die `data.json` erzwingen würden) wird ein Python-Synchronisationsskript im Master-Vault eingesetzt (`99-System/Skripte/sync_master.py`).
 
 ### Skript-Logik & Regeln:
 
@@ -73,7 +73,7 @@ Statt des Gesamtexporte-Junctions (die `data.json` erzwingen würden) wird ein P
    - Für jedes im Master-Vault installierte Plugin werden ausschließlich `main.js`, `manifest.json` und `styles.css` in die Plugin-Ordner der Kinder-Vaults kopiert.
    - **Löschschutz**: Existiert im Kinder-Vault bereits eine `data.json`, wird diese **niemals überschrieben oder gelöscht**.
 2. **Skill- & Snippet-Sync**:
-   - Der Ordner `70-Meta/Skills/` wird vom Master-Vault in alle Kinder-Vaults gespiegelt.
+   - Der Ordner `99-System/Skills/` wird vom Master-Vault in alle Kinder-Vaults gespiegelt.
    - Der Ordner `.obsidian/snippets/` wird gespiegelt.
 3. **Ersterstellung lokaler Dateien**:
    - Besitzt ein Kinder-Vault noch keine `70-Meta/Tag-Taxonomie.md`, wird eine leere Vorlage mit den Grundregeln (Kleinschreibung, `u/`-Nutzer-Tag-Register) angelegt. Der Fach-Tag-Baum wächst anschließend lokal im Kinder-Vault.
@@ -86,7 +86,7 @@ Statt des Gesamtexporte-Junctions (die `data.json` erzwingen würden) wird ein P
 
 Jede KI, die in einem Kinder-Vault agiert, muss folgende Regeln einhalten:
 
-1. **System-Skills nutzen**: Die KI liest Anweisungen aus `70-Meta/Skills/` (aus dem Master vererbt).
+1. **System-Skills nutzen**: Die KI liest Anweisungen aus `99-System/Skills/` (aus dem Master vererbt).
 2. **Lokale Taxonomie respektieren**: Bei Tag-Zuweisungen liest die KI ausschließlich die **lokale** Datei `70-Meta/Tag-Taxonomie.md` des aktuellen Kinder-Vaults.
 3. **Plugins & Einstellungen**: Die KI nimmt keine manuellen Änderungen an Plugin-Codedateien vor. Einstellungen werden vom Nutzer in der jeweiligen Obsidian-Instanz vorgenommen.
 

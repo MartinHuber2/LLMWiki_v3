@@ -1,7 +1,7 @@
 ---
 type: literature
 tags: []
-source-type: pdf | video | buch | ai-chat | artikel | sonstiges
+source-type: "pdf | video | buch | ai-chat | artikel | sonstiges"
 source-ref: ""
 author: ""
 year: ""
@@ -19,8 +19,8 @@ provenance:
   extracted: 0.0
   inferred: 0.0
   ambiguous: 0.0
-created: {{date:YYYY-MM-DD HH:mm:ss}}
-updated: {{date:YYYY-MM-DD HH:mm:ss}}
+created: "{{date:YYYY-MM-DD HH:mm:ss}}"
+updated: "{{date:YYYY-MM-DD HH:mm:ss}}"
 status: auto
 ---
 

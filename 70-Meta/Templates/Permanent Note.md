@@ -15,8 +15,8 @@ provenance:
   extracted: 0.0
   inferred: 0.0
   ambiguous: 0.0
-created: {{date:YYYY-MM-DD HH:mm:ss}}
-updated: {{date:YYYY-MM-DD HH:mm:ss}}
+created: "{{date:YYYY-MM-DD HH:mm:ss}}"
+updated: "{{date:YYYY-MM-DD HH:mm:ss}}"
 status: auto
 ---
 

@@ -36,6 +36,10 @@ updated: 2026-08-08
 - [[Symmetrie im Tierreich]] — Evolutionsbiologie: Körperachsen, bilaterale/radiale Symmetrie, Links-Rechts-Festlegung, Asymmetrie
 - [[Evolution der Gehirne]] — Neurobiologie/Evolutionsbiologie: Nervensysteme, Gehirne, Haootia, fossile Hirne des Kambriums
 - [[Eozäne Primaten und Gebirgsdiversität]] — Paläontologie/Mammalogie: eozäne Primaten, Omomyoiden, Gebirgsdiversität, Refugia
+- [[Salztektonik im Salzkammergut]] — Alpengeologie: Haselgebirge als Abscherhorizont, Diapirismus, Salzlagerstätten
+- [[Ausseerland]] — Regionalgeschichte der Steiermark: Bad-Aussee-Anomalie, Höhlenbären, Michlhallberg
+- [[Kulturgeschichte des Ausseerlandes]] — Kulturgeschichte: Sommerfrische, Wiener Moderne, Fasching, Volksmusik, Architektur, Arisierung
+- [[Salinenlogistik und Montangeschichte]] — Salz- und Holzlogistik: Soleleitung, Hallamtsordnung, Reiflinger Rechen, Salzbergwerk Altaussee, Sonderauftrag Linz
 
 ---
 
@@ -43,4 +47,4 @@ updated: 2026-08-08
 
 - [[Home]] — Zentrales Dashboard
 - [[70-Meta/Vault Guide|Vault Guide]] — Workflow & Dokumentation
-- [[70-Meta/KI-Anweisungen|KI-Anweisungen]] — Verbindliche KI-Regeln
+- [[99-System/Config/KI-Anweisungen|KI-Anweisungen]] — Verbindliche KI-Regeln

@@ -4,8 +4,6 @@ tags:
 - geowissenschaften/palaeontologie
 - biowissenschaften/neurobiologie
 - biowissenschaften/evolutionsbiologie
-links:
-  related: ["[[Evolution des Nervensystems]]", type: extends}'"]
 source-type: video
 source-ref: https://www.youtube.com/watch?v=mbG8-ejz-WE
 author: PBS Eons

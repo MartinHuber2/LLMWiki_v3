@@ -3,9 +3,9 @@
   "ollamaBaseUrl": "http://localhost:11434",
   "customBaseUrl": "",
   "apiKeySecretName": "obsidian",
-  "chatModelName": "gemini-flash-latest",
-  "summaryModelName": "gemini-flash-latest",
-  "completionsModelName": "gemini-flash-lite-latest",
+  "chatModelName": "gemini-3.1-flash-lite",
+  "summaryModelName": "gemini-3.1-flash-lite",
+  "completionsModelName": "gemini-3.1-flash-lite",
   "imageModelName": "gemini-2.5-flash-image",
   "ollamaModelName": "",
   "summaryFrontmatterKey": "summary",
@@ -46,7 +46,9 @@
   "logToolExecution": true,
   "autoRunCatchUp": false,
   "hooksEnabled": false,
-  "expandedSettingsSections": [],
+  "expandedSettingsSections": [
+    "agent-config"
+  ],
   "remoteModelCache": {
     "models": [
       {
@@ -160,8 +162,43 @@
         "value": "gemini-3.6-flash",
         "label": "Gemini 3.6 Flash",
         "maxTemperature": 2
+      },
+      {
+        "value": "gemini-3.7-flash",
+        "label": "Gemini 3.7 Flash",
+        "maxTemperature": 2
+      },
+      {
+        "value": "gemini-omni-1.1-flash",
+        "label": "Gemini Omni 1.1 Flash",
+        "maxTemperature": 2
+      },
+      {
+        "value": "gemini-3.8-flash",
+        "label": "Gemini 3.8 Flash",
+        "maxTemperature": 2
+      },
+      {
+        "value": "gemma-4-26b-a4b-it",
+        "label": "Gemma 4 26B A4B IT",
+        "maxTemperature": 2
+      },
+      {
+        "value": "gemma-4-31b-it",
+        "label": "Gemma 4 31B IT",
+        "maxTemperature": 2
+      },
+      {
+        "value": "gemini-nano-banana-2.1",
+        "label": "Nano Banana 2.1",
+        "maxTemperature": 1
+      },
+      {
+        "value": "gemini-4-argon",
+        "label": "Gemini 4 Argon",
+        "maxTemperature": 2
       }
     ],
-    "timestamp": 1786812992646
+    "timestamp": 1793099189187
   }
 }

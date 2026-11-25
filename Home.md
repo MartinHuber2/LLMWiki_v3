@@ -3,39 +3,81 @@ type: meta
 tags:
   - meta
   - index
-created: 2026-08-08
-updated: 2026-08-09
+created: 2026-08-08 00:00:00
+updated: 2026-11-25 13:57:00
 ---
 
-# 🏠 LLMWiki_V4
+# 🏠 LLMWiki_V4 — Cockpit
 
-> Persönliches Wissenssystem — molekularer Zettelkasten + PARA
-
----
-
-## 📥 Eingang
-
-- **`10-Raw/`** — Rohe Quelldateien ablegen (PDF, Clippings, Transkripte, ...)
+> Persönliches Wissens- und Lebenssystem — molekularer Zettelkasten + PARA + KI-Lerncoach
 
 ---
 
-## 🗂 Zettelkasten
+## 🎯 Aktive Projekte & Ausbau-Areas
 
+- **[[60-PARA/Areas/Vault-Ausbau|Area: Vault-Ausbau]]** *(laufend)* — Architektur, Dual-Engine-Setup (Antigravity + Gemini) & Workflow-Optimierung
+- **[[60-PARA/Projects/Zettelkasten Aufbau|Projekt: Zettelkasten Aufbau]]** *(aktiv)* — Strukturierung & Vernetzung des Wissensbestands
+- *(In Vorbereitung)* **Chrome-Add-on & KI-Programmieren** (`60-PARA/Projects/Chrome-Addon.md`)
+
+---
+
+## 🎓 KI-Lerncoach — Fällige Themen & Einstieg
+
+> Steuerungsdatei: [[99-System/Config/Lernprofil|Lernprofil.md]] · Startbar am **PC und Android-Tablet** direkt über Gemini.
+
+| Thema / Wissensdomäne | Kernnotizen / MOCs | Bloom-Stufe | Empfohlene Methode | Status |
+| :--- | :--- | :---: | :--- | :--- |
+| **Alpine Geologie & Tektonik** | [[50-MOC/Alpentektonik und Geodynamik]], [[50-MOC/Ostalpiner Deckenstapel]] | 2 (Verstehen) | Sokratischer Dialog | Fällig |
+| **Habsburger Macht- & Salzkammergut-Politik** | [[50-MOC/Kulturgeschichte Ausseerland]], [[20-Literature/Lernskript 1 Habsburger Machtpolitik in Salz und Stein]] | 2 (Verstehen) | Perspektivenwechsel / Rollenspiel | Fällig |
+| **Ennstal: Kultur-, Natur- & Bergbaugeschichte** | [[20-Literature/Kultur- und Naturführer Ennstal (In Flussrichtung)]], [[40-Permanent/Schladminger Bergbrief]] | 1 (Erinnern) | Active Recall & Lückentext | Fällig |
+
+**Schnellstart Lernsession (in Gemini aufrufen):**
+- *"Starte eine Lernsession zu Alpine Geologie im Sokratischen Dialog."*
+- *"Frage mich fällige Spaced-Repetition-Themen aus meinem Lernprofil ab."*
+
+---
+
+## ⚡ 3-Minuten-Wiedereinstieg (Die 3 wichtigsten Workflows)
+
+### 1. Neue Quelle oder Video aufnehmen (PC & Tablet)
+- **Am Tablet / unterwegs:** Link, Text oder Notiz an **Gemini** schicken → wird automatisch in `10-Raw/Waiting_For_Ingestion/` abgelegt.
+- **Am PC:** Rohdatei (PDF, Markdown, Transkript) direkt in **`10-Raw/Waiting_For_Ingestion/`** speichern.
+- **Verarbeitung in Antigravity:**
+  > *"Führe `99-System/Skills/ZK-ingest.md` für alle neuen Dateien in `10-Raw/Waiting_For_Ingestion/` aus."*
+
+### 2. Gezielt Lernen & Wiederholen (PC & Tablet)
+- **In Gemini starten:** Thema aus der Tabelle oben wählen oder direkt `/wikitutor` nutzen.
+- **Lernpfad im Vault nutzen:** Bei neuen Themen immer mit **`Rel_AI: 1`** (Überblick) starten, danach **`Rel_AI: 2`** (Zusammenhänge) und erst zuletzt **`3–5`** (Vertiefung & Details).
+- **Fortschritt sichern:** Gemini aktualisiert [[99-System/Config/Lernprofil|Lernprofil.md]] nach der Session automatisch.
+
+### 3. Projekt- oder Vault-Ausbau steuern (Single-File-Muster)
+- Jede Area (`60-PARA/Areas/`) und jedes Projekt (`60-PARA/Projects/`) besteht aus **1 Steuerungsdatei** mit 3 Sektionen:
+  1. **Ist-Stand** (verifiziert umgesetzt)
+  2. **Aktive Arbeitsschritte** (aktuell freigegebener Fokus – auch mehrere Teilbereiche parallel)
+  3. **Feature-Backlog** (Zukunftsideen im Blick behalten, nicht ungefragt bauen)
+
+---
+
+## 🗂️ Vault-Navigation
+
+### Eingang & Rohquellen
+- **`10-Raw/Waiting_For_Ingestion/`** — Warteschlange für unverarbeitete Quellen
+- **`10-Raw/`** — Archiv verarbeiteter Rohquellen (Ziele der `Q`-Beleglinks)
+
+### Zettelkasten (Weltwissen)
 - **`20-Literature/`** — Experten-Exzerpte je Quelle
 - **`30-Narrative/`** — Argumentationsstränge
 - **`40-Permanent/`** — Atomare Wissenseinheiten *(Herzstück)*
-- [[50-MOC/_Index MOC]] — Alle Maps of Content
+- **[[50-MOC/_Index MOC|50-MOC/_Index MOC]]** — Themen-Hubs (Maps of Content)
 
----
+### PARA (Lebensbereiche & Projekte)
+- **`60-PARA/Projects/`** — Zeitgebundene Vorhaben
+- **`60-PARA/Areas/`** — Dauerhafte Lebensbereiche ([[60-PARA/Areas/Vault-Ausbau|Vault-Ausbau]], ...)
+- **`60-PARA/Resources/`** — Referenzmaterial & [[60-PARA/Resources/Vault-Inventar|Vault-Inventar]]
+- **`60-PARA/Archive/`** — Abgeschlossene Projekte
 
-## 🚀 Projekte
-
-- [[60-PARA/Projects/Zettelkasten Aufbau]] — *aktiv*
-
----
-
-## ⚙️ Meta
-
-- [[70-Meta/Vault Guide]] — Workflow & Struktur
-- [[70-Meta/KI-Anweisungen]] — Verbindliche KI-Regeln
-- [[70-Meta/Skills/ZK-ingest]] — Skill-Anweisung für Zettelkasten-Ingestion
+### System & Regeln
+- **[[70-Meta/Vault Guide|70-Meta/Vault Guide]]** — Struktur & Konventionen
+- **[[99-System/Config/KI-Anweisungen|99-System/Config/KI-Anweisungen]]** — Verbindliche Regeln für alle KIs
+- **[[99-System/Skills/ZK-ingest|99-System/Skills/ZK-ingest]]** — Ingest-Workflow
+- **[[99-System/Skills/wiki-zip|99-System/Skills/wiki-zip]]** — Vault-Backup als ZIP
