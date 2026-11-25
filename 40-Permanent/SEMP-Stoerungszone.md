@@ -4,8 +4,6 @@ tags:
 - geowissenschaften/geologie/tektonik
 summary: "Die Salzach-Ennstal-Mariazell-Puchberg-Störungszone (SEMP) ist ein bedeutendes tektonisches Lineament der Ostalpen."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

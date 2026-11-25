@@ -7,13 +7,10 @@ tags:
 - u/general
 summary: "Wald als industrielle Kernressource: der regionale Wald des Ausseerlandes als Energiebasis der Saline (Brennholz für Sudpfannen) — institutionell geschützt durch die Personalunion von Pflegamt und Hallamt; nach 1877 Transformation zur Nutzholz- und Tourismusressource."
 tier: supporting
-related:
 - "[[Hallamt]]"
 - "[[Seeklaus]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Das Salzkammergut als grüne Industriemaschine - Vom Holzenergiesystem zur Fossilisierung]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: energizes}"
 Rel_AI: 2
 Rel_User:
 provenance:

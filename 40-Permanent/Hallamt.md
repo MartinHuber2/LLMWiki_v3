@@ -5,17 +5,15 @@ tags:
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Herrschaft Pflindsberg]]\", type: associated_with}"]
 summary: "Hallamt: Salinenverwaltung des Ausseerlandes mit ökonomisch-technischer Steuerung der Saline; mit dem Pflegamt häufig in Personalunion (Wald als industrielle Kernressource), Amtssitz ab 1395 im Markt Aussee."
 tier: supporting
-related:
 - "[[Herrschaft Pflindsberg]]"
 - "[[Wald als industrielle Kernressource]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Kammerhof]]"
 - "[[Das Salzkammergut als grüne Industriemaschine - Vom Holzenergiesystem zur Fossilisierung]]"
-relationships:
-- "{target: \"[[Herrschaft Pflindsberg]]\", type: associated_with}"
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: administers}"
 Rel_AI: 1
 Rel_User:
 provenance:

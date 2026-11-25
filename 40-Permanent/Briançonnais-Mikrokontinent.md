@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Piemont-Ligurischer Ozean]]", "[[40-Permanent/Valais-Ozean]]"]
 summary: Das Briançonnais war eine continental Schwelle im Penninikum zwischen Piemont-Ligurischem und Valais-Ozean.
 tier: core
-related:
-  - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-  - "[[40-Permanent/Valais-Ozean]]"
-relationships:
-  - {target: "[[40-Permanent/Valais-Ozean]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

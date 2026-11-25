@@ -6,12 +6,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Bahn („Schienenstrang“) und B320 zwingen die Enns zwischen Selzthal und Bischofshofen in ein Korsett; am Pass Mandling ist die Mäandrierung fast völlig unterbunden, die Auen sind fragmentiert."
 tier: supporting
-related:
 - "[[40-Permanent/Enns-Rinne (Geomorphologie)]]"
 - "[[40-Permanent/Ökologische Trittsteine]]"
 - "[[40-Permanent/ReNatur Enns]]"
-relationships:
-- {target: "[[40-Permanent/Enns-Rinne (Geomorphologie)]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

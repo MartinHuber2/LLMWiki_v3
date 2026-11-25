@@ -4,19 +4,16 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Alpine Deckentektonik]]", type: part_of}", "[[40-Permanent/Haselgebirge (Oberostalpin)]]", type: rests_on}"]
 summary: "Nördliche Kalkalpen: oberostalpiner Deckenstapel (Bajuvarikum, Tirolikum, Juvavikum), der auf dem evaporitischen Abscherhorizont des Haselgebirges abglitt."
 tier: supporting
-related:
 - "[[40-Permanent/Haselgebirge (Oberostalpin)]]"
 - "[[40-Permanent/Abscherhorizont]]"
 - "[[40-Permanent/Alpine Deckentektonik]]"
 - "[[40-Permanent/Tektonik Bad Aussee]]"
 - "[[40-Permanent/Diapirismus von Salzkörpern]]"
 - "[[40-Permanent/Zentralostalpin]]"
-relationships:
-- {target: "[[40-Permanent/Alpine Deckentektonik]]", type: part_of}
-- {target: "[[40-Permanent/Haselgebirge (Oberostalpin)]]", type: rests_on}
-- {target: "[[40-Permanent/Zentralostalpin]]", type: rests_on}
 Rel_AI: 1
 Rel_User:
 provenance:

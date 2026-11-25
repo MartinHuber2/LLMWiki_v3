@@ -5,19 +5,16 @@ tags:
 - geisteswissenschaften/geschichte
 - gesellschaft/soziologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Sommerfrische]]\", type: elaborates}", "\"[[Wiener Moderne]]\", type: elaborates}"]
 summary: "Wie ein ehemaliges Bergbaudorf zur intellektuellen Infrastruktur der Wiener Moderne wurde: Erzherzog-Johann-Ehe (1829), erste Sommervilla (1847), Eisenbahn (1877), Frauennetzwerke, Salzburger Festspiele — und der gewaltsame Kollaps von 1938."
 tier: supporting
-related:
 - "[[Sommerfrische]]"
 - "[[Wiener Moderne]]"
 - "[[Arisierung]]"
 - "[[Refugia]]"
 - "[[Kronprinz-Rudolf-Bahn]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Sommerfrische]]\", type: elaborates}"
-- "{target: \"[[Wiener Moderne]]\", type: elaborates}"
-- "{target: \"[[Arisierung]]\", type: contrast}"
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -6,11 +6,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Die Ennsburg am Mandlingpass (1350 als ‚Vest zu Schlädming' erwähnt) diente als Grenzfestung zwischen Salzburg und der Steiermark, Pforte zu Bergrevieren und Staatsgefängnis."
 tier: supporting
-related:
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
 - "[[30-Narrative/Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]]"
-relationships:
-- {target: "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]", type: located_on}
 Rel_AI: 3
 Rel_User:
 provenance:

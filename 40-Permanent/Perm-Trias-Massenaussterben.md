@@ -5,8 +5,8 @@ tags:
 - '[[Trilobiten]]'
 - '[[Ordovizium-Silur-Extinktion]]'
 - '[[Spätdevon-Extinktion]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 ---
 

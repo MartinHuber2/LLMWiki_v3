@@ -5,18 +5,16 @@ tags:
 - geowissenschaften/geologie
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Eoalpine Orogenese]]", type: triggers}"]
 summary: "Meliata-Ozean: ozeanische Domäne südlich des Ostalpins, deren Schließung (Jura bis Kreide) mit der Überprägung des Haselgebirges und der beginnenden alpinen Deckenstapelung korreliert."
 tier: supporting
-related:
 - "[[40-Permanent/Haselgebirge (Oberostalpin)]]"
 - "[[40-Permanent/Eoalpine Orogenese]]"
 - "[[40-Permanent/Alpine Deckentektonik]]"
 - "[[40-Permanent/Tektonik Bad Aussee]]"
 - "[[40-Permanent/Podcast 1 bis 3]]"
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-relationships:
-- {target: "[[40-Permanent/Eoalpine Orogenese]]", type: triggers}
-- {target: "[[40-Permanent/Haselgebirge (Oberostalpin)]]", type: contemporaneous_with}
 Rel_AI: 2
 Rel_User:
 provenance:

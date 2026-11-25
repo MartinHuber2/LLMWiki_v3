@@ -8,14 +8,11 @@ tags:
 - u/general
 sources: ["[[Lernskript 5 Die Salzofenhöhle als Archiv der letzten Eiszeit]]"]
 summary: "Die Salzofenhöhle im Toten Gebirge als Zeitarchiv der letzten Eiszeit: Karstgenese und glaziale Übertiefung, Höhlenbär (Ursus spelaeus eremus) als Isotopen-Zeitzeuge, AMS-Datierung an der 50.000-Jahre-Grenze und Hibernationssignale im Kollagen."
-related:
 - "[[Salzofenhöhle]]"
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Totes Gebirge]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Haselgebirge (Oberostalpin)]]"
-relationships:
-- "{target: \"[[Glaziale Übertiefung]]\", type: describes}"
 Rel_AI: 2
 Rel_User:
 provenance:

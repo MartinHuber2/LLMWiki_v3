@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Zentralostalpin]]", "[[40-Permanent/Zentralgneis]]"]
 summary: Das Altkristallin bezeichnet polymetamorphe prä-alpidische Kristallinkomplexe im Zentralostalpin.
 tier: supporting
-related:
-  - "[[40-Permanent/Zentralostalpin]]"
-  - "[[40-Permanent/Zentralgneis]]"
-relationships:
-  - {target: "[[40-Permanent/Zentralostalpin]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

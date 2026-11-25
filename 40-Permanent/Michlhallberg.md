@@ -5,17 +5,14 @@ tags:
 - geisteswissenschaften/archaeologie
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Römische Salzproduktion in den Ostalpen]]\", type: instance_of}", "\"[[Bergkristallstraße]]\", type: connected_to}"]
 summary: "Michlhallberg: römische Siedlung am Südhang des Sandlings (Altaussee, spätes 2.–spätes 4. Jh. n. Chr.) — einzige alpine Salzbergbau-/Verarbeitungsstation des Römischen Reiches; militärisch überwacht („Legionibus Sal“-Debatte), versorgt über die Saumstraße im Leisling."
 tier: supporting
-related:
 - "[[Römische Salzproduktion in den Ostalpen]]"
 - "[[Bergkristallstraße]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Römische Salzproduktion in den Ostalpen]]\", type: instance_of}"
-- "{target: \"[[Bergkristallstraße]]\", type: connected_to}"
-- "{target: \"[[Podcast 4 bis 17]]\", type: elaborates_supporting}"
 Rel_AI: 1
 Rel_User:
 provenance:

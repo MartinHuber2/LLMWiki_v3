@@ -8,15 +8,12 @@ tags:
 - u/general
 sources: ["[[Lernskript 1 Habsburger Machtpolitik in Salz und Stein]]"]
 summary: "Wie das Ausseerland von 1147 bis 1938 als landesfürstlicher Repräsentationsraum funktionierte: Salz-Monowirtschaft als Substrat, Pfarrkirche hl. Ägidius als religiöses Korrelat, Sakramentshäuschen 1520, neugotischer Umbau 1859–1861 und die Barbarakapelle 1935 als ideologischer Memorialbau im Steinsalz."
-related:
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Herrschaft Pflindsberg]]"
 - "[[Barbarakapelle]]"
 - "[[Natriumsulfat-Heilquelle (Scheibenstollen)]]"
 - "[[Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument]]\", type: complement}"
 Rel_AI: 2
 Rel_User:
 provenance:

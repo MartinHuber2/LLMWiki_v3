@@ -6,11 +6,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Die Eisenwurzen ist die historische Montanregion im Dreiländereck (OÖ, NÖ, Stmk), geprägt vom Eisenverarbeitungshandwerk der 'Schwarzen Grafen' (Hammerherren)."
 tier: supporting
-related:
 - "[[40-Permanent/Trattenbacher Taschenfeitel]]"
 - "[[40-Permanent/Spornstadt]]"
-relationships:
-- {target: "[[40-Permanent/Trattenbacher Taschenfeitel]]", type: uses}
 Rel_AI: 2
 Rel_User:
 provenance:

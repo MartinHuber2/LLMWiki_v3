@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Molassebecken]]"]
 summary: Der Faltenjura ist der am weitesten im Vorland gelegene Ausläufer der alpinen Deformation im Neogen.
 tier: supporting
-related:
-  - "[[40-Permanent/Molassebecken]]"
-relationships:
-  - {target: "[[40-Permanent/Molassebecken]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

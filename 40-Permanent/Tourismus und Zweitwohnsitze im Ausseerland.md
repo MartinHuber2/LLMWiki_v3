@@ -6,11 +6,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Tourismus und Zweitwohnsitze im Ausseerland: 38,7 % Zweitwohnsitzquote (509 Objekte, 2006), Immobilienpreisinflation (Baugrund bis 400 EUR/m², Wohnungen bis 6.000 EUR/m²), Millionärsdichte, soziale Entmischung und saisonale Geisterstadt-Effekte; bewusster Verzicht auf Zweitwohnsitzsteuer."
 tier: supporting
-related:
 - "[[Strukturwandel im modernen Ausseerland]]"
 - "[[Dialog Lebenswertes Altaussee]]"
-relationships:
-- "{target: \"[[Strukturwandel im modernen Ausseerland]]\", type: relates_to}"
 Rel_AI: 3
 Rel_User:
 provenance:

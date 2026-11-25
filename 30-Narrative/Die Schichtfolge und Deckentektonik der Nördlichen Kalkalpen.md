@@ -3,14 +3,10 @@ type: narrative
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]", "[[40-Permanent/Bajuvarikum]]", "[[40-Permanent/Tirolikum]]", "[[40-Permanent/Juvavikum]]"]
 summary: Ausführliche Analyse des dreistufigen Deckenbaus der Nördlichen Kalkalpen und der mesozoischen Sedimentserien.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-  - "[[40-Permanent/Bajuvarikum]]"
-  - "[[40-Permanent/Tirolikum]]"
-  - "[[40-Permanent/Juvavikum]]"
-relationships:
 Rel_AI: 1
 Rel_User:
 provenance:

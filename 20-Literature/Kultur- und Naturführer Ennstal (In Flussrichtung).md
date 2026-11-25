@@ -10,7 +10,6 @@ source-ref: "[[10-Raw/Kultur- und Naturführer Ennstal (In Flussrichtung).md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Die Kulturachse Ennstal – Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor]]"
 - "[[40-Permanent/Ennsburg (Mandling)]]"
 - "[[40-Permanent/Öblarn (Walchental-Bergbau)]]"
@@ -18,8 +17,6 @@ related:
 - "[[40-Permanent/Eisenwurzen]]"
 - "[[40-Permanent/Lauriacum]]"
 - "[[20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]]"
-relationships:
-- {target: "[[20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]]", type: related_to}
 Rel_AI: 1
 Rel_User:
 provenance:

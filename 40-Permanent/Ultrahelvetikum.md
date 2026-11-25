@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Helvetikum]]", "[[40-Permanent/Rhenodanubischer Flysch]]"]
 summary: Das Ultrahelvetikum vermittelt tiefmaritim zwischen dem seichten Helvetikum und dem penninischen Flyschbecken.
 tier: supporting
-related:
-  - "[[40-Permanent/Helvetikum]]"
-  - "[[40-Permanent/Rhenodanubischer Flysch]]"
-relationships:
-  - {target: "[[40-Permanent/Helvetikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

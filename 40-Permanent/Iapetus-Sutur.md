@@ -5,8 +5,8 @@ tags:
 - '[[Wilson-Zyklus]]'
 - '[[Atlantische und Pazifische Faunen]]'
 - '[[Wie Trilobiten den Wilson-Zyklus aufdeckten]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 ---
 

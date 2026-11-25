@@ -5,9 +5,10 @@ tags:
 - geisteswissenschaften/literaturwissenschaft
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Intellektuelle Infrastruktur]]\", type: realized_by}"]
 summary: "Jung-Wien-Kreis: Gruppe der literarischen Moderne (Hofmannsthal, Schnitzler, Beer-Hofmann, Andrian, Auernheimer, Bahr; assoziiert Reinhardt, Herzl), die das Ausseerland als intellektuelle Infrastruktur nutzte — strukturgebende Präsenz an präzisen Adressen (Fischerndorf 48, Archkogl 31, Puchen 60)."
 tier: supporting
-related:
 - "[[Wiener Moderne]]"
 - "[[Intellektuelle Infrastruktur]]"
 - "[[Sommerfrische]]"
@@ -15,9 +16,6 @@ related:
 - "[[Literaturmuseum Altaussee]]"
 - "[[Villa Castiglioni]]"
 - "[[Via Artis]]"
-relationships:
-- "{target: \"[[Intellektuelle Infrastruktur]]\", type: realized_by}"
-- "{target: \"[[Sommerfrische]]\", type: shaped}"
 Rel_AI: 2
 Rel_User:
 provenance:

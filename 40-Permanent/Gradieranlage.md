@@ -8,12 +8,9 @@ tags:
 - u/general
 summary: "Gradieranlage: Anlage zur Solenkonzentration, in der die Sole über Tannenreisig verteilt wurde, um Wasser zu verdampfen — materialtechnische Verdichtung der Salinenwirtschaft im Ausseerland."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Hallamt]]"
 - "[[Das Salzkammergut als grüne Industriemaschine - Vom Holzenergiesystem zur Fossilisierung]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: concentrates_brine_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

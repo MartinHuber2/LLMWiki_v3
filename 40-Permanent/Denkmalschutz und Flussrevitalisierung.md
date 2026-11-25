@@ -6,12 +6,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "In den Ennsauen kollidieren Revitalisierung (Retentionsräume, Auendynamik) und Denkmalschutz (Knallwand, Bergbau-Relikte im Obertal); nur integrative Planung harmonisiert beides."
 tier: peripheral
-related:
 - "[[40-Permanent/ReNatur Enns]]"
 - "[[40-Permanent/Burgstall]]"
 - "[[40-Permanent/Fluchtburg]]"
-relationships:
-- {target: "[[40-Permanent/ReNatur Enns]]", type: related_to}
 Rel_AI: 4
 Rel_User:
 provenance:

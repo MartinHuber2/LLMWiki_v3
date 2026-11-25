@@ -3,14 +3,12 @@ type: permanent
 tags:
 - geisteswissenschaften/geschichte/renaissance
 - gesellschaft/architektur
+links:
+  related: ["[[40-Permanent/Doppelturmtor]]", type: guards}"]
 summary: Wachturm als 15./16.-Jahrhundert-Infrastruktur zur permanenten Überwachung von Siedlungs- und Torbereichen; beherbergt den Wächter, der Threat Scanning betreibt.
 tier: supporting
-related:
 - "[[40-Permanent/Doppelturmtor]]"
 - "[[40-Permanent/Rundturm (Stadtbefestigung)]]"
-relationships:
-- {target: "[[40-Permanent/Doppelturmtor]]", type: guards}
-- {target: "[[40-Permanent/Rundturm (Stadtbefestigung)]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

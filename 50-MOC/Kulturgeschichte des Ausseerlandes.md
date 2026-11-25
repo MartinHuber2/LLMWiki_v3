@@ -15,8 +15,8 @@ tags:
 - '[[Hierlatzkalk]]'
 - '[[Sonderauftrag Linz]]'
 - '[[Podcast 4 bis 17]]'
-created: 2026-08-17
-updated: 2026-08-17
+created: 2026-08-17 00:00:00
+updated: 2026-08-17 00:00:00
 ---
 
 # Kulturgeschichte des Ausseerlandes

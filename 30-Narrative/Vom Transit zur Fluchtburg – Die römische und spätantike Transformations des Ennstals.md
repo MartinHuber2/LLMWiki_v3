@@ -6,14 +6,12 @@ tags:
 summary: "Vom römischen Transitkorridor (Annona militaris, Norischer Limes) zur spätantiken Fluchtburg auf der Knallwand: Wandel von offener Logistik zu ziviler Resilienz im Ennstal."
 sources:
 - "[[20-Literature/Episode 4 - Die römische Präsenz im Ennstal – Fluchtburgen, Passstraßen und Geopolitik]]"
-related:
 - "[[40-Permanent/Norischer Limes]]"
 - "[[40-Permanent/Annona militaris]]"
 - "[[40-Permanent/Fluchtburg]]"
 - "[[40-Permanent/Sölkpass]]"
-relationships:
-- {target: "[[40-Permanent/Norischer Limes]]", type: derived_from}
-- {target: "[[40-Permanent/Fluchtburg]]", type: derived_from}
+links:
+  related: ["[[40-Permanent/Norischer Limes]]", type: derived_from}"]
 Rel_AI: 2
 Rel_User:
 created: 2026-08-20 00:42:00

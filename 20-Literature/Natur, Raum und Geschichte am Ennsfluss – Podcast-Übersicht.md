@@ -11,8 +11,6 @@ author: ""
 year: "2026"
 summary: "Projektübersicht der Podcast-Reihe über Natur, Raum und Geschichte am Ennsfluss, die die Enns als gestaltenden Akteur in Geomorphologie, Archäologie und Humangeographie analysiert."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

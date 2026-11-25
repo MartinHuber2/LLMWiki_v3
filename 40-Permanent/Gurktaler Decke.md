@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Grauwackenzone]]", "[[40-Permanent/Zentralostalpin]]"]
 summary: Die Gurktaler Decke ist eine oberostalpine Paläozoikum-Decke in den Kärntner Alpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Grauwackenzone]]"
-  - "[[40-Permanent/Zentralostalpin]]"
-relationships:
-  - {target: "[[40-Permanent/Grauwackenzone]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

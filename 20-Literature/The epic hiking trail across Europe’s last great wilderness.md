@@ -12,8 +12,6 @@ author: "Lianne Kolirin"
 year: "2026"
 summary: "Der Peaks of the Balkans Trail führt über 120 Meilen durch Albanien, Kosovo und Montenegro und verbindet Naturtourismus mit der geopolitischen Aussöhnung einer ehemals isolierten Cold-War-Grenzregion."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

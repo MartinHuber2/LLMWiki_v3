@@ -5,15 +5,13 @@ tags:
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Alpenfestung]]\", type: residence_of}"]
 summary: "Villa Kerry: arisierte Villa in Altaussee, Residenz Ernst Kaltenbrunners (Chef des RSHA) während der NS-Zeit — bei Kriegsende wurden dort circa 60 kg Raubgold sichergestellt."
 tier: supporting
-related:
 - "[[Alpenfestung]]"
 - "[[Arisierung]]"
 - "[[Die Topographie der Moderne im Ausseerland - Vom Labor der Moderne zum Palimpsest]]"
-relationships:
-- "{target: \"[[Alpenfestung]]\", type: residence_of}"
-- "{target: \"[[Arisierung]]\", type: acquired_through}"
 Rel_AI: 3
 Rel_User:
 provenance:

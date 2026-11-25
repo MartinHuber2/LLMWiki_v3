@@ -7,12 +7,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Burg Pflindsberg: salzburgische Grenzfeste am Sandling (errichtet um 1250 von Philipp von Spanheim, 1265 als Vlinsperch castrum belegt) zur Überwachung der Salzwege und des Pötschenpasses; ab 1460–1490 Sitz des Landgerichts mit Bergfried als Gefängnis; 1755 aufgegeben, 2000 Aussichtswarte."
 tier: core
-related:
 - "[[Herrschaft Pflindsberg]]"
 - "[[Hallamt]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Herrschaft Pflindsberg]]\", type: part_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

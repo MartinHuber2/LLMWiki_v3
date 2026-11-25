@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Montanarchäologische Exkursion zum Sandling (1.717 m): Geomorphologie (Salzburger Decke, Haselgebirge Oberperm–Skythium, Verkarstung, Schönberg-Höhlensystem, 8 °C konstante Temperatur), Chronik Ahornberg (1147) bis Steinbergstollen (1319, Schaubergwerk, Soleleitung 1905/06, 450.000 t), Kunstdepot Sonderauftrag Linz (6.500 Gemälde, 3,5 Mrd. US-Dollar, Villa Castiglioni), Sprengungs-Sabotage April 1945, Alpenfestung und CIC-Festnahme Kaltenbrunners, CCP München."
 tier: supporting
-related:
 - "[[Sandling (Bergmassiv)]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Haselgebirge (Oberostalpin)]]"
@@ -28,7 +27,6 @@ related:
 - "[[Ernst Kaltenbrunner]]"
 - "[[Widerstandsgruppe Igel]]"
 - "[[Monuments Men (MFAA)]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

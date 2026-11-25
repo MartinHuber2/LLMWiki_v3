@@ -11,14 +11,12 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Technische und administrative Architektur der Salzgewinnung am Sandling: Extraktionsmechanik, hydraulische Infrastruktur, barocke Kolbendruckpumpe, Hallamt und Kammerhof als Steuerungszentrale, kontinentale Distribution über Transportwesen und die sozioökonomische Absicherung der Belegschaft."
 tier: supporting
-related:
 - "[[Hallamt]]"
 - "[[Kammerhof]]"
 - "[[Kolbendruckpumpe]]"
 - "[[Salztransport und Salzstraßen]]"
 - "[[Soziale Privilegien der Salinenbelegschaft]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

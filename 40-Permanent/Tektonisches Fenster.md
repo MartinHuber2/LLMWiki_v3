@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Engadiner Fenster]]", "[[40-Permanent/Rechnitzer Fenster]]", "[[40-Permanent/Klippe]]"]
 summary: Ein tektonisches Fenster entsteht, wenn Erosion eine überschobene Decke durchtrennt und die tiefer liegende Decke freilegt.
 tier: supporting
-related:
-  - "[[40-Permanent/Engadiner Fenster]]"
-  - "[[40-Permanent/Rechnitzer Fenster]]"
-  - "[[40-Permanent/Klippe]]"
-relationships:
-  - {target: "[[40-Permanent/Engadiner Fenster]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

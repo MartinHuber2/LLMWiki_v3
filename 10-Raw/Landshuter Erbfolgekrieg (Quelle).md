@@ -3,7 +3,7 @@ title: Landshuter Erbfolgekrieg
 source: https://de.wikipedia.org/wiki/Landshuter_Erbfolgekrieg
 author:
 published: 2003-12-24
-created: 2026-08-08
+created: 2026-08-08 00:00:00
 description: null
 links:
   related:

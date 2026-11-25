@@ -6,11 +6,8 @@ tags:
 - gesellschaft/architektur
 summary: "Doppelturmtor als repräsentative Stadttor-Form: ein Tor zwischen zwei Türmen, architektonisch verwandt mit kaiserlichen Vorbildern (Aachen), dient Zählung, Kontrolle und Symbolik."
 tier: supporting
-related:
 - "[[40-Permanent/Wachturm]]"
 - "[[40-Permanent/Burg Pflindsberg]]"
-relationships:
-- {target: "[[40-Permanent/Burg Pflindsberg]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

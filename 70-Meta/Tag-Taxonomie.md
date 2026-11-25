@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-17 13:23:00
-updated: 2026-08-18
+updated: 2026-08-18 00:00:00
 ---
 
 # Tag-Taxonomie — LLMWiki_V4

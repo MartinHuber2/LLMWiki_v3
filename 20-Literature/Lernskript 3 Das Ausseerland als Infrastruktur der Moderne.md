@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Das Ausseerland als Infrastruktur der Moderne: Die Kronprinz-Rudolf-Bahn (1877) als technologischer Konstituent, der Jung-Wien-Kreis als intellektuelle Infrastruktur, die Villa Castiglioni als Denkraum der Festspielkonzeption und Wassermanns Sesshaftigkeit (Fischerndorf 48) — das funktionale Subsystem der Moderne."
 tier: supporting
-related:
 - "[[Intellektuelle Infrastruktur]]"
 - "[[Via Artis]]"
 - "[[Villa Castiglioni]]"
@@ -20,7 +19,6 @@ related:
 - "[[Sommerfrische]]"
 - "[[Jung-Wien-Kreis]]"
 - "[[Literaturmuseum Altaussee]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

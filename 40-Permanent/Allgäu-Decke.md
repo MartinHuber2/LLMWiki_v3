@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Bajuvarikum]]", "[[40-Permanent/Lechtal-Decke]]"]
 summary: Die Allgäu-Decke ist die nördlichste und tiefste Teildecke des Bajuvarikums in den Nördlichen Kalkalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Bajuvarikum]]"
-  - "[[40-Permanent/Lechtal-Decke]]"
-relationships:
-  - {target: "[[40-Permanent/Bajuvarikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

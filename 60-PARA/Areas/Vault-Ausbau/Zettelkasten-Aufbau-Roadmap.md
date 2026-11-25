@@ -5,7 +5,7 @@ ziel: Aufbau eines molekularen Zettelkastens mit PARA-Projektverwaltung in Obsid
 deadline: 2026-08-31
 tags:
   - meta/zettelkasten
-created: 2026-08-08
+created: 2026-08-08 00:00:00
 updated: 2026-08-17 13:41:00
 ---
 

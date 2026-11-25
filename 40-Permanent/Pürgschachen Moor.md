@@ -6,12 +6,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Talhochmoor im oberen Ennstal zwischen Weißenbach und Haus, Ramsar-Gebiet; durch historische Entwässerung degradiert, Schutz erfordert aktive Wiedervernässung."
 tier: supporting
-related:
 - "[[40-Permanent/Moorentwässerung und Wiedervernässung]]"
 - "[[40-Permanent/ReNatur Enns]]"
 - "[[40-Permanent/Enns-Rinne (Geomorphologie)]]"
-relationships:
-- {target: "[[40-Permanent/Moorentwässerung und Wiedervernässung]]", type: uses}
 Rel_AI: 1
 Rel_User:
 provenance:

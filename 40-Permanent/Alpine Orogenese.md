@@ -3,17 +3,15 @@ type: permanent
 tags:
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Piemont-Ligurischer Ozean]]", type: uses}"]
 summary: "Die Alpine Orogenese ist die Gebirgsbildung der Alpen durch Schließung der Tethys-Ozeane und Kollision von Adria mit Europa seit dem Jura (ca. 160 Ma) bis rezent."
 tier: core
-related:
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
 - "[[40-Permanent/Valais-Ozean]]"
 - "[[40-Permanent/Meliata-Ozean]]"
 - "[[40-Permanent/Ophiolith]]"
 - "[[40-Permanent/Nördliche Kalkalpen]]"
-relationships:
-- {target: "[[40-Permanent/Piemont-Ligurischer Ozean]]", type: uses}
-- {target: "[[40-Permanent/Valais-Ozean]]", type: uses}
 Rel_AI: 1
 Rel_User:
 provenance:

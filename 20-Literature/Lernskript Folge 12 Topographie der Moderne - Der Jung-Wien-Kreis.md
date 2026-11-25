@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Topographie der Moderne im Ausseerland: Funktionalverschiebung vom Salzbergbau zur Bühne gesellschaftlicher Repräsentation (1847–1877), der Jung-Wien-Kreis als strukturgebendes Netzwerk mit präzisen Adressen (Fischerndorf 48, Archkogl 31, Puchen 60), Frauennetzwerke (Eugenie Schwarzwald), Zäsur 1938 und Palimpsest-Struktur der Zweiten Republik."
 tier: supporting
-related:
 - "[[Jung-Wien-Kreis]]"
 - "[[Villa Kerry]]"
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
@@ -20,7 +19,6 @@ related:
 - "[[Kronprinz-Rudolf-Bahn]]"
 - "[[Widerstandsversteck Igel]]"
 - "[[Literaturmuseum Altaussee]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

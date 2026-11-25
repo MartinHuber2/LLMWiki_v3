@@ -8,12 +8,10 @@ tags:
 - u/general
 summary: "Natriumsulfat-Heilquelle (Scheibenstollen): 1938 im Salzbergwerk Altaussee nach 1207 m Vortrieb erschlossene hypertonische, borsäure- und glaubersalzhaltige Quelle — Proxy für tiefenkrustale Fluidbewegungen und salutogenetische Dimension des Salzes."
 tier: supporting
-related:
 - "[[Barbarakapelle]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Landesfürstliche Sakralpolitik im Ausseerland - Vom Sakramentshäuschen zur Barbarakapelle]]"
 - "[[Haselgebirge (Oberostalpin)]]"
-relationships: []
 Rel_AI: 4
 Rel_User:
 provenance:

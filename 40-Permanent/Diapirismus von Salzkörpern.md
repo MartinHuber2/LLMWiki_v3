@@ -4,17 +4,15 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Haselgebirge (Oberostalpin)]]\", type: deforms}"]
 summary: "Diapirismus von Salzkörpern: Aufstieg des Steinsalzes durch reaktives, aktives oder passives Piercement — im Salzkammergut kompressiv überprägt und von dextraler Strike-Slip-Scherung überlagert."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Abscherhorizont]]"
 - "[[Deformation und Paläopiezometrie im Steinsalz]]"
 - "[[Exhumierung der Salzlagerstätten]]"
 - "[[Tektonik Bad Aussee]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: deforms}"
-- "{target: \"[[Exhumierung der Salzlagerstätten]]\", type: enables}"
 Rel_AI: 2
 Rel_User:
 provenance:

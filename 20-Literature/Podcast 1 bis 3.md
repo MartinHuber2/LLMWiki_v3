@@ -6,13 +6,14 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/palaeontologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Haselgebirge (Oberostalpin)]]\", type: elaborates}"]
 source-type: ai-chat
 source-ref: "10-Raw/Podcast 1 bis 3.md"
 author: "NotebookLM (Auftrag: Nutzer)"
 year: ""
 summary: "Lernskripte zur interdisziplinären Analyse des Ausseerlandes: (1) Tektonische Genese und ostalpines Salinar, (2) Quartärgeologie und Übertiefung des Ausseer Beckens, (3) Paläoökologie hochalpiner Ursiden."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Abscherhorizont]]"
 - "[[Meliata-Ozean]]"
@@ -25,9 +26,6 @@ related:
 - "[[Untere Brettsteinbärenhöhle]]"
 - "[[Refugia]]"
 - "[[Ausseerland]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: elaborates}"
-- "{target: \"[[Bad Aussee Anomalie]]\", type: elaborates}"
 Rel_AI: 1
 Rel_User:
 provenance:

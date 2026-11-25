@@ -7,8 +7,8 @@ tags:
 source-type: pdf
 source-ref: 10-Raw/Inn Truppentransport.pdf
 author: Florian Messner
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 links:
   related:

@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Ophiolith]]"]
 summary: Ein Subduktionskomplex bildet sich im Akkretionskeil oberhalb einer Subduktionszone aus abgeschabten Ozeansedimenten und Ophiolithen.
 tier: supporting
-related:
-  - "[[40-Permanent/Ophiolith]]"
-relationships:
-  - {target: "[[40-Permanent/Ophiolith]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

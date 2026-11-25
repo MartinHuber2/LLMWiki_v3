@@ -4,16 +4,14 @@ tags:
 - BadAussee
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Kammerhof]]\", type: elaborates}"]
 summary: "Die profane Baukultur des landesfürstlichen Kammergutes: Kammerhof als Salzverwaltungssitz mit Kaisersaal-Fresken, Hofer-Haus mit Samson-Zyklus, Fludergraben-Marmor als Repräsentationsmaterial und Ruine Pflindsberg als militärische Klammer."
 tier: supporting
-related:
 - "[[Kammerhof]]"
 - "[[Hierlatzkalk]]"
 - "[[Ausseerland]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Kammerhof]]\", type: elaborates}"
-- "{target: \"[[Hierlatzkalk]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

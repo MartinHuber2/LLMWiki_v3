@@ -6,7 +6,6 @@ tags:
 - geowissenschaften/regionen/alpen
 sources: ["[[20-Literature/Kultur- und Naturführer Ennstal (In Flussrichtung)]]"]
 summary: "Synthese des Ennstals als transalpine Kulturachse: von den prähistorischen Pfaden und alpinen Schutzbauten des Oberlaufs zu den Bergbau- und Eisenverarbeitungszentren des Unterlaufs."
-related:
 - "[[40-Permanent/Ennsburg (Mandling)]]"
 - "[[40-Permanent/Öblarn (Walchental-Bergbau)]]"
 - "[[40-Permanent/Eisenwurzen]]"
@@ -14,8 +13,6 @@ related:
 - "[[40-Permanent/Lauriacum]]"
 - "[[30-Narrative/Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[30-Narrative/Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]]", type: extends}
 Rel_AI: 1
 Rel_User:
 created: 2026-10-10 21:35:00

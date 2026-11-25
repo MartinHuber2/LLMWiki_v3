@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tektonisches Fenster]]", "[[40-Permanent/Altkristallin]]"]
 summary: Zentralgneise sind variszische Intrusivgesteine im Kern der tektonischen Fenster der Ostalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Tektonisches Fenster]]"
-  - "[[40-Permanent/Altkristallin]]"
-relationships:
-  - {target: "[[40-Permanent/Tektonisches Fenster]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

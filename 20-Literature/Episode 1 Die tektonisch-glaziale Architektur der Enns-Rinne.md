@@ -10,8 +10,6 @@ author: ""
 year: "2026"
 summary: "Analyse der geologischen Genese des Ennstals, geprägt durch die SEMP-Störungszone und pleistozäne glaziale Tiefenerosion."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

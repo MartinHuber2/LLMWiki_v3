@@ -5,22 +5,20 @@ tags:
 - biowissenschaften/oekologie
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]]", type: derived_from}"]
 summary: "Die Enns zwischen infrastruktureller Fixierung (Pass Mandling, B320, Bahn) und Revitalisierung: Talbach als Geschiebequelle mit Bergbau-Altlast, Pürgschachen Moor (Ramsar), ReNatur Enns mit Biber, Störungsökologie an der Knallwand."
 source-type: ai-chat
 source-ref: "[[10-Raw/Episode 8_ Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Die Enns zwischen Fixierung und Revitalisierung – Flussraummanagement im oberen Ennstal]]"
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
 - "[[40-Permanent/Pürgschachen Moor]]"
 - "[[40-Permanent/ReNatur Enns]]"
 - "[[40-Permanent/Störungsereignisse als Motor der Nischenbildung]]"
 - "[[20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]]"
-relationships:
-- {target: "[[20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]]", type: derived_from}
-- {target: "[[40-Permanent/ReNatur Enns]]", type: uses}
 Rel_AI: 1
 Rel_User:
 provenance:

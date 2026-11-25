@@ -13,7 +13,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Provinzialrömische Industrie-These zum Michlhallberg: spätrömische Salzsiedlung (2.–4. Jh. n. Chr.), Legionibus-Sal-Theorie (militärisch organisierte Montanwirtschaft), Logistik über Koppental und Knüppelwege, Feldkult-Kontinuität (Fanum Laiancorum) und die Pfarrkirche hl. Ägid als Kultkontinuitäts-Zentrum."
 tier: supporting
-related:
 - "[[Michlhallberg]]"
 - "[[Römische Salzproduktion in den Ostalpen]]"
 - "[[Knüppelweg]]"
@@ -21,7 +20,6 @@ related:
 - "[[Fanum Laiancorum]]"
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Haselgebirge (Oberostalpin)]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

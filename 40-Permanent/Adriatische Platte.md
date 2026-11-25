@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Alpine Orogenese]]", "[[40-Permanent/Südalpen]]", "[[40-Permanent/Piemont-Ligurischer Ozean]]"]
 summary: Die Adriatische Platte (Adria/Apulia) ist ein Sporn der afrikanischen Platte, dessen Norddrift die Alpine Orogenese auslöste.
 tier: supporting
-related:
-  - "[[40-Permanent/Alpine Orogenese]]"
-  - "[[40-Permanent/Südalpen]]"
-  - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-relationships:
-  - {target: "[[40-Permanent/Alpine Orogenese]]", type: "causes"}
 Rel_AI: 1
 Rel_User:
 provenance:

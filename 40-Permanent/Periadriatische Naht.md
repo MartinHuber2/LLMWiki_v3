@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Südalpen]]", "[[40-Permanent/Adriatische Platte]]", "[[40-Permanent/Sestri-Voltaggio-Linie]]"]
 summary: Die Periadriatische Naht ist die zentrale tektonische Störungszone der Alpen, die das Ostalpin/Westalpin von den Südalpen trennt.
 tier: supporting
-related:
-  - "[[40-Permanent/Südalpen]]"
-  - "[[40-Permanent/Adriatische Platte]]"
-  - "[[40-Permanent/Sestri-Voltaggio-Linie]]"
-relationships:
-  - {target: "[[40-Permanent/Südalpen]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

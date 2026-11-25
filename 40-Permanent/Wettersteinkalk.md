@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Partnach-Schichten]]", "[[40-Permanent/Nördliche Kalkalpen]]"]
 summary: Der Wettersteinkalk ist ein mächtiges mitteltriadisches Riffkarbonat (Ladinium) in den Kalkalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Partnach-Schichten]]"
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

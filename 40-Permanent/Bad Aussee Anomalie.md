@@ -4,18 +4,16 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Glaziale Übertiefung]]\", type: instance_of}"]
 summary: "Bad Aussee Anomalie: eines der tiefsten glazial übertieften Becken der Ostalpen im Ausseer Becken (Steiermark); die Bohrung Reitern 1 (1998, 880 m) widerlegte den vermuteten Salzstock und erschloss Seesedimente."
 tier: supporting
-related:
 - "[[Glaziale Übertiefung]]"
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Dachstein-Decke]]"
 - "[[Reissenschuh-Rutschung]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Glaziale Übertiefung]]\", type: instance_of}"
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: negates}"
 Rel_AI: 1
 Rel_User:
 provenance:

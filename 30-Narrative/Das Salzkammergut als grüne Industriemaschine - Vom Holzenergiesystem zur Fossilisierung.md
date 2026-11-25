@@ -7,15 +7,12 @@ tags:
 - u/general
 sources: ["[[Lernskript 4 Das Salzkammergut als grüne Industriemaschine]]"]
 summary: "Wie das Salzkammergut über Jahrhunderte als nachhaltige Industriemaschine funktionierte (Pflegamt/Hallamt, Holzenergie, Seeklaus-Trift) und wie die Bahn 1877 die Fossilisierung einleitete — vom autarken Biomasse-System zur Bundesforste-Landschaft."
-related:
 - "[[Hallamt]]"
 - "[[Seeklaus]]"
 - "[[Wald als industrielle Kernressource]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Kronprinz-Rudolf-Bahn]]"
 - "[[Herrschaft Pflindsberg]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: describes}"
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Alpine Orogenese]]", "[[40-Permanent/Gosau-Gruppe]]"]
 summary: Die Eo-Alpine Orogenese bezeichnet die kreidezeitliche Gebirgsbildungsphase in den Ostalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Alpine Orogenese]]"
-  - "[[40-Permanent/Gosau-Gruppe]]"
-relationships:
-  - {target: "[[40-Permanent/Alpine Orogenese]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

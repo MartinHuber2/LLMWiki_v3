@@ -5,15 +5,13 @@ tags:
 - gesellschaft/soziologie
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Tourismus und Zweitwohnsitze im Ausseerland]]\", type: related_to}"]
 summary: "Strukturwandel im modernen Ausseerland: Übergang von der montanhistorischen Monowirtschaft zur Dienstleistungsgesellschaft — Bergbau 4,5 % der Beschäftigten (2009), Dienstleistungen 71,3 %, Auspendlerquote 63 %, Salinen Austria AG als größter Industriebetrieb (57 MA, 450.000 t), Tourismus (133.345 Übernachtungen 2011); politische Trendwende SPÖ → ÖVP → DLA."
 tier: core
-related:
 - "[[Tourismus und Zweitwohnsitze im Ausseerland]]"
 - "[[Dialog Lebenswertes Altaussee]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Tourismus und Zweitwohnsitze im Ausseerland]]\", type: related_to}"
-- "{target: \"[[Dialog Lebenswertes Altaussee]]\", type: resultant_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

@@ -6,13 +6,14 @@ tags:
 - geisteswissenschaften/geschichte/antike
 - geisteswissenschaften/archaeologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Michlhallberg]]\", type: elaborates}", "\"[[Salzbergwerk Altaussee]]\", type: elaborates}"]
 source-type: ai-chat
 source-ref: "10-Raw/Podcast 4 bis 17.md"
 author: "NotebookLM (Auftrag: Nutzer)"
 year: ""
 summary: "Lernskripte zur Kultur- und Regionalgeschichte des Ausseerlandes: (4) provinzialrömische Salzproduktion am Michlhallberg, (5+10) Salinen- und Holzlogistik der Habsburger, (6+14) Sonderauftrag Linz und Provenienzforschung, (7+12) Sommerfrische und Wiener Moderne, (8) Volksmusik, (9+13) Sakralarchitektur, (11) Ausseer Fasching, (15) profane Kammergut-Architektur, (16) Natura 2000 Totes Gebirge, (17) sozioökonomischer Wandel."
 tier: supporting
-related:
 - "[[Michlhallberg]]"
 - "[[Ausseerland]]"
 - "[[Plätten und Schiffszug]]"
@@ -32,10 +33,6 @@ related:
 - "[[Hierlatzkalk]]"
 - "[[Totes Gebirge]]"
 - "[[Natura 2000]]"
-relationships:
-- "{target: \"[[Michlhallberg]]\", type: elaborates}"
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: elaborates}"
-- "{target: \"[[Soleleitung]]\", type: elaborates}"
 Rel_AI: 1
 Rel_User:
 provenance:

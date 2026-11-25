@@ -5,12 +5,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Das Zentralostalpin bildet den Grundgebirgskomplex des ostalpinen Deckenstapels südlich der Kalkalpen, bestehend aus prä-alpin metamorphem Kristallin und Sedimentresten."
 tier: supporting
-related:
 - "[[40-Permanent/Nördliche Kalkalpen]]"
 - "[[40-Permanent/Unterostalpin]]"
 - "[[40-Permanent/Alpine Orogenese]]"
-relationships:
-- {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

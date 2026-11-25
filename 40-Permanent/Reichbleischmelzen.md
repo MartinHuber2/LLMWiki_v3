@@ -5,15 +5,13 @@ tags:
 - geowissenschaften/metamorphose
 - geowissenschaften/regionen/alpen
 - technik/material
+links:
+  related: ["[[40-Permanent/Schladminger Bergbrief]]", type: enabled_by}"]
 summary: "Reichbleischmelzen: Silber im Blei gebunden → Reichblei; Abtreiben → Silberblick + Bleiglätte; Feinbrennen in Brenngaden → Brandsilber (>15 Loth)."
 tier: reference
-related:
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Bauernkrieg 1525]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: enabled_by}
-- {target: "[[40-Permanent/Bauernkrieg 1525]]", type: contributes_to}
 Rel_AI: 3
 Rel_User:
 provenance:

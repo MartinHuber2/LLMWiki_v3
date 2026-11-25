@@ -14,8 +14,8 @@ tags:
 - '[[Plätten und Schiffszug]]'
 - '[[Vom Triftkanal zur Soleleitung - Die Logistik der Saline Aussee]]'
 - '[[Podcast 4 bis 17]]'
-created: 2026-08-17
-updated: 2026-08-17
+created: 2026-08-17 00:00:00
+updated: 2026-08-17 00:00:00
 ---
 
 # Salinenlogistik und Montangeschichte

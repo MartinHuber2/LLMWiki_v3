@@ -7,8 +7,9 @@ tags:
 - geowissenschaften/regionen/alpen
 - u/general
 sources: ["[[Lernskript Episode 2 Radikale Frauennetzwerke]]"]
+links:
+  related: ["\"[[Sommerfrische und Wiener Moderne im Ausseerland]]\", type: complement}"]
 summary: "Die zweite Geschichte des Ausseerlandes: Wie großbürgerliche Villenkultur und Frauennetzwerke die Sommerfrische prägten, 1938 durch Arisierung und Alpenfestung zerschlagen wurden und weiblicher Widerstand (Feldhammer, Igel) die Kontinuität bis zur Zweiten Republik sicherte."
-related:
 - "[[Villenarchitektur des Großbürgertums]]"
 - "[[Villa Castiglioni]]"
 - "[[Alpenfestung]]"
@@ -16,9 +17,6 @@ related:
 - "[[Literaturmuseum Altaussee]]"
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
 - "[[Arisierung]]"
-relationships:
-- "{target: \"[[Sommerfrische und Wiener Moderne im Ausseerland]]\", type: complement}"
-- "{target: \"[[Arisierung]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

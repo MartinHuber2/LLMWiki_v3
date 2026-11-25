@@ -5,17 +5,15 @@ tags:
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Hallamt]]\", type: administers}"]
 summary: "Herrschaft Pflindsberg: landesfürstliches Pflegamt des Ausseerlandes mit rund 90 % Güterkontrolle — administratives Rückgrat der Salz-Monowirtschaft, getragen von der Personalunion zwischen Burg-/Herrschaftspfleger und Hallamt."
 tier: supporting
-related:
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Hallamt]]"
 - "[[Kammerhof]]"
 - "[[Landesfürstliche Sakralpolitik im Ausseerland - Vom Sakramentshäuschen zur Barbarakapelle]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Hallamt]]\", type: administers}"
-- "{target: \"[[Kammerhof]]\", type: successor_of}"
 Rel_AI: 1
 Rel_User:
 provenance:

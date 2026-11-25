@@ -6,16 +6,14 @@ tags:
 - gesellschaft/soziologie
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Sommerfrische]]\", type: manifestation_of}"]
 summary: "Villenarchitektur des Großbürgertums im Ausseerland: räumlicher Identitätsanker der Sommerfrische-Eliten, verantwortlich für die höchsten Millionärsdichten Österreichs und gentrifizierungsartige Preissteigerungen — Beispiele Auspitzvilla (1884, Kurhaus 1960) und Villa Castiglioni."
 tier: supporting
-related:
 - "[[Sommerfrische]]"
 - "[[Villa Castiglioni]]"
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
 - "[[Arisierung]]"
-relationships:
-- "{target: \"[[Sommerfrische]]\", type: manifestation_of}"
-- "{target: \"[[Arisierung]]\", type: affected_by}"
 Rel_AI: 2
 Rel_User:
 provenance:

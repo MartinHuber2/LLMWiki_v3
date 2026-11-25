@@ -4,18 +4,15 @@ tags:
 - geisteswissenschaften/geschichte/frühneuzeit
 - geisteswissenschaften/geschichte/sozialgeschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Schladminger Bergbrief]]", type: revolt_against}", "[[40-Permanent/Reichsreform von 1495]]", type: challenged_by}"]
 summary: Bauernkrieg 1525 im Schladminger Ennstal — Priester Franz, Bund/Covenant (Spießritual), 24 Artikel, Peter Klein, Niederbrennen durch Niklas Salm, Gabbrief 1526; Konflikt gegen Froner/Frone des Bergbriefs.
 tier: reference
-related:
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Reichbleischmelzen]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
 - "[[40-Permanent/Reichsreform von 1495]]"
 - "[[40-Permanent/Ewiger Landfrieden]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: revolt_against}
-- {target: "[[40-Permanent/Reichsreform von 1495]]", type: challenged_by}
-- {target: "[[40-Permanent/Ewiger Landfrieden]]", type: challenged_by}
 Rel_AI: 3
 Rel_User:
 provenance:

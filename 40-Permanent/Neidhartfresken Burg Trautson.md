@@ -5,8 +5,6 @@ tags:
   - tirol
 summary: "Seltene mittelalterliche Fresken auf Burg Trautson, die nach Kriegszerstörung wiederentdeckt und restauriert wurden."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 provenance:
   extracted: 1.0
@@ -19,4 +17,4 @@ status: auto
 
 # Neidhartfresken Burg Trautson
 
-Die Neidhartfresken auf Burg Trautson sind kunsthistorisch bedeutende Wandmalereien aus dem 15. Jahrhundert. Sie wurden nach der Zerstörung der Burg im April 1945 durch Bombenangriffe zufällig bei Aufräumarbeiten entdeckt ([[20-Literature/Neidhartfresken Burg Trautson.md|Q1]]). Nach einer langen Zeit der Wanderschaft und einer aufwendigen Restaurierung Ende der 1990er Jahre sind sie heute wieder auf ihrem ursprünglichen Standort Burg Trautson ausgestellt ([[20-Literature/Neidhartfresken Burg Trautson.md|Q1]]).
+Die Neidhartfresken auf Burg Trautson sind kunsthistorisch bedeutende Wandmalereien aus dem 15. Jahrhundert. Sie wurden nach der Zerstörung der Burg im April 1945 durch Bombenangriffe zufällig bei Aufräumarbeiten entdeckt ([[20-Literature/Neidhartfresken Burg Trautson (Quelle).md|Q1]]). Nach einer langen Zeit der Wanderschaft und einer aufwendigen Restaurierung Ende der 1990er Jahre sind sie heute wieder auf ihrem ursprünglichen Standort Burg Trautson ausgestellt ([[20-Literature/Neidhartfresken Burg Trautson (Quelle).md|Q1]]).

@@ -8,13 +8,10 @@ tags:
 - u/general
 summary: "Literaturmuseum Altaussee: Institution der Zweiten Republik zur Dokumentation der literarischen Moderne im Ausseerland (Wassermann, Frischmuth); Sicherung des kulturellen Gedächtnisses der Region nach dem Bruch von 1938."
 tier: supporting
-related:
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
 - "[[Wiener Moderne]]"
 - "[[Sommerfrische]]"
 - "[[Frauennetzwerke und Widerstand - Vom Großbürgertum zur Zweiten Republik im Ausseerland]]"
-relationships:
-- "{target: \"[[Sommerfrische und Wiener Moderne im Ausseerland]]\", type: memorializes}"
 Rel_AI: 2
 Rel_User:
 provenance:

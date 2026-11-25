@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Raubkunst-Komplex Altaussee: Adaptierung der Werksanlagen zum Zentraldepot des Sonderauftrag Linz (August 1943, elf Anlagen), Bestandsstruktur (6.500 GemÃ¤lde, Mobiliar aus Arisierungen, FÃ¼hrerbibliothek), dezentrale Depotlogistik (Villa Castiglioni/Grundlsee), CCP-Dokumentationsstandards, Treuhandverwaltung und Restitutionshemmnisse, Akteure (Kaltenbrunner/Raubgold, Eigruber, Jury, Eichmann, Burger/Stangl), Arisierung von 29 Villen, Sprengungsverhinderung und 3,5 Mrd. US-Dollar Gesamtwert."
 tier: supporting
-related:
 - "[[Kunstdepot Altaussee]]"
 - "[[Sonderauftrag Linz]]"
 - "[[Central Collecting Point MÃ¼nchen]]"
@@ -23,7 +22,6 @@ related:
 - "[[Barbarakapelle]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Villa Castiglioni (Grundlsee)]]"
-relationships: []
 Rel_AI: 3
 Rel_User:
 provenance:

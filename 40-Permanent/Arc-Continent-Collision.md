@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Kollisionsgebirge]]"]
 summary: Arc-Continent-Collision bezeichnet die Kollision eines Inselbogens mit einem Kontinentalrand vor der endgültigen Kontinent-Kontinent-Kollision.
 tier: supporting
-related:
-  - "[[40-Permanent/Kollisionsgebirge]]"
-relationships:
-  - {target: "[[40-Permanent/Kollisionsgebirge]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

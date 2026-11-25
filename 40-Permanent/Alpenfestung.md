@@ -6,17 +6,15 @@ tags:
 - gesellschaft/politik
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Arisierung]]\", type: based_on}"]
 summary: "Alpenfestung: NS-Konzept des Ausseerlandes als Rückzugs- und Widerstandsgebiet der NS-Elite (Kaltenbrunner, Eigruber, Jury, Henlein) in arisierten Villen; Kulminationspunkt des NS-Herrschaftssystems in der Region 1938–1945."
 tier: supporting
-related:
 - "[[Arisierung]]"
 - "[[Villa Kerry]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Sonderauftrag Linz]]"
 - "[[Frauennetzwerke und Widerstand - Vom Großbürgertum zur Zweiten Republik im Ausseerland]]"
-relationships:
-- "{target: \"[[Arisierung]]\", type: based_on}"
-- "{target: \"[[Villa Kerry]]\", type: includes}"
 Rel_AI: 2
 Rel_User:
 provenance:

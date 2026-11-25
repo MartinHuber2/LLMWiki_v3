@@ -7,8 +7,8 @@ tags:
 - '[[Junge Pfalz]]'
 - '[[Maximilians Gebietsgewinne im Landshuter Erbfolgekrieg]]'
 - '[[Der Kölner Schiedsspruch als territoriale Neuordnung]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 ---
 

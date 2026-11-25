@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Interdisziplinäre Tektonik des Sandling-Massivs: Rheologie des Haselgebirges als Abscherhorizont, kompressive Diapir-Modelle unter Strike-Slip-Scherung, Polyhalit-Geochronologie (210–135 Ma), Mikrostrukturanalyse im Steinbergstollen und tektonostratigraphische Synthese inkl. Barbarakapelle (1934) und Natriumsulfat-Heilquelle (1938)."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Diapirismus von Salzkörpern]]"
 - "[[Polyhalit]]"
@@ -21,7 +20,6 @@ related:
 - "[[Natriumsulfat-Heilquelle (Scheibenstollen)]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

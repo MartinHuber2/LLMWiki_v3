@@ -6,16 +6,14 @@ tags:
 - gesellschaft/politik
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Alpenfestung]]\", type: counterforce}"]
 summary: "Widerstandsversteck Igel: Dauerversteck im Toten Gebirge für Widerstandskämpfer, Wehrmachtsdeserteure und Wehrdienstverweigerer; funktionierte dank clandestiner Versorgungsstruktur mit Frauen als logistischem Bindeglied."
 tier: supporting
-related:
 - "[[Totes Gebirge]]"
 - "[[Alpenfestung]]"
 - "[[Lernskript Folge 12 Topographie der Moderne - Der Jung-Wien-Kreis]]"
 - "[[Frauennetzwerke und Widerstand - Vom Großbürgertum zur Zweiten Republik im Ausseerland]]"
-relationships:
-- "{target: \"[[Alpenfestung]]\", type: counterforce}"
-- "{target: \"[[Totes Gebirge]]\", type: located_in}"
 Rel_AI: 2
 Rel_User:
 provenance:

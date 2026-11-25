@@ -3,16 +3,14 @@ type: permanent
 tags:
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Annona militaris]]", type: enables}"]
 summary: "Der römisische Limes als Grenzschutz und Transitachse: von militärischer Machtprojektion zur logistischen Annona-Verbindung im Noricum, hier am Beispiel des Ennstals."
 tier: supporting
-related:
 - "[[40-Permanent/Annona militaris]]"
 - "[[40-Permanent/Fluchtburg]]"
 - "[[40-Permanent/Sölkpass]]"
 - "[[40-Permanent/Römische Salzproduktion in den Ostalpen]]"
-relationships:
-- {target: "[[40-Permanent/Annona militaris]]", type: enables}
-- {target: "[[40-Permanent/Römische Salzproduktion in den Ostalpen]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

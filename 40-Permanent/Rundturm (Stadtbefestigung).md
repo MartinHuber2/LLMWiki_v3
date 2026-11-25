@@ -6,11 +6,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Rundturm als charakteristisches Element der Radstädter Ringmauer: runde, hochgezogene Türme zur permanenter Beobachtung und aktiven Flankierung der Mauerabschnitte."
 tier: supporting
-related:
 - "[[40-Permanent/Wachturm]]"
 - "[[40-Permanent/Doppelturmtor]]"
-relationships:
-- {target: "[[40-Permanent/Wachturm]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

@@ -6,8 +6,6 @@ tags:
 - gesellschaft/tourismus
 summary: "Der sanfte Tourismus im Westbalkan führt zu einem sozioökonomischen Strukturwandel, indem er pastorale Subsistenzwirtschaften diversifiziert."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

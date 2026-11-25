@@ -9,8 +9,8 @@ sources:
 - '[[Alpine Deckentektonik]]'
 - '[[Slab Breakoff und Exhumation]]'
 - '[[Laterale Extrusion der Ostalpen]]'
-created: 2026-08-09
-updated: 2026-08-09
+created: 2026-08-09 00:00:00
+updated: 2026-08-09 00:00:00
 status: auto
 ---
 

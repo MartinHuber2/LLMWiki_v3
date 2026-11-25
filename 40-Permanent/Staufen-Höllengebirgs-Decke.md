@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tirolikum]]"]
 summary: Die Staufen-Höllengebirgs-Decke ist eine prägende Tirolische Decke im Salzkammergut.
 tier: supporting
-related:
-  - "[[40-Permanent/Tirolikum]]"
-relationships:
-  - {target: "[[40-Permanent/Tirolikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -3,15 +3,13 @@ type: permanent
 tags:
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Norischer Limes]]", type: located_on}"]
 summary: "Lauriacum (heute Enns) war ein bedeutendes römisches Legionslager und ziviles Verwaltungszentrum, das als logistisches Drehkreuz an der Mündung der Enns in die Donau fungierte."
 tier: supporting
-related:
 - "[[40-Permanent/Norischer Limes]]"
 - "[[40-Permanent/Annona militaris]]"
 - "[[40-Permanent/Fluchtburg]]"
-relationships:
-- {target: "[[40-Permanent/Norischer Limes]]", type: located_on}
-- {target: "[[40-Permanent/Annona militaris]]", type: reacts_to}
 Rel_AI: 2
 Rel_User:
 provenance:

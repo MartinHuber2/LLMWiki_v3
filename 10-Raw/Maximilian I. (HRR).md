@@ -3,7 +3,7 @@ title: Maximilian I. (HRR)
 source: https://de.wikipedia.org/wiki/Maximilian_I._(HRR)
 author:
 published: 2003-03-13
-created: 2026-08-09
+created: 2026-08-09 00:00:00
 description: null
 links:
   related:

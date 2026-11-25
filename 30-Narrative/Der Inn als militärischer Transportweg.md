@@ -11,8 +11,8 @@ sources:
 - '[[Hall in Tirol als Zentrum der Militärschifffahrt]]'
 - '[[Truppendurchzüge und Plünderungen]]'
 - '[[Belagerung von Kufstein 1504]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 ---
 

@@ -11,8 +11,8 @@ provenance:
   extracted: 0.8
   inferred: 0.2
   ambiguous: 0.0
-created: 2026-08-10
-updated: 2026-08-10
+created: 2026-08-10 00:00:00
+updated: 2026-08-10 00:00:00
 status: auto
 links:
   related:

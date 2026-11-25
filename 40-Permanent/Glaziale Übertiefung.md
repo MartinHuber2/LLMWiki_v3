@@ -6,13 +6,10 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Glaziale Übertiefung: Eintiefung von Becken und Tälern unterhalb des Gletscherbetts durch abrasive Erosionskraft des Eises — im Ausseer Becken entlang einer tektonischen Kontaktzone realisiert."
 tier: supporting
-related:
 - "[[Bad Aussee Anomalie]]"
 - "[[Dachstein-Decke]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Bad Aussee Anomalie]]\", type: realized_in}"
 Rel_AI: 2
 Rel_User:
 provenance:

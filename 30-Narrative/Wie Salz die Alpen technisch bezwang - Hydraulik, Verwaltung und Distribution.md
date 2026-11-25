@@ -7,15 +7,12 @@ tags:
 - u/general
 sources: ["[[Lernskript 9 Wie Salz die Alpen technisch bezwang]]"]
 summary: "Wie die Salzgewinnung am Sandling den alpinen Raum technisch bezwang: Extraktionsmechanik im Haselgebirge, hydraulische Infrastruktur und barocke Kolbendruckpumpe, Steuerung durch Hallamt und Kammerhof, kontinentale Distribution und sozioökonomische Absicherung der Belegschaft."
-related:
 - "[[Hallamt]]"
 - "[[Kammerhof]]"
 - "[[Kolbendruckpumpe]]"
 - "[[Salztransport und Salzstraßen]]"
 - "[[Soziale Privilegien der Salinenbelegschaft]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: describes}"
 Rel_AI: 2
 Rel_User:
 provenance:

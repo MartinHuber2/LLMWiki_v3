@@ -5,18 +5,15 @@ tags:
 - gesellschaft/soziologie
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Ausseer Fasching]]\", type: elaborates}", "\"[[Paschen]]\", type: relates}"]
 summary: "Der Ausseer Fasching als rituelles System der Sozialkontrolle: Faschingsbriefe als Rügegericht, Trommelweiber als Klangkörper, Flinserl als Ästhetik, Pleß als Drohung — und die Arbeiter-Trommelweiber von 1928 als soziale Zäsur."
 tier: supporting
-related:
 - "[[Ausseer Fasching]]"
 - "[[Paschen]]"
 - "[[Ausseer Tracht]]"
 - "[[Refugia]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Ausseer Fasching]]\", type: elaborates}"
-- "{target: \"[[Paschen]]\", type: relates}"
-- "{target: \"[[Ausseer Tracht]]\", type: relates}"
 Rel_AI: 2
 Rel_User:
 provenance:

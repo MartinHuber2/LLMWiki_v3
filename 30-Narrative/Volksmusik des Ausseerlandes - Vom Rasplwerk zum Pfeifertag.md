@@ -4,17 +4,14 @@ tags:
 - BadAussee
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Paschen]]\", type: elaborates}", "\"[[Ausseer Tracht]]\", type: relates}"]
 summary: "Die volksmusikalische Überlieferung des Ausseerlandes: von der Sonnleithner-Sammlung (1819) über Mautners ‚Steyerisches Rasplwerk' (1910) bis zu Paschen, Schwegeltradition und dem UNESCO-Erbe des Faschings."
 tier: supporting
-related:
 - "[[Paschen]]"
 - "[[Ausseer Tracht]]"
 - "[[Ausseer Fasching]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Paschen]]\", type: elaborates}"
-- "{target: \"[[Ausseer Tracht]]\", type: relates}"
-- "{target: \"[[Ausseer Fasching]]\", type: relates}"
 Rel_AI: 2
 Rel_User:
 provenance:

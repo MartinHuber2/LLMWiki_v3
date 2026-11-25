@@ -4,16 +4,14 @@ tags:
 - BadAussee
 - biowissenschaften/oekologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Natura 2000]]\", type: instance_of}"]
 summary: "Totes Gebirge mit Altausseer See (AT2243000): Natura-2000-Gebiet, 23.953 ha; FFH-Richtlinie 92/43/EWG, 16 Lebensraumtypen nach Anhang I; Umsetzung via Steiermärkisches Naturschutzgesetz; eingebettet in Alpenkonvention, NSG 03a/16a, UNESCO-Welterbe-Pufferzone (1997) und LSG-14b."
 tier: core
-related:
 - "[[Natura 2000]]"
 - "[[FFH-Richtlinie]]"
 - "[[Totes Gebirge]]"
 - "[[Schönberg-Höhlensystem]]"
-relationships:
-- "{target: \"[[Natura 2000]]\", type: instance_of}"
-- "{target: \"[[FFH-Richtlinie]]\", type: defined_by}"
 Rel_AI: 3
 Rel_User:
 provenance:

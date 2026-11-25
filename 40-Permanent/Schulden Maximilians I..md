@@ -5,8 +5,8 @@ tags:
 - '[[Maximilians Selbstinszenierung]]'
 - '[[Maximilians Selbstinszenierung als letzter Ritter]]'
 - '[[Habsburgische Heiratspolitik]]'
-created: 2026-08-09
-updated: 2026-08-09
+created: 2026-08-09 00:00:00
+updated: 2026-08-09 00:00:00
 status: auto
 ---
 

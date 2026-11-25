@@ -5,12 +5,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Evolution alpiner Schutzbauten: von der einhötigen Steinhütte über die Kochhütte zur Heuhütte — Material-, Grundriss- und Kapazitätswandel als Indikatoren ökonomischer Spezialisierung."
 tier: supporting
-related:
 - "[[40-Permanent/Dachstein (Hochgebirge)]]"
 - "[[40-Permanent/Königreich-Alm]]"
 - "[[40-Permanent/Transhumanz]]"
-relationships:
-- {target: "[[40-Permanent/Dachstein (Hochgebirge)]]", type: part_of}
 Rel_AI: 3
 Rel_User:
 provenance:

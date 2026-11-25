@@ -8,7 +8,6 @@ tags:
 - u/general
 sources: ["[[Lernskript Folge 12 Topographie der Moderne - Der Jung-Wien-Kreis]]"]
 summary: "Die Topographie der Moderne im Ausseerland: Funktionalverschiebung vom Salzbergbau zur Bühne der Repräsentation (1847/1877), Jung-Wien-Kreis als strukturgebendes Netzwerk an präzisen Adressen (Fischerndorf 48, Archkogl 31, Puchen 60), Frauennetzwerke um Eugenie Schwarzwald, Zäsur 1938 und das Palimpsest der Zweiten Republik."
-related:
 - "[[Jung-Wien-Kreis]]"
 - "[[Villa Kerry]]"
 - "[[Intellektuelle Infrastruktur]]"
@@ -16,8 +15,6 @@ related:
 - "[[Widerstandsversteck Igel]]"
 - "[[Literaturmuseum Altaussee]]"
 - "[[Arisierung]]"
-relationships:
-- "{target: \"[[Sommerfrische und Wiener Moderne im Ausseerland]]\", type: complement}"
 Rel_AI: 2
 Rel_User:
 provenance:

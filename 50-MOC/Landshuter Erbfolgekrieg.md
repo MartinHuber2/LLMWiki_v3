@@ -12,8 +12,8 @@ tags:
 - '[[Der Kölner Schiedsspruch als territoriale Neuordnung]]'
 - '[[Belagerung von Kufstein 1504]]'
 - '[[Landshuter Erbfolgekrieg (Wikipedia)]]'
-created: 2026-08-08
-updated: 2026-08-09
+created: 2026-08-08 00:00:00
+updated: 2026-08-09 00:00:00
 ---
 
 # Landshuter Erbfolgekrieg

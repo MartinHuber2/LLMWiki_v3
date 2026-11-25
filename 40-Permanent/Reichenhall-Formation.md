@@ -7,11 +7,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Reichenhall-Formation (Untertrias, ca. 245–243 Mio. Jahre BP): jüngerer Evaporit des Ostalpins, über das Schwefelisotopen-Signal (δ³⁴S +25,3 ‰) vom permischen Haselgebirge (+11,6 ‰) abgrenzbar."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: distinguishes_from}"
 Rel_AI: 2
 Rel_User:
 provenance:

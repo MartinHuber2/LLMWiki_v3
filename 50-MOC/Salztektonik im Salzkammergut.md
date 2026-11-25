@@ -16,8 +16,8 @@ tags:
 - '[[Das Haselgebirge als Abscherhorizont der Nördlichen Kalkalpen]]'
 - '[[Diapirismus und Exhumierung der Salzkörper des Salzkammerguts]]'
 - '[[Vom bergmännischen Geheimnis zur isotopischen Diagnose - Das ostalpine Salinar]]'
-created: 2026-08-17
-updated: 2026-08-17
+created: 2026-08-17 00:00:00
+updated: 2026-08-17 00:00:00
 ---
 
 # Salztektonik im Salzkammergut

@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 ---
 
 # Projektzweck — Second Brain (Martin Huber)

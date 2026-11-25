@@ -4,9 +4,10 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Bad Aussee Anomalie]]\", type: elaborates}"]
 summary: "Die Bad-Aussee-Anomalie: wie die Forschungsbohrung Reitern 1 einen vermuteten Salzstock als eines der tiefsten glazial übertieften Becken der Ostalpen entlarvte."
 tier: supporting
-related:
 - "[[Bad Aussee Anomalie]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Haselgebirge (Oberostalpin)]]"
@@ -14,9 +15,6 @@ related:
 - "[[Reissenschuh-Rutschung]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Bad Aussee Anomalie]]\", type: elaborates}"
-- "{target: \"[[Glaziale Übertiefung]]\", type: elaborates}"
 Rel_AI: 1
 Rel_User:
 provenance:

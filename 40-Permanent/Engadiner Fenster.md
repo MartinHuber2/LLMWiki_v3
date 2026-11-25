@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tektonisches Fenster]]", "[[40-Permanent/Bündnerschiefer]]"]
 summary: Das Engadiner Fenster ist ein tektonisches Fenster im Unterengadin, in dem penninische Bündnerschiefer unter dem Ostalpin zutage treten.
 tier: supporting
-related:
-  - "[[40-Permanent/Tektonisches Fenster]]"
-  - "[[40-Permanent/Bündnerschiefer]]"
-relationships:
-  - {target: "[[40-Permanent/Tektonisches Fenster]]", type: "exemplifies"}
 Rel_AI: 1
 Rel_User:
 provenance:

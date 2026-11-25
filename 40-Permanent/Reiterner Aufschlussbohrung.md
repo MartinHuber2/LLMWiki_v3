@@ -7,13 +7,10 @@ tags:
 - u/general
 summary: "Reiterner Aufschlussbohrung: Tiefenbohrung im Ausseer Becken (Bad Aussee), die statt des erwarteten Salinars (Haselgebirge) glaziale Sedimente und Schlamm nachwies — Schlüsselbefund der glazialen Beckenmodellierung."
 tier: supporting
-related:
 - "[[Glaziale Übertiefung]]"
 - "[[Traungletscher]]"
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Schlamm statt Salz - Die geologische Anatomie des Ausseer Beckens]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: refutes_expectation}"
 Rel_AI: 3
 Rel_User:
 provenance:

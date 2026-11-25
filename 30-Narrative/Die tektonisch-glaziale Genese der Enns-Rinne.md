@@ -5,8 +5,6 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 sources: ["[[20-Literature/Episode 1 Die tektonisch-glaziale Architektur der Enns-Rinne.md]]"]
 summary: "Die Morphogenese des Ennstals beruht auf der prägenden miozänen Bruchtektonik der SEMP-Zone und der quartären glazialen Überprägung zu Hängetälern."
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 created: 2026-08-25 22:23:00

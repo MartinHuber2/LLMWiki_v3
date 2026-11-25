@@ -4,16 +4,14 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Haselgebirge (Oberostalpin)]]\", type: realized_by}"]
 summary: "Abscherhorizont (décollement): die mechanisch inkompetente Grenzfläche, auf der Deckenstapelung abgleitet — im Ostalpin realisiert durch das evaporitische Haselgebirge."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Alpine Deckentektonik]]"
 - "[[Nördliche Kalkalpen]]"
 - "[[Tektonik Bad Aussee]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: realized_by}"
-- "{target: \"[[Alpine Deckentektonik]]\", type: part_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

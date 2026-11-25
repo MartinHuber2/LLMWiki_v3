@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Biogeographische Stratigraphie des Toten Gebirges: Natura 2000-Gebiet AT2243000 (23.953 ha), FFH-Richtlinie 92/43/EWG, Alpenkonvention, Trias/Jura-Lithologien, WÃ¼rm-glaziale Ãœberformung, SchÃ¶nberg-HÃ¶hlensystem (140 km), anthropogene Waldgrenze durch Salinen-Holzbedarf, 16 Lebensraumtypen, Fauna (Steinadler, Seesaibling als Glazialrelikt, Neobisium aueri) und Naturschutzinstrumente (NSG 03a, NSG 16a, UNESCO-Pufferzone, LSG-14b)."
 tier: supporting
-related:
 - "[[FFH-Richtlinie]]"
 - "[[Natura 2000]]"
 - "[[Totes Gebirge mit Altausseer See (Natura 2000)]]"
@@ -23,7 +22,6 @@ related:
 - "[[Dachsteinkalk]]"
 - "[[WÃ¼rm-Kaltzeit]]"
 - "[[Altausseer See]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

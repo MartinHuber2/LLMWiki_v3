@@ -7,15 +7,12 @@ tags:
 summary: "Der Sölkpass als 6000-jährige logistische und sakrale Achse: Transhumanz, Brandopferplatz und bewusste Höhenweg-Wahl in der alpinen Urgeschichte."
 sources:
 - "[[20-Literature/Episode 2 - Der Sölkpass als prähistorischer Korridor]]"
-related:
 - "[[40-Permanent/Sölkpass]]"
 - "[[40-Permanent/Transhumanz]]"
 - "[[40-Permanent/Hochalpiner Brandopferplatz]]"
 - "[[40-Permanent/Liminalraum]]"
-relationships:
-- {target: "[[40-Permanent/Sölkpass]]", type: derived_from}
-- {target: "[[40-Permanent/Hochalpiner Brandopferplatz]]", type: derived_from}
-- {target: "[[40-Permanent/Liminalraum]]", type: related_to}
+links:
+  related: ["[[40-Permanent/Sölkpass]]", type: derived_from}", "[[40-Permanent/Hochalpiner Brandopferplatz]]", type: derived_from}"]
 Rel_AI: 2
 Rel_User:
 created: 2026-08-20 00:18:00

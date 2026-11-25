@@ -3,20 +3,18 @@ type: literature
 tags:
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Norischer Limes]]", type: extends}"]
 summary: "Römische Präsenz im Ennstal: als Transitader der Annona militaris am Norischen Limes (Virunum→Iuvavum), spätantike Fluchtburgen auf der Knallwand (Luserwasserfall) und der Übergang von militärischer Machtprojektion zu ziviler Resilienz."
 source-type: ai-chat
 source-ref: "[[10-Raw/Episode 4_ Die römische Präsenz im Ennstal – Fluchtburgen, Passstraßen und Geopolitik.md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Vom Transit zur Fluchtburg – Die römische und spätantike Transformations des Ennstals]]"
 - "[[40-Permanent/Norischer Limes]]"
 - "[[40-Permanent/Fluchtburg]]"
 - "[[40-Permanent/Annona militaris]]"
-relationships:
-- {target: "[[40-Permanent/Norischer Limes]]", type: extends}
-- {target: "[[40-Permanent/Annona militaris]]", type: uses}
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -4,8 +4,6 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 summary: "Die Enns-Rinne ist ein tektonisch vorgezeichnetes und glazial übertieftes alpines Haupttal, flankiert von Hängetälern."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

@@ -8,14 +8,11 @@ tags:
 - u/general
 sources: ["[[Lernskript Folge 7 Schlamm statt Salz unter Bad Aussee]]"]
 summary: "Die geologische Anatomie des Ausseer Beckens: glaziale Übertiefung durch den Traungletscher, die Reiterner Aufschlussbohrung (Schlamm statt Salz), das Hole of Bad Aussee als subaquatisches Phänomen und die sedimentologische Herkunftsanalyse."
-related:
 - "[[Reiterner Aufschlussbohrung]]"
 - "[[Hole of Bad Aussee]]"
 - "[[Traungletscher]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Totes Gebirge]]"
-relationships:
-- "{target: \"[[Glaziale Übertiefung]]\", type: describes}"
 Rel_AI: 2
 Rel_User:
 provenance:

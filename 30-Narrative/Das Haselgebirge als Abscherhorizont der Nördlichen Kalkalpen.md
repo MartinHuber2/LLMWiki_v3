@@ -4,9 +4,10 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Alpine Deckentektonik]]\", type: elaborates}"]
 summary: "Das Haselgebirge als primärer Abscherhorizont der Nördlichen Kalkalpen — Mélange-Struktur, Deformationsmechanik und die fatale Inkompetenz des Steinsalzes."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Abscherhorizont]]"
 - "[[Alpine Deckentektonik]]"
@@ -14,9 +15,6 @@ related:
 - "[[Meliata-Ozean]]"
 - "[[Eoalpine Orogenese]]"
 - "[[Deformation und Paläopiezometrie im Steinsalz]]"
-relationships:
-- "{target: \"[[Alpine Deckentektonik]]\", type: elaborates}"
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: elaborates}"
 Rel_AI: 1
 Rel_User:
 provenance:

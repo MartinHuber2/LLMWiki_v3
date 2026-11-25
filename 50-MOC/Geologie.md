@@ -3,7 +3,7 @@ tags:
 - meta/moc
 - geowissenschaften/geologie
 status: permanent
-created: 2026-08-15
+created: 2026-08-15 00:00:00
 ---
 
 # Geologie MOC

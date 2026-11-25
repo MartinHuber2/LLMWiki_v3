@@ -8,14 +8,11 @@ tags:
 - u/general
 summary: "Pfarrkirche hl. Ägidius (Fischerndorf, Altaussee): Gründung laut Patronat im 12. Jahrhundert, spätgotisches Sakramentshäuschen 1520, neugotischer Umbau durch Kaiser Franz Joseph I. 1859–1861 — religiöses Korrelat der landesfürstlichen Salzherrschaft."
 tier: supporting
-related:
 - "[[Herrschaft Pflindsberg]]"
 - "[[Barbarakapelle]]"
 - "[[Landesfürstliche Sakralpolitik im Ausseerland - Vom Sakramentshäuschen zur Barbarakapelle]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Sommerfrische]]"
-relationships:
-- "{target: \"[[Herrschaft Pflindsberg]]\", type: symbolizes}"
 Rel_AI: 2
 Rel_User:
 provenance:

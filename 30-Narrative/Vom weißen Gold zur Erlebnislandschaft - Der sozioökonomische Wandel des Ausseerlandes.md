@@ -5,18 +5,15 @@ tags:
 - gesellschaft/soziologie
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Sommerfrische]]\", type: relates}", "\"[[Ausseer Tracht]]\", type: elaborates}"]
 summary: "Vom weißen Gold zur Erlebnislandschaft: wie der Tourismus seit Mitte des 19. Jahrhunderts das Salzwesen als Wirtschaftsfaktor ablöste — Narzissenfest, Trachtenhauptstadt und Zweitwohnsitz-Gentrifizierung in Altaussee."
 tier: supporting
-related:
 - "[[Sommerfrische]]"
 - "[[Ausseer Tracht]]"
 - "[[Ausseer Fasching]]"
 - "[[Ausseerland]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Sommerfrische]]\", type: relates}"
-- "{target: \"[[Ausseer Tracht]]\", type: elaborates}"
-- "{target: \"[[Ausseerland]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

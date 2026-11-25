@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Alpine Orogenese]]", "[[40-Permanent/Deckenüberschiebung]]", "[[40-Permanent/Tektonisches Fenster]]"]
 summary: Ein Deckengebirge ist ein Gebirge, dessen tektonischer Bau maßgeblich von weit überschobenen Gesteinsdecken (Nappes) dominiert wird.
 tier: supporting
-related:
-  - "[[40-Permanent/Alpine Orogenese]]"
-  - "[[40-Permanent/Deckenüberschiebung]]"
-  - "[[40-Permanent/Tektonisches Fenster]]"
-relationships:
-  - {target: "[[40-Permanent/Alpine Orogenese]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

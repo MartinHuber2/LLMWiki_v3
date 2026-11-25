@@ -12,12 +12,10 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Volksmusik des Ausseerlandes als diachrone morphologische Gattung: Jodler/Landler/Steirer, Geigenmusik-Instrumentarium, Paschen und Gstanzlsingen als Polyphonie, Pfeifer- und Trommelmusik der Privilegierten SchÃ¼tzengesellschaft (1793), Salzkultur als sozioÃ¶konomische Basis und Tracht als visuelle IdentitÃ¤t."
 tier: supporting
-related:
 - "[[Paschen]]"
 - "[[Ausseer Tracht]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Michlhallberg]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

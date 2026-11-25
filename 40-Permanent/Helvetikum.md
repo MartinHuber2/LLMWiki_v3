@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Ultrahelvetikum]]", "[[40-Permanent/Rhenodanubischer Flysch]]"]
 summary: Das Helvetikum repräsentiert den vom europäischen Kontinentalrand stammenden alpinen Deckenanteil.
 tier: supporting
-related:
-  - "[[40-Permanent/Ultrahelvetikum]]"
-  - "[[40-Permanent/Rhenodanubischer Flysch]]"
-relationships:
-  - {target: "[[40-Permanent/Ultrahelvetikum]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

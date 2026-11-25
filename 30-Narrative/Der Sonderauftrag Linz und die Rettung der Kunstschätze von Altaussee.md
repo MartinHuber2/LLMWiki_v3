@@ -5,18 +5,15 @@ tags:
 - geisteswissenschaften/geschichte
 - gesellschaft/politik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Sonderauftrag Linz]]\", type: elaborates}", "\"[[Salzbergwerk Altaussee]]\", type: elaborates}"]
 summary: "Wie das Salzbergwerk Altaussee zur Bergungsstätte des Sonderauftrags Linz (6.500 Gemälde) wurde, die MFA&A es 1945 dokumentierte und Bergleute den Zerstörungsbefehl sabotierten — Provenienzforschung von BArch B 323 bis zur TVK-Restitution."
 tier: core
-related:
 - "[[Sonderauftrag Linz]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Arisierung]]"
 - "[[Podcast 4 bis 17]]"
 - "[[Refugia]]"
-relationships:
-- "{target: \"[[Sonderauftrag Linz]]\", type: elaborates}"
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: elaborates}"
-- "{target: \"[[Arisierung]]\", type: relates}"
 Rel_AI: 1
 Rel_User:
 provenance:

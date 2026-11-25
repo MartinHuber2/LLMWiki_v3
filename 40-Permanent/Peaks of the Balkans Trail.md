@@ -5,8 +5,6 @@ tags:
 - gesellschaft/tourismus
 summary: "Der Peaks of the Balkans Trail ist ein 120 Meilen langer transnationaler Rundwanderweg, der Albanien, Kosovo und Montenegro verbindet."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 provenance:

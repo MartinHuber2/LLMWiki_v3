@@ -6,14 +6,12 @@ tags:
 summary: "Von der Erdpalisade zur Ringmauer — mittelalterliche Spornstädte und Doppelturmtore am Ennsfluss: Territorialpolitik, natürliche Barrieren, Zoll- und Repräsentationsfunktion."
 sources:
 - "[[20-Literature/Episode 5 - Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr]]"
-related:
 - "[[40-Permanent/Spornstadt]]"
 - "[[40-Permanent/Doppelturmtor]]"
 - "[[40-Permanent/Wachturm]]"
 - "[[40-Permanent/Rundturm (Stadtbefestigung)]]"
-relationships:
-- {target: "[[40-Permanent/Spornstadt]]", type: derived_from}
-- {target: "[[40-Permanent/Doppelturmtor]]", type: exemplifies}
+links:
+  related: ["[[40-Permanent/Spornstadt]]", type: derived_from}"]
 Rel_AI: 2
 Rel_User:
 created: 2026-08-20 00:51:00

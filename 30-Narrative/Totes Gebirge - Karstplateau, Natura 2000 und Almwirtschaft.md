@@ -5,16 +5,14 @@ tags:
 - geowissenschaften/regionen/alpen
 - biowissenschaften/oekologie
 - geowissenschaften/geologie/geomorphologie
+links:
+  related: ["\"[[Totes Gebirge]]\", type: elaborates}"]
 summary: "Das Tote Gebirge als größtes Karsthochplateau der Nördlichen Kalkalpen: 71.328 Hektar Europaschutzgebiet, 16 FFH-Lebensraumtypen, Steinadler und Raufußhühner — und die traditionelle Almnutzung als Offenhalter der Habitate."
 tier: supporting
-related:
 - "[[Totes Gebirge]]"
 - "[[Natura 2000]]"
 - "[[Ausseerland]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Totes Gebirge]]\", type: elaborates}"
-- "{target: \"[[Natura 2000]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

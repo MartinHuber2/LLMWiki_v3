@@ -6,10 +6,7 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Die 500-jährige Taschenfeitel-Erzeugung im Trattenbachtal ist ein UNESCO-Kulturerbe traditioneller Holz- und Metallhandwerkkunst mittels alpiner Wasserkraft."
 tier: supporting
-related:
 - "[[40-Permanent/Eisenwurzen]]"
-relationships:
-- {target: "[[40-Permanent/Eisenwurzen]]", type: derived_from}
 Rel_AI: 3
 Rel_User:
 provenance:

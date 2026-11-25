@@ -5,10 +5,7 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Burgstall als archäologischer Begriff: oft auf unzugänglichen, natürlich verteidigten Positionen (Rückfallkuppen, Felsvorsprünge) gelegene, meist nicht unterstandschaftliche Siedlungsstätte der Spätantike bis Frühen Neuzeit."
 tier: supporting
-related:
 - "[[40-Permanent/Fluchtburg]]"
-relationships:
-- {target: "[[40-Permanent/Fluchtburg]]", type: subclass_of}
 Rel_AI: 4
 Rel_User:
 provenance:

@@ -5,11 +5,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: Liminalraum als Schwellenzone zwischen zwei Welten; erscheint an exponierten Passscheiteln und wird rituell durch Brandopfer abgesichert.
 tier: supporting
-related:
 - "[[40-Permanent/Hochalpiner Brandopferplatz]]"
 - "[[40-Permanent/Sölkpass]]"
-relationships:
-- {target: "[[40-Permanent/Hochalpiner Brandopferplatz]]", type: related_to}
 Rel_AI: 4
 Rel_User:
 provenance:

@@ -6,12 +6,9 @@ tags:
 - biowissenschaften/oekologie
 summary: "Isotopenbiogeochemie an Knochenkollagen: δ¹³C- und δ¹⁵N-Analyse zur Rekonstruktion der Ernährung fossiler Wirbeltiere — Schlüssel zum herbivoren Höhlenbären und zum Suckling-Effekt."
 tier: peripheral
-related:
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Salzofenhöhle]]"
 - "[[Podcast Bad Aussee Folge 2]]"
-relationships:
-- "{target: \"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: method_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

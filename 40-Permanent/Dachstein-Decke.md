@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tirolikum]]", "[[40-Permanent/Dachsteinkalk]]"]
 summary: Die Dachstein-Decke ist eine bedeutende Tirolische Decke, die von mächtigen Dachsteinkalken aufgebaut wird.
 tier: supporting
-related:
-  - "[[40-Permanent/Tirolikum]]"
-  - "[[40-Permanent/Dachsteinkalk]]"
-relationships:
-  - {target: "[[40-Permanent/Tirolikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

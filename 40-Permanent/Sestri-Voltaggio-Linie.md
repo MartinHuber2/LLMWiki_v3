@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Periadriatische Naht]]"]
 summary: Die Sestri-Voltaggio-Linie ist die tektonische Verknüpfungsgrenze zwischen Alpen und Nordapennin.
 tier: supporting
-related:
-  - "[[40-Permanent/Periadriatische Naht]]"
-relationships:
-  - {target: "[[40-Permanent/Periadriatische Naht]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -5,12 +5,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Der Valais-Ozean (Nordpenninikum) entstand in der Unterkreide durch Abspaltung des Briançonnais-Mikrokontinents; seine Schließung im Tertiär schloss die alpine Ozeanphase ab."
 tier: supporting
-related:
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
 - "[[40-Permanent/Alpine Orogenese]]"
 - "[[40-Permanent/Ophiolith]]"
-relationships:
-- {target: "[[40-Permanent/Alpine Orogenese]]", type: derived_from}
 Rel_AI: 2
 Rel_User:
 provenance:

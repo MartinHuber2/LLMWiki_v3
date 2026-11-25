@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Juvavikum]]", "[[40-Permanent/Nördliche Kalkalpen]]"]
 summary: Die Hallstätter Decke gehört zum Tiefjuvavikum und zeichnet sich durch ammonitenreiche Beckenkalke und Evaporite (Haselgebirge) aus.
 tier: supporting
-related:
-  - "[[40-Permanent/Juvavikum]]"
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-relationships:
-  - {target: "[[40-Permanent/Juvavikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

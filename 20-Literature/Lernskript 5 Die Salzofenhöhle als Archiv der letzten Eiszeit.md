@@ -12,13 +12,11 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Die Salzofenhöhle im Toten Gebirge als chronostratigraphisches Referenzarchiv der letzten Eiszeit: Geogener Rahmen (Karst, glaziale Übertiefung), Isotopenbiogeochemie (δ13C/δ15N) von Ursus spelaeus eremus, AMS-Radiokarbondatierung und die methodische 50.000-Jahre-Grenze."
 tier: supporting
-related:
 - "[[Salzofenhöhle]]"
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Totes Gebirge]]"
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Dachstein-Decke]]", "[[40-Permanent/Hauptdolomit]]"]
 summary: Der Dachsteinkalk ist ein obertriadischer Riff- und Lagunen-Kalkstein mit charakteristischen Loferer Zyklothemen.
 tier: supporting
-related:
-  - "[[40-Permanent/Dachstein-Decke]]"
-  - "[[40-Permanent/Hauptdolomit]]"
-relationships:
-  - {target: "[[40-Permanent/Hauptdolomit]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

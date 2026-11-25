@@ -9,8 +9,8 @@ sources:
 - '[[Habsburgische Heiratspolitik]]'
 - '[[Pressburger Vertrag 1491]]'
 - '[[Wiener Doppelhochzeit 1515]]'
-created: 2026-08-09
-updated: 2026-08-09
+created: 2026-08-09 00:00:00
+updated: 2026-08-09 00:00:00
 status: auto
 ---
 

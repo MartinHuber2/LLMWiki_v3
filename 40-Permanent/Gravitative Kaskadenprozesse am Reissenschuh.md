@@ -6,8 +6,8 @@ tags:
 - '[[Reissenschuh-Rutschung]]'
 - '[[Monitoring gravitativer Hangdeformationen]]'
 - '[[Reissenschuh (NotebookLM)]]'
-created: 2026-08-10
-updated: 2026-08-10
+created: 2026-08-10 00:00:00
+updated: 2026-08-10 00:00:00
 status: auto
 ---
 

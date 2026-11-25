@@ -8,14 +8,11 @@ tags:
 - u/general
 summary: "Via Artis: Kulturwanderweg im Ausseerland, der die intellektuelle Topographie der Moderne (Wirkungsstätten des Jung-Wien-Kreises, Villa Castiglioni, Fischerndorf 48) als begehbare Erinnerungslandschaft materialisiert."
 tier: supporting
-related:
 - "[[Jung-Wien-Kreis]]"
 - "[[Intellektuelle Infrastruktur]]"
 - "[[Villa Castiglioni]]"
 - "[[Literaturmuseum Altaussee]]"
 - "[[Das Ausseerland als funktionales Subsystem der Moderne]]"
-relationships:
-- "{target: \"[[Intellektuelle Infrastruktur]]\", type: materialization_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

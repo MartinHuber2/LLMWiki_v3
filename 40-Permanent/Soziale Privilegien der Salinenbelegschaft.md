@@ -8,13 +8,10 @@ tags:
 - u/general
 summary: "Soziale Privilegien der Salinenbelegschaft: Privilegien, Altersversorgung und Bruderlade als sozioökonomische Absicherung der Salinenarbeiter — die soziale Klammer, die die Belegschaft an die Saline band."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Hallamt]]"
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Wie Salz die Alpen technisch bezwang - Hydraulik, Verwaltung und Distribution]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: workforce_support_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

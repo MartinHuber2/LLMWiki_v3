@@ -12,14 +12,12 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Profane Herrschaftsarchitektur des Kammerguts: Burg Pflindsberg (1250, Philipp von Spanheim) als Grenzfeste an Salzwegen und Pötschenpass, Segregation der Herrschaft Pflindsberg von Grauscharn-Pürgg (~90 % der Güter), Kammergut-Verwaltung (Pflegamt/Hallamt, Personalunion), hohe Gerichtsbarkeit 1460–1490, Knappschaftsprivilegien (1764: 8-Stunden-Tag) und museale Rezeption im Kammerhofmuseum."
 tier: supporting
-related:
 - "[[Burg Pflindsberg]]"
 - "[[Herrschaft Pflindsberg]]"
 - "[[Hallamt]]"
 - "[[Kammerhof]]"
 - "[[Soziale Privilegien der Salinenbelegschaft]]"
 - "[[Salztransport und Salzstraßen]]"
-relationships: []
 Rel_AI: 3
 Rel_User:
 provenance:

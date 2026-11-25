@@ -4,17 +4,15 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Tauernfenster]]\", type: causally_linked}"]
 summary: "Exhumierung der Salzlagerstätten des Salzkammerguts: gekoppelt an die miozäne Hebung des Tauernfensters und die laterale Extrusion von Krustenblöcken nach Osten."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Diapirismus von Salzkörpern]]"
 - "[[Tauernfenster]]"
 - "[[Laterale Extrusion der Ostalpen]]"
 - "[[Tektonik Bad Aussee]]"
-relationships:
-- "{target: \"[[Tauernfenster]]\", type: causally_linked}"
-- "{target: \"[[Laterale Extrusion der Ostalpen]]\", type: driven_by}"
 Rel_AI: 3
 Rel_User:
 provenance:

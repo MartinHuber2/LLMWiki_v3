@@ -4,21 +4,18 @@ tags:
 - geisteswissenschaften/geschichte/frühneuzeit
 - geisteswissenschaften/geschichte/renaissance
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Schladminger Bergbrief]]", type: exemplifies}", "[[40-Permanent/Reichbleischmelzen]]", type: exemplifies}"]
 summary: "Schladminger Bergbau 1408–1526: Bergbrief als Gewohnheitsrecht→Kodifizierung (Feuersetzen, Raitungen, Frone); Metallurgie (Reichbleischmelzen, Abtreiben, Feinbrennen, Saigern, Schwarzkupfer, Brandsilber); süddeutsches Kapital (Sitzinger, Prantmair, Weitmoser); Bauernkrieg 1525 (Priester Franz, Bund, Peter Klein, 24 Artikel, Niederbrennen, Gabbrief)."
 source-type: ai-chat
 source-ref: "[[10-Raw/Episode 6_ Das Recht und der Zorn der Knappen – Schladminger Bergbau und Bauernkrieg 1525.md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Reichbleischmelzen]]"
 - "[[40-Permanent/Bauernkrieg 1525]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: exemplifies}
-- {target: "[[40-Permanent/Reichbleischmelzen]]", type: exemplifies}
-- {target: "[[40-Permanent/Bauernkrieg 1525]]", type: exemplifies}
 Rel_AI: 1
 Rel_User:
 provenance:

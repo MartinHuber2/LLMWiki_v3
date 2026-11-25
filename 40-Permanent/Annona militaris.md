@@ -3,15 +3,13 @@ type: permanent
 tags:
 - geisteswissenschaften/geschichte/antike
 - gesellschaft/soziologie
+links:
+  related: ["[[40-Permanent/Norischer Limes]]", type: flows_along}"]
 summary: "Annona militaris als römisische militärische Versorgungslogistik: bestimmt die Route von Transitstraßen (z. B. Norischer Limes → Ennstal → Virunum→Iuvavum) und damit die architektonische Erschließung alpiner Räume."
 tier: supporting
-related:
 - "[[40-Permanent/Norischer Limes]]"
 - "[[40-Permanent/Fluchtburg]]"
 - "[[40-Permanent/Sölkpass]]"
-relationships:
-- {target: "[[40-Permanent/Norischer Limes]]", type: flows_along}
-- {target: "[[40-Permanent/Sölkpass]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

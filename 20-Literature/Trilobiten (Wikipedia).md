@@ -2,28 +2,14 @@
 type: literature
 tags:
   - Paläontologie
+links:
+  related: ["[[Körperbau der Trilobiten]]", "[[Facettenaugen der Trilobiten]]", "[[Gesichtsnaht und Häutung der Trilobiten]]", "[[Entwicklung der Trilobiten]]", "[[Lebensweise der Trilobiten]]", "[[Ursprung der Trilobiten]]", "[[Verwandtschaft der Trilobiten]]", "[[Ordnungen der Trilobiten]]", "[[Schwarmintelligenz bei Trilobiten]]", "[[Trilobiten als Reliktgruppe]]", "[[Trilobiten als biostratigraphisches Werkzeug]]", "[[Trilobiten]]", "[[Der Niedergang der Trilobiten]]", "[[Trilobiten als Zeugen der Evolution]]", "[[Trilobiten als Fossilgruppe]]"]
 source-type: artikel
 source-ref: "10-Raw/Trilobiten (Quelle).md"
 author: "Wikipedia"
 year: ""
-related:
-  - "[[Körperbau der Trilobiten]]"
-  - "[[Facettenaugen der Trilobiten]]"
-  - "[[Gesichtsnaht und Häutung der Trilobiten]]"
-  - "[[Entwicklung der Trilobiten]]"
-  - "[[Lebensweise der Trilobiten]]"
-  - "[[Ursprung der Trilobiten]]"
-  - "[[Verwandtschaft der Trilobiten]]"
-  - "[[Ordnungen der Trilobiten]]"
-  - "[[Schwarmintelligenz bei Trilobiten]]"
-  - "[[Trilobiten als Reliktgruppe]]"
-  - "[[Trilobiten als biostratigraphisches Werkzeug]]"
-  - "[[Trilobiten]]"
-  - "[[Der Niedergang der Trilobiten]]"
-  - "[[Trilobiten als Zeugen der Evolution]]"
-  - "[[Trilobiten als Fossilgruppe]]"
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 status: auto
 ---
 

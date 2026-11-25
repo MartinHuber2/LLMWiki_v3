@@ -5,13 +5,10 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Der Piemont-Ligurische Ozean (Südpenninikum) war der Hauptozeanarm der alpinen Tethys im Jura; seine Subduktion ab der Kreide bildete den penninischen Ophiolithgurt."
 tier: supporting
-related:
 - "[[40-Permanent/Alpine Orogenese]]"
 - "[[40-Permanent/Valais-Ozean]]"
 - "[[40-Permanent/Meliata-Ozean]]"
 - "[[40-Permanent/Ophiolith]]"
-relationships:
-- {target: "[[40-Permanent/Alpine Orogenese]]", type: derived_from}
 Rel_AI: 2
 Rel_User:
 provenance:

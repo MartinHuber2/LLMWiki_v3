@@ -5,15 +5,13 @@ tags:
 - geisteswissenschaften/archaeologie
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Michlhallberg]]\", type: realized_in}"]
 summary: "Römische Salzproduktion in den Ostalpen: industrielle Salzgewinnung unter militärischer Aufsicht — am Michlhallberg als einzige alpine Salzstation des Reiches verwirklicht, logistisch über Saumstraßen mit Hipposandalen gesichert."
 tier: peripheral
-related:
 - "[[Michlhallberg]]"
 - "[[Bergkristallstraße]]"
 - "[[Podcast Bad Aussee Folge 2]]"
-relationships:
-- "{target: \"[[Michlhallberg]]\", type: realized_in}"
-- "{target: \"[[Bergkristallstraße]]\", type: related_to}"
 Rel_AI: 2
 Rel_User:
 provenance:

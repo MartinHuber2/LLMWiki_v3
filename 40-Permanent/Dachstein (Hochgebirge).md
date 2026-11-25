@@ -4,16 +4,14 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
 - geisteswissenschaften/archaeologie
+links:
+  related: ["[[40-Permanent/Transhumanz]]", type: associated_with}"]
 summary: "Hochalpines Dachsteingebirge als systemischer Wirtschaftsraum: bronzezeitliche Transhumanz-Wirtschaft, Königreich-Alm (3500 Jahre Kontinuität), Karstbedingungen und epigraphische Felsbilder."
 tier: supporting
-related:
 - "[[40-Permanent/Sölkpass]]"
 - "[[40-Permanent/Transhumanz]]"
 - "[[40-Permanent/Königreich-Alm]]"
 - "[[40-Permanent/Bronzezeitliche Almhütte]]"
-relationships:
-- {target: "[[40-Permanent/Transhumanz]]", type: associated_with}
-- {target: "[[40-Permanent/Sölkpass]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

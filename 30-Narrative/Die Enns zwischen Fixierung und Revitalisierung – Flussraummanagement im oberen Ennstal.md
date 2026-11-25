@@ -6,7 +6,6 @@ tags:
 - geowissenschaften/regionen/alpen
 sources: ["[[20-Literature/Episode 8 - Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement]]"]
 summary: "Wie die Enns von Verkehrswegen und Bergbau fixiert und belastet wurde und warum modernes Flussraummanagement Dynamik, Störung und Kulturerbe zusammendenken muss."
-related:
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
 - "[[40-Permanent/Talbach (Schladming)]]"
 - "[[40-Permanent/Pürgschachen Moor]]"
@@ -14,8 +13,6 @@ related:
 - "[[40-Permanent/Störungsereignisse als Motor der Nischenbildung]]"
 - "[[30-Narrative/Vom Transit zur Fluchtburg – Die römische und spätantike Transformations des Ennstals]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]", type: extends}
 Rel_AI: 1
 Rel_User:
 created: 2026-10-10 21:32:00

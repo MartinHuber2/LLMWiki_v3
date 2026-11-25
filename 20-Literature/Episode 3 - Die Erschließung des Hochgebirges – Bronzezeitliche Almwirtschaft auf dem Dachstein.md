@@ -3,21 +3,19 @@ type: literature
 tags:
 - geisteswissenschaften/archaeologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Transhumanz]]", type: extends}"]
 summary: "Bronzezeitliche Dachsteinalmen als organisierte Transhumanz-Wirtschaft (1600–1200 v. Chr.): Königreich-Alm mit 3500-jähriger Kontinuität, ANISA-Forschung, Alm-Bautypologie und epigraphische Felsbilder als Territoriumsmarkierungen."
 source-type: ai-chat
 source-ref: "[[10-Raw/Episode 3_ Die Erschließung des Hochgebirges – Almwirtschaft auf dem Dachstein.md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Die Dachsteinalmen als Bronzezeit-Lohnzinsinstitution der alpinen Wirtschaft]]"
 - "[[40-Permanent/Dachstein (Hochgebirge)]]"
 - "[[40-Permanent/Königreich-Alm]]"
 - "[[40-Permanent/Bronzezeitliche Almhütte]]"
 - "[[40-Permanent/Transhumanz]]"
-relationships:
-- {target: "[[40-Permanent/Transhumanz]]", type: extends}
-- {target: "[[40-Permanent/Transhumanz]]", type: extends}
 Rel_AI: 1
 Rel_User:
 provenance:

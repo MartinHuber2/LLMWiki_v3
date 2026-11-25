@@ -8,14 +8,11 @@ tags:
 - u/general
 summary: "Intellektuelle Infrastruktur: über die Technik hinaus erweitertes Infrastrukturkonzept — mobile soziale Netzwerke (Jung-Wien-Kreis), die urbane Diskursräume in die Peripherie verlagern; Denkräume wie die Villa Castiglioni als bauliche Verdichtungen."
 tier: supporting
-related:
 - "[[Jung-Wien-Kreis]]"
 - "[[Villa Castiglioni]]"
 - "[[Via Artis]]"
 - "[[Sommerfrische]]"
 - "[[Das Ausseerland als funktionales Subsystem der Moderne]]"
-relationships:
-- "{target: \"[[Jung-Wien-Kreis]]\", type: realized_by}"
 Rel_AI: 2
 Rel_User:
 provenance:

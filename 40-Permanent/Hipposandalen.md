@@ -6,12 +6,9 @@ tags:
 - geisteswissenschaften/geschichte/antike
 summary: "Hipposandalen: temporärer Metallschuh (abnehmbarer Hufschutz) für Lasttiere — Leitfund römischer Transportlogistik; am Michlhallberg fast 200 Exemplare (Saumstraße im Leisling) als Beleg für den Export von Salz oder Sole."
 tier: supporting
-related:
 - "[[Michlhallberg]]"
 - "[[Knüppelweg]]"
 - "[[Römische Salzproduktion in den Ostalpen]]"
-relationships:
-- "{target: \"[[Michlhallberg]]\", type: found_at}"
 Rel_AI: 2
 Rel_User:
 provenance:

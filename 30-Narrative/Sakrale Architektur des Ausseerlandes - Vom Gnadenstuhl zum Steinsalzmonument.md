@@ -4,18 +4,15 @@ tags:
 - BadAussee
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Gnadenstuhlaltar]]\", type: elaborates}", "\"[[Hierlatzkalk]]\", type: elaborates}"]
 summary: "Die Sakralarchitektur von Bad Aussee als habsburgisches Manifest: Gnadenstuhlaltar (1449), Fludergraben-Marmor als Werkstein, konfessionelle Kämpfe der Reformationszeit, das Schwarzenbachloch als Fluchtkirche — bis zur Barbarakapelle aus Steinsalz (1935)."
 tier: supporting
-related:
 - "[[Gnadenstuhlaltar]]"
 - "[[Hierlatzkalk]]"
 - "[[Refugia]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Gnadenstuhlaltar]]\", type: elaborates}"
-- "{target: \"[[Hierlatzkalk]]\", type: elaborates}"
-- "{target: \"[[Refugia]]\", type: relates}"
 Rel_AI: 2
 Rel_User:
 provenance:

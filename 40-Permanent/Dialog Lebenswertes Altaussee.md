@@ -6,11 +6,8 @@ tags:
 - gesellschaft/soziologie
 summary: "Dialog Lebenswertes Altaussee (DLA): Bürgerliste, 2020 mit 28,5 % bei der Gemeinderatswahl erfolgreich; programmatischer Widerstand gegen Overtourism („Altaussee darf nicht Hallstatt werden“), Straßentransportlärm, Investorenprojekte und Lebenserhaltungskosten; politische Manifestation der Ressource Landschaft."
 tier: supporting
-related:
 - "[[Strukturwandel im modernen Ausseerland]]"
 - "[[Tourismus und Zweitwohnsitze im Ausseerland]]"
-relationships:
-- "{target: \"[[Strukturwandel im modernen Ausseerland]]\", type: part_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

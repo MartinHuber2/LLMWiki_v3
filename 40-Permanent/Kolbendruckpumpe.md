@@ -7,11 +7,8 @@ tags:
 - u/general
 summary: "Kolbendruckpumpe: barocke Hebetechnik der Saline am Sandling — hob das Grubenwasser und machte tiefere Sohlen zugänglich; exemplarisch für die technische Bewältigung des alpinen Raums."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Wie Salz die Alpen technisch bezwang - Hydraulik, Verwaltung und Distribution]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: equipment_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

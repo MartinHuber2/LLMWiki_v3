@@ -4,7 +4,7 @@ source: "https://tirol.orf.at/stories/3353256/"
 author:
   - "[[ORF.at]]"
 published: 2026-05-07
-created: 2026-08-16
+created: 2026-08-16 00:00:00
 description: "Seltene Wandmalereien aus dem Spätmittelalter sind jetzt an ihren ursprünglichen Ort zurückgekehrt. Die „Neidhartfresken“ werden nach jahrzehntelanger Wanderschaft ab Donnerstag auf Burg Trautson in Matrei am Brenner (Bezirk Innsbruck-Land) ausgestellt. Dort wurden sie ursprünglich nur durch Zufall entdeckt."
 tags:
   - "clippings"

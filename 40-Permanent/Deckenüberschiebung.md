@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Deckengebirge]]"]
 summary: Deckenüberschiebung beschreibt den tektonischen Prozess, bei dem großflächige Gesteinskörper über große Distanzen hinweg transportiert werden.
 tier: supporting
-related:
-  - "[[40-Permanent/Deckengebirge]]"
-relationships:
-  - {target: "[[40-Permanent/Deckengebirge]]", type: "causes"}
 Rel_AI: 1
 Rel_User:
 provenance:

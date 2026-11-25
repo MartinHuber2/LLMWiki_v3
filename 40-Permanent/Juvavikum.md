@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]", "[[40-Permanent/Hallstätter Decke]]", "[[40-Permanent/Tirolikum]]"]
 summary: Das Juvavikum ist das oberste tektonische Deckenstockwerk der Nördlichen Kalkalpen, oft in Form isolierter Klippen.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-  - "[[40-Permanent/Hallstätter Decke]]"
-  - "[[40-Permanent/Tirolikum]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

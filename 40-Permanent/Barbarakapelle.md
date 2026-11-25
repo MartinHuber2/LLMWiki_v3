@@ -8,13 +8,10 @@ tags:
 - u/general
 summary: "Barbarakapelle (1935): Memorialbau für Engelbert Dollfuß im Steinbergstollen des Salzbergwerks Altaussee — kavernenartiger Sakralraum im Haselgebirge, Materialästhetik des Steinsalzes als sakrale Überhöhung der Salz-Monowirtschaft."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Natriumsulfat-Heilquelle (Scheibenstollen)]]"
 - "[[Landesfürstliche Sakralpolitik im Ausseerland - Vom Sakramentshäuschen zur Barbarakapelle]]"
 - "[[Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: located_in}"
 Rel_AI: 2
 Rel_User:
 provenance:

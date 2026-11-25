@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Südalpen]]", "[[40-Permanent/Adriatische Platte]]"]
 summary: Das Po-Becken ist das südliche Vorlandbecken der Alpen und zeitgleich Nord-Aktivbecken der Apenninen.
 tier: supporting
-related:
-  - "[[40-Permanent/Südalpen]]"
-  - "[[40-Permanent/Adriatische Platte]]"
-relationships:
-  - {target: "[[40-Permanent/Südalpen]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

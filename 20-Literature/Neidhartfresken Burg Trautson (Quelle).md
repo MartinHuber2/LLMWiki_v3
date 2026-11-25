@@ -10,8 +10,6 @@ author: "[[ORF.at]]"
 year: "2026"
 summary: "Rückkehr der mittelalterlichen Neidhartfresken an ihren Ursprungsort Burg Trautson nach Restaurierung."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 2
 created: 2026-08-16 01:50:00
 updated: 2026-08-16 01:50:00

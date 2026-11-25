@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]", "[[40-Permanent/Zentralostalpin]]"]
 summary: Die Nördliche Grauwackenzone bildet die stratigraphische Basis des Oberostalpins und besteht aus paläozoischen Sedimenten und Metamorphiten.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-  - "[[40-Permanent/Zentralostalpin]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -3,7 +3,7 @@ title: There's An Invisible Ocean Between These Fossils
 source: https://www.youtube.com/watch?v=BMJJoAtvHiY
 author:
 published: 2025-05-06
-created: 2026-08-08
+created: 2026-08-08 00:00:00
 description: This is the hundred-year tale of how an unlikely bunch of bottom-dwelling
   marine critters helped reveal that ocean basins are basically reincarnated every
   few hundred million years.*****PBS Member

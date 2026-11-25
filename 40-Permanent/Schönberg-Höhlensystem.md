@@ -5,15 +5,13 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/geologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Natura 2000]]\", type: located_in}"]
 summary: "Schönberg-Höhlensystem: bedeutendstes Karsthöhlensystem des Toten Gebirges bei Altaussee, ca. 140 km Gesamtlänge (Stand 2014), entstanden durch Verkarstung der Kalkmassive; Teil: Raucherkarhöhle."
 tier: supporting
-related:
 - "[[Natura 2000]]"
 - "[[Totes Gebirge]]"
 - "[[Haselgebirge (Oberostalpin)]]"
-relationships:
-- "{target: \"[[Natura 2000]]\", type: located_in}"
-- "{target: \"[[Totes Gebirge]]\", type: part_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

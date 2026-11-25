@@ -6,12 +6,9 @@ tags:
 - geisteswissenschaften/geschichte
 summary: "Ein Dorf wehrt sich: österreichische Filmproduktion (2019) über die Sabotage des Zerstörungsbefehls im April 1945 — Bergleute und Salinenverwaltung verhinderten die Sprengung des Kunstdepots Altaussee."
 tier: supporting
-related:
 - "[[Kunstdepot Altaussee]]"
 - "[[Sonderauftrag Linz]]"
 - "[[Salzbergwerk Altaussee]]"
-relationships:
-- "{target: \"[[Kunstdepot Altaussee]]\", type: depicts}"
 Rel_AI: 2
 Rel_User:
 provenance:

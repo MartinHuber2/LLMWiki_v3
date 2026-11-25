@@ -3,14 +3,10 @@ type: narrative
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tektonisches Fenster]]", "[[40-Permanent/Engadiner Fenster]]", "[[40-Permanent/Rechnitzer Fenster]]", "[[40-Permanent/Lateral Extrusion]]"]
 summary: Geodynamische Analyse der neogenen Exhumierung penninischer Fenster und der Seitenverschiebungs-Tektonik im Miozän.
 tier: supporting
-related:
-  - "[[40-Permanent/Tektonisches Fenster]]"
-  - "[[40-Permanent/Engadiner Fenster]]"
-  - "[[40-Permanent/Rechnitzer Fenster]]"
-  - "[[40-Permanent/Lateral Extrusion]]"
-relationships:
 Rel_AI: 1
 Rel_User:
 provenance:

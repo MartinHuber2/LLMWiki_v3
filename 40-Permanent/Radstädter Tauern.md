@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Unterostalpin]]", "[[40-Permanent/Tektonisches Fenster]]"]
 summary: Die Radstädter Tauern bilden eine Schlüsselregion des Unterostalpins am Östrand des Hohe-Tauern-Fensters.
 tier: supporting
-related:
-  - "[[40-Permanent/Unterostalpin]]"
-  - "[[40-Permanent/Tektonisches Fenster]]"
-relationships:
-  - {target: "[[40-Permanent/Unterostalpin]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

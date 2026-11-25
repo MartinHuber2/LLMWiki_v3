@@ -4,9 +4,10 @@ tags:
 - BadAussee
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Soleleitung]]\", type: elaborates}", "\"[[Auseer Hallamtsordnung]]\", type: elaborates}", "\"[[Reiflinger Rechen]]\", type: elaborates}"]
 summary: "Von der Holztrift zur ältesten Industrie-Pipeline der Welt: wie die Saline Aussee vom lokalen Sudwerk (1280) über Triftkanal (1549), Reiflinger Rechen (1567–70) und Soleleitung (1595–1607) zur kontinentalen Monowirtschaft wurde und 1983 endete."
 tier: supporting
-related:
 - "[[Soleleitung]]"
 - "[[Auseer Hallamtsordnung]]"
 - "[[Reiflinger Rechen]]"
@@ -14,11 +15,6 @@ related:
 - "[[Kammerhof]]"
 - "[[Plätten und Schiffszug]]"
 - "[[Podcast 4 bis 17]]"
-relationships:
-- "{target: \"[[Soleleitung]]\", type: elaborates}"
-- "{target: \"[[Auseer Hallamtsordnung]]\", type: elaborates}"
-- "{target: \"[[Reiflinger Rechen]]\", type: elaborates}"
-- "{target: \"[[Kronprinz-Rudolf-Bahn]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

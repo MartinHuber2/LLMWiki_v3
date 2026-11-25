@@ -7,8 +7,8 @@ sources:
 - '[[Tauernfenster (Exkursion Pfitschtal)]]'
 summary: Vom Bergsturz zum 8-km-Stausee und seiner katastrophalen Entleerung um 1100
   n. Chr. — eine Katastrophengeschichte, die im Pfitschtal bis heute lesbar bleibt.
-created: 2026-08-10
-updated: 2026-08-10
+created: 2026-08-10 00:00:00
+updated: 2026-08-10 00:00:00
 status: auto
 links:
   related:

@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Faltenjura]]", "[[40-Permanent/Rhenodanubischer Flysch]]"]
 summary: Das Alpine Molassebecken ist das nördliche Vorlandbecken der Alpen, gefüllt mit Abtragungsschutt des Orogens.
 tier: supporting
-related:
-  - "[[40-Permanent/Faltenjura]]"
-  - "[[40-Permanent/Rhenodanubischer Flysch]]"
-relationships:
-  - {target: "[[40-Permanent/Rhenodanubischer Flysch]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

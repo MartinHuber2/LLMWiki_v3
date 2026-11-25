@@ -7,8 +7,8 @@ sources:
 summary: Die Deformationsgeschichte des Tauernfensters als 4-Phasen-Ablauf von Überschiebung
   über Versenkung bis zur Caterpillar-Verschlebung — mit der quantitativen Methodik
   dahinter.
-created: 2026-08-10
-updated: 2026-08-10
+created: 2026-08-10 00:00:00
+updated: 2026-08-10 00:00:00
 status: auto
 links:
   related:

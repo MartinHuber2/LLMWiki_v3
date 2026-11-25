@@ -4,13 +4,14 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Bad Aussee Anomalie]]\", type: elaborates}"]
 source-type: ai-chat
 source-ref: "10-Raw/Podcast Bad Aussee Folge 2.md"
 author: "NotebookLM (Auftrag: Nutzer)"
 year: ""
 summary: "Quartärgeologie des Ausseer Beckens (Bad-Aussee-Anomalie, Bohrung Reitern 1), Paläoökologie der pleistozänen Höhlenfauna (Höhlenbär, Isotopenbiogeochemie, MIS 3) und provinzialrömische Salzproduktion am Michlhallberg."
 tier: supporting
-related:
 - "[[Bad Aussee Anomalie]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Salzofenhöhle]]"
@@ -20,9 +21,6 @@ related:
 - "[[Römische Salzproduktion in den Ostalpen]]"
 - "[[Refugia]]"
 - "[[Bergkristallstraße]]"
-relationships:
-- "{target: \"[[Bad Aussee Anomalie]]\", type: elaborates}"
-- "{target: \"[[Michlhallberg]]\", type: elaborates}"
 Rel_AI: 1
 Rel_User:
 provenance:

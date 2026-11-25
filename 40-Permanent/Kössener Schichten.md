@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]"]
 summary: Die Kössener Schichten sind dunkelgraue Mergel und Kalke der obersten Trias (Rätium) mit reichhaltiger Brachiopodenfauna.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

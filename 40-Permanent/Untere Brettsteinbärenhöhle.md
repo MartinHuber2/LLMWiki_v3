@@ -6,13 +6,10 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Untere Brettsteinbärenhöhle (1.660 m ü. A., Totes Gebirge): Fundstelle der sympatrischen Koexistenz von Ursus spelaeus eremus und Ursus spelaeus ladinicus (>50.000 Jahre BP) ohne genetischen Austausch."
 tier: supporting
-related:
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Salzofenhöhle]]"
 - "[[Refugia]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: fossil_site_of}"
 Rel_AI: 3
 Rel_User:
 provenance:

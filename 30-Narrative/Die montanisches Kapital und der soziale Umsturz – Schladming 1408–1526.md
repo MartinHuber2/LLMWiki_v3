@@ -5,14 +5,12 @@ tags:
 - geowissenschaften/regionen/alpen
 sources:
 - "[[20-Literature/Episode 6 - Das Recht und der Zorn der Knappen - Schladminger Bergbau und Bauernkrieg 1525]]"
-related:
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Reichbleischmelzen]]"
 - "[[40-Permanent/Bauernkrieg 1525]]"
 - "[[30-Narrative/Vom Transit zur Fluchtburg – Die römische und spätantike Transformations des Ennstals]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: derived_from}
-- {target: "[[40-Permanent/Bauernkrieg 1525]]", type: culmination_of}
+links:
+  related: ["[[40-Permanent/Schladminger Bergbrief]]", type: derived_from}"]
 Rel_AI: 2
 Rel_User:
 created: 2026-08-25 23:28:00

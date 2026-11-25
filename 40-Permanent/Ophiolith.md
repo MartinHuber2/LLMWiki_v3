@@ -4,12 +4,9 @@ tags:
 - geowissenschaften/geologie/tektonik
 summary: "Ophiolithe sind Bruchstücke ehemaliger ozeanischer Lithosphäre (Peridotit, Gabbro, Basalt, Sedimente), die bei Gebirgsbildung obduziert wurden und Suturen bilden."
 tier: supporting
-related:
 - "[[40-Permanent/Alpine Orogenese]]"
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
 - "[[40-Permanent/Valais-Ozean]]"
-relationships:
-- {target: "[[40-Permanent/Alpine Orogenese]]", type: exemplifies}
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Landesfürstliche Sakral- und Machtpolitik im Ausseerland: Pfarrkirche hl. Ägidius (Altaussee), Sakramentshäuschen 1520, neugotischer Umbau 1859–1861, Barbarakapelle 1935 — Geologie und Salz als Trägermedien habsburgischer Repräsentation."
 tier: supporting
-related:
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Herrschaft Pflindsberg]]"
 - "[[Barbarakapelle]]"
@@ -20,7 +19,6 @@ related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Sommerfrische]]"
 - "[[Ausseer Fasching]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

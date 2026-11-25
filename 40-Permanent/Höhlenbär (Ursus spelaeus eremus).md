@@ -5,18 +5,16 @@ tags:
 - geowissenschaften/palaeontologie
 - biowissenschaften/zoologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Isotopenbiogeochemie]]\", type: analysed_by}"]
 summary: "Höhlenbär (Ursus spelaeus eremus): pleistozäner Großbär des Ausseerlandes; Isotopenbiogeochemie belegte rein herbivore Ernährung; Suckling-Effekt bei Bärenjungen während der Hibernation."
 tier: supporting
-related:
 - "[[Salzofenhöhle]]"
 - "[[Untere Brettsteinbärenhöhle]]"
 - "[[Isotopenbiogeochemie]]"
 - "[[Refugia]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Isotopenbiogeochemie]]\", type: analysed_by}"
-- "{target: \"[[Salzofenhöhle]]\", type: found_in}"
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -40,8 +40,8 @@ tags:
 - '[[Ausseer Fasching]]'
 - '[[Totes Gebirge]]'
 - '[[Natura 2000]]'
-created: 2026-08-17
-updated: 2026-08-17
+created: 2026-08-17 00:00:00
+updated: 2026-08-17 00:00:00
 ---
 
 # Ausseerland

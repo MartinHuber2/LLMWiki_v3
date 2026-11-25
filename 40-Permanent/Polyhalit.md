@@ -6,11 +6,8 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Polyhalit: typisches Sulfatmineral des alpinen Haselgebirges; 40Ar/39Ar-Datierung seiner Kristallisationsphasen als geochronologisches Werkzeug zur Auflösung der mesozoischen Evaporitbildung (Primärphasen Trias/Jura, 210–135 Ma)."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Exhumierung der Salzlagerstätten]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: part_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

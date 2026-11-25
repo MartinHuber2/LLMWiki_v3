@@ -4,15 +4,13 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 - geowissenschaften/regionen/alpen
 - geisteswissenschaften/archaeologie
+links:
+  related: ["[[40-Permanent/Transhumanz]]", type: related_to}"]
 summary: "Der Sölkpass als prähistorischer Nord-Süd-Korridor: topographisch gezwungene Transitachse, 6000 Jahre Saumpfad-Nutzung und sakrale Schwellenfunktion."
 tier: supporting
-related:
 - "[[40-Permanent/Transhumanz]]"
 - "[[40-Permanent/Hochalpiner Brandopferplatz]]"
 - "[[40-Permanent/Liminalraum]]"
-relationships:
-- {target: "[[40-Permanent/Transhumanz]]", type: related_to}
-- {target: "[[40-Permanent/Hochalpiner Brandopferplatz]]", type: associated_with}
 Rel_AI: 2
 Rel_User:
 provenance:

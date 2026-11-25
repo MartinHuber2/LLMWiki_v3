@@ -6,11 +6,8 @@ tags:
 - geisteswissenschaften/geschichte/antike
 summary: "Knüppelweg: Ingenieurstraße aus quergelegten Rundhölzern zur Befestigung von Wegen in Moor- und Karstgebieten; im Toten Gebirge durch Verkarstung/Dolinenbildung erzwungen — archäologischer Indikator römischer Infrastruktur."
 tier: supporting
-related:
 - "[[Michlhallberg]]"
 - "[[Römische Salzproduktion in den Ostalpen]]"
-relationships:
-- "{target: \"[[Michlhallberg]]\", type: connected_to}"
 Rel_AI: 2
 Rel_User:
 provenance:

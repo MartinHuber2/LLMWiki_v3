@@ -4,9 +4,10 @@ tags:
 - BadAussee
 - geowissenschaften/palaeontologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: elaborates}"]
 summary: "Die pleistozäne Fauna des Ausseerlandes: wie Isotopenbiogeochemie den Höhlenbären als reinen Pflanzenfresser entlarvte und die Salzofenhöhle als eisfreies MIS-3-Refugium ausweist."
 tier: supporting
-related:
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Salzofenhöhle]]"
 - "[[Untere Brettsteinbärenhöhle]]"
@@ -14,9 +15,6 @@ related:
 - "[[Refugia]]"
 - "[[Podcast Bad Aussee Folge 2]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: elaborates}"
-- "{target: \"[[Isotopenbiogeochemie]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

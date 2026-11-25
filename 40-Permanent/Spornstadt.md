@@ -6,10 +6,8 @@ tags:
 - gesellschaft/architektur
 summary: "Spornstadt (Promontory Town): Stadt, deren Befestigung sich an einen natürlichen Sporn (Flusspromontorium) anpasst — Hauptverteidigung am „Hals\" des Sporns, Flanken nutzen Natur als Barriere."
 tier: supporting
-related:
 - "[[40-Permanent/Rundturm (Stadtbefestigung)]]"
 - "[[40-Permanent/Doppelturmtor]]"
-relationships: []
 Rel_AI: 3
 Rel_User:
 provenance:

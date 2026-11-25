@@ -5,17 +5,15 @@ tags:
 - geowissenschaften/geologie
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Haselgebirge (Oberostalpin)]]\", type: describes}"]
 summary: "Deformation und Paläopiezometrie im Steinsalz: Protokataklasite bis Ultramylonite, Paläospannungen von ~2,5 MPa, Temperaturen über 240 °C, Scherraten 10⁻⁹–10⁻¹⁰ s⁻¹ und antitaxiale Fasersalzklüfte."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Abscherhorizont]]"
 - "[[Meliata-Ozean]]"
 - "[[Tektonik Bad Aussee]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: describes}"
-- "{target: \"[[Abscherhorizont]]\", type: quantifies}"
 Rel_AI: 3
 Rel_User:
 provenance:

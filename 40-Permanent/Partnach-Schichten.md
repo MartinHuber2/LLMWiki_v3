@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Wettersteinkalk]]"]
 summary: Partnach-Schichten repräsentieren beckenseitige Mergel- und Kalk-Abfolgen der Mittleren Trias.
 tier: supporting
-related:
-  - "[[40-Permanent/Wettersteinkalk]]"
-relationships:
-  - {target: "[[40-Permanent/Wettersteinkalk]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

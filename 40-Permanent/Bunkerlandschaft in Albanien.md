@@ -6,8 +6,6 @@ tags:
 - gesellschaft/politik
 summary: "Die albanische Bunkerlandschaft besteht aus Betonbunkern, die unter Enver Hoxha als Relikte einer extremen isolationistischen Militärdoktrin errichtet wurden."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 3
 Rel_User: 
 provenance:

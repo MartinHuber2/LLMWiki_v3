@@ -6,15 +6,13 @@ tags:
 summary: "Bronzezeitliche Dachsteinalmen als organisierte Transhumanz-Wirtschaft: Klima, ANISA-Forschung, Königreich-Alm-Kontinuität und Bautypologie von der Einöhrend-Hütte zur Sennstätte."
 sources:
 - "[[20-Literature/Episode 3 - Die Erschließung des Hochgebirges – Bronzezeitliche Almwirtschaft auf dem Dachstein]]"
-related:
 - "[[40-Permanent/Dachstein (Hochgebirge)]]"
 - "[[40-Permanent/Königreich-Alm]]"
 - "[[40-Permanent/Bronzezeitliche Almhütte]]"
 - "[[40-Permanent/Transhumanz]]"
 - "[[40-Permanent/Sölkpass]]"
-relationships:
-- {target: "[[40-Permanent/Dachstein (Hochgebirge)]]", type: derived_from}
-- {target: "[[40-Permanent/Transhumanz]]", type: uses}
+links:
+  related: ["[[40-Permanent/Dachstein (Hochgebirge)]]", type: derived_from}"]
 Rel_AI: 2
 Rel_User:
 created: 2026-08-20 00:40:00

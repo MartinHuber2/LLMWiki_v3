@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]", "[[40-Permanent/Dachsteinkalk]]"]
 summary: Der Hauptdolomit ist eine kilometerdick ausgebildete Flachwasser-Karbonatformation der Oberen Trias (Norium) in den Kalkalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-  - "[[40-Permanent/Dachsteinkalk]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

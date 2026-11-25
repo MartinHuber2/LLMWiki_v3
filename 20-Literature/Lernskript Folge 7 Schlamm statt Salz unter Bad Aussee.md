@@ -12,14 +12,12 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Glazialmorphologische Anatomie des Ausseer Beckens: Reiterner Aufschlussbohrung (Schlamm statt Salz), subaquatische Dynamik des 'Hole of Bad Aussee', Paläoglaziologie des Traungletschers (Würm) und sedimentologische Herkunftsanalyse lokaler und extralokaler Komponenten."
 tier: supporting
-related:
 - "[[Reiterner Aufschlussbohrung]]"
 - "[[Hole of Bad Aussee]]"
 - "[[Traungletscher]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Totes Gebirge]]"
 - "[[Haselgebirge (Oberostalpin)]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

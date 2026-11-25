@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Sozioökonomische Transformation Altaussees von der Salz-Monowirtschaft zur Sommerfrische (1847–1919), Villenarchitektur des Großbürgertums, gewaltsamer Bruch 1938 (Arisierung, Alpenfestung, Raubkunst) und weiblicher Widerstand (Feldhammer, Versteck Igel)."
 tier: supporting
-related:
 - "[[Villenarchitektur des Großbürgertums]]"
 - "[[Villa Castiglioni]]"
 - "[[Alpenfestung]]"
@@ -21,7 +20,6 @@ related:
 - "[[Sommerfrische]]"
 - "[[Wiener Moderne]]"
 - "[[Arisierung]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

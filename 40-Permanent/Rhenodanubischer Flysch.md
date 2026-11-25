@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Helvetikum]]", "[[40-Permanent/Molassebecken]]"]
 summary: Der Rhenodanubische Flysch ist eine schmale Deckenzone tiefmariner Turbiditsedimente entlang des kalkalpinen Nordrands.
 tier: supporting
-related:
-  - "[[40-Permanent/Helvetikum]]"
-  - "[[40-Permanent/Molassebecken]]"
-relationships:
-  - {target: "[[40-Permanent/Molassebecken]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

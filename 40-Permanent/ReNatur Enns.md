@@ -4,16 +4,14 @@ tags:
 - geowissenschaften/hydrologie
 - biowissenschaften/oekologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Infrastrukturelle Fixierung der Enns]]", type: contradicts}"]
 summary: "ReNatur Enns: Flussraumprojekt im Ennstal, das vom technischen Hochwasserschutz zur Wiederherstellung von Auendynamik wechselt (Aufweitung, Seitenerosion, Biber als Leitart)."
 tier: supporting
-related:
 - "[[40-Permanent/Biber als Ökosystem-Ingenieur]]"
 - "[[40-Permanent/Denkmalschutz und Flussrevitalisierung]]"
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
 - "[[40-Permanent/Ökologische Trittsteine]]"
-relationships:
-- {target: "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]", type: contradicts}
-- {target: "[[40-Permanent/Biber als Ökosystem-Ingenieur]]", type: uses}
 Rel_AI: 1
 Rel_User:
 provenance:

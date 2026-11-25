@@ -1,6 +1,6 @@
 # Vault-Inventar — LLMWiki_V4
 
-_Automatisch erzeugt am 2026-11-25 16:59 aus `G:\Meine Ablage\Hidden\Synch\Obsidian\LLMWiki_V4`._
+_Automatisch erzeugt am 2026-11-25 21:49 aus `G:\Meine Ablage\Hidden\Synch\Obsidian\LLMWiki_V4`._
 
 Diese Datei fasst den Inhalt des Vaults (Pfad, Dateiname, Typ, Kurzbeschreibung) zusammen.
 
@@ -63,7 +63,7 @@ Beachte folgende Regeln:
 - **`20-Literature/Maximilian I. (Wikipedia).md`** (literature) — Die Quelle ist der deutschsprachige Wikipedia-Artikel über Maximilian I. (1459–1519), römisch-deutscher König (ab 1486) und erster "erwählter" römisch-deutscher Kaiser (ab 1508) aus dem Haus Habsburg.
 - **`20-Literature/Montanarchäologische Exkursion Der Sandling - Bergbaugeschichte und Kunstrettung in Altaussee.md`** (literature) — Montanarchäologische Exkursion zum Sandling (1.717 m): Geomorphologie (Salzburger Decke, Haselgebirge Oberperm–Skythium, Verkarstung, Schönberg-Höhlensystem, 8 °C konstante Temperatur), Chronik Ahornberg (1147) bis Steinbergstollen (1319, Schaubergwerk, Soleleitung 1905/06, 450.000 t), Kunstdepot Sonderauftrag Linz (6.500 Gemälde, 3,5 Mrd. US-Dollar, Villa Castiglioni), Sprengungs-Sabotage April 1945, Alpenfestung und CIC-Festnahme Kaltenbrunners, CCP München.
 - **`20-Literature/Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht.md`** (literature) — Projektübersicht der Podcast-Reihe über Natur, Raum und Geschichte am Ennsfluss, die die Enns als gestaltenden Akteur in Geomorphologie, Archäologie und Humangeographie analysiert.
-- **`20-Literature/Neidhartfresken Burg Trautson.md`** (literature) — Rückkehr der mittelalterlichen Neidhartfresken an ihren Ursprungsort Burg Trautson nach Restaurierung.
+- **`20-Literature/Neidhartfresken Burg Trautson (Quelle).md`** (literature) — Rückkehr der mittelalterlichen Neidhartfresken an ihren Ursprungsort Burg Trautson nach Restaurierung.
 - **`20-Literature/Podcast 1 bis 3.md`** (literature) — Lernskripte zur interdisziplinären Analyse des Ausseerlandes: (1) Tektonische Genese und ostalpines Salinar, (2) Quartärgeologie und Übertiefung des Ausseer Beckens, (3) Paläoökologie hochalpiner Ursiden.
 - **`20-Literature/Podcast 4 bis 17.md`** (literature) — Lernskripte zur Kultur- und Regionalgeschichte des Ausseerlandes: (4) provinzialrömische Salzproduktion am Michlhallberg, (5+10) Salinen- und Holzlogistik der Habsburger, (6+14) Sonderauftrag Linz und Provenienzforschung, (7+12) Sommerfrische und Wiener Moderne, (8) Volksmusik, (9+13) Sakralarchitektur, (11) Ausseer Fasching, (15) profane Kammergut-Architektur, (16) Natura 2000 Totes Gebirge, (17) sozioökonomischer Wandel.
 - **`20-Literature/Podcast Bad Aussee Folge 2.md`** (literature) — Quartärgeologie des Ausseer Beckens (Bad-Aussee-Anomalie, Bohrung Reitern 1), Paläoökologie der pleistozänen Höhlenfauna (Höhlenbär, Isotopenbiogeochemie, MIS 3) und provinzialrömische Salzproduktion am Michlhallberg.
@@ -471,24 +471,23 @@ Beachte folgende Regeln:
 - **`50-MOC/Trilobiten als Fossilgruppe.md`** (moc) — Map of Content — reiner Navigations-Hub, kein eigener Inhalt.
 - **`50-MOC/Wilson-Zyklus und Ozeanreinkarnation.md`** (moc) — Map of Content — reiner Navigations-Hub, kein eigener Inhalt.
 
-## 60-PARA — Projekte / Areas / Resources (8)
+## 60-PARA — Projekte / Areas / Resources (9)
 
 - **`60-PARA/Areas/Vault-Ausbau/Master-Kinder-Vault-Architektur.md`** (ai_instruction) — Portable KI-Spezifikation: Diese Datei beschreibt die vollständige technische Architektur, Vererbung und Entkopplungslogik zwischen einem Master-Vault und mehreren Kinder-Vaults. Jede KI (unabhängig v
 - **`60-PARA/Areas/Vault-Ausbau/Vault-Ausbau.md`** (area) — Zweck: Laufende Weiterentwicklung, Architektur-Entscheidungen und Ergebnisprotokoll des LLMWikiV4 ohne Abschlussdatum (PARA-Area). Strukturiert nach dem Single-File-Steuerungsmuster (Option B): Ist-St
 - **`60-PARA/Areas/Vault-Ausbau/Zettelkasten-Aufbau-Log.md`** (project_log) — Vollständiges Chronologie-Protokoll aller im Vault LLMWikiV4 umgesetzten Einrichtungsschritte, Systemanpassungen, Regel-Konsolidierungen und Skript-Implementierungen für das PARA-Projekt Zettelkasten 
 - **`60-PARA/Areas/Vault-Ausbau/Zettelkasten-Aufbau-Roadmap.md`** (project) — Zentrale Roadmap für das PARA-Projekt Zettelkasten Aufbau: Aufsetzen, Befüllen und Systematisieren der Verzeichnis-, Regel- und Multi-Vault-Architektur für LLMWikiV4 (basierend auf dem Template Ar9av/
 - **`60-PARA/Resources/Anweisungen für andere KIs/Kommunikation mit dem Nutzer.md`** — Halte dich für eine möglichst effiziente Gestaltung der Kommunikation mit dem Benutzer an folgende Regeln:
+- **`60-PARA/Resources/Lernsession-Update-2026-10-11.md`** (system-update) — @Antigravity: Bitte aktualisiere die 99-System/Config/KI-Anweisungen.md um folgende Systemregeln:
 - **`60-PARA/Resources/NotebookLM Ingester.md`** — Dieser Prompt wird zu Beginn einer neuen NotebookLM-Session eingegeben. Er richtet NotebookLM als Denkpartner für den Obsidian-Zettelkasten ein und definiert das /produce-Kommando.
 - **`60-PARA/Resources/NotebookLM Podcasts.md`** — Dieser Skill transformiert ein umfangreiches Sachbuch oder Quellendokument schrittweise in eine strukturierte, mehrstaffelige akademische Podcast-Serie. Er umfasst die Konzeption, Skripterstellung, Au
 - **`60-PARA/Resources/Vault-Fulltext.md`** — Automatisch erzeugt am 2026-08-17 19:26 aus G:\Meine Ablage\Hidden\Synch\Obsidian\LLMWikiV4.
 
-## 70-Meta — KI-Anweisungen, Skills, Dokumentation (7)
+## 70-Meta — KI-Anweisungen, Skills, Dokumentation (5)
 
-- **`70-Meta/KI-Anweisungen.md`** (ai_instruction) — Diese Datei ist die verbindliche und höchstpriorisierte Anweisung für alle KI-Interaktionen in diesem Vault. Sie hat Vorrang vor allen anderen Quellen, Notizen oder früheren Anweisungen.
+- **`70-Meta/KI-Anweisungen.md`** (meta) — Die verbindlichen, aktuellen KI-Anweisungen für diesen Vault liegen kanonisch unter:
 - **`70-Meta/Nutzerprofil.md`** (meta) — Diese Datei speichert dauerhaft alle Informationen über den Nutzer, die für die weitere Zusammenarbeit von Bedeutung sein können (fachlicher Hintergrund, Vorlieben, Konventionen, Projektkontext). Sie 
-- **`70-Meta/Skills/wiki-zip.md`** (ai_instruction) — Hinweis: Diese Datei ist die verbindliche und einzige Skill-Anweisung für das Vault-Backup in diesem Vault. Jede KI, die in diesem Vault arbeitet, nutzt diese Anweisung, wenn ein Backup des Vaults ang
-- **`70-Meta/Skills/ZK-ingest.md`** (ai_instruction) — Hinweis: Diese Datei ist die verbindliche und einzige Skill-Anweisung für die Zettelkasten-Ingestion in diesem Vault. Die KI nutzt diese Anweisung zur automatischen Verarbeitung von Rohquellen aus 10-
-- **`70-Meta/System-Skills-Register.md`** (ai_instruction) — Verbindliche KI-Anweisung: Diese Datei beschreibt alle 40 externen System-Skills unter C:\Users\Martin Huber\.agents\skills\. Jede KI, die in diesem Vault arbeitet, muss sich der Existenz dieser Skill
+- **`70-Meta/System-Skills-Register.md`** (meta) — Das zentrale Register der System-Skills liegt kanonisch unter:
 - **`70-Meta/Tag-Taxonomie.md`** (ai_instruction) — Diese Datei ist das kanonische Referenz-Register für alle Frontmatter-Tags im Vault LLMWikiV4. Sie ist von der KI vor jeder Notiz-Erstellung und vor jedem Ingest zwingend einzusehen.
 - **`70-Meta/Vault Guide.md`** (meta) — Ein molekularer Zettelkasten für gemischte Wissensquellen (PDFs, Videos, Bücher, KI-Chats, Urlaubs-Notizen, Transkripte), kombiniert mit PARA-Projektverwaltung. Alle Notizen werden KI-generiert und vo
 
@@ -525,7 +524,6 @@ Beachte folgende Regeln:
 - `Inn Truppentransport.pdf`
 - `Kultur- und Naturführer Ennstal (In Flussrichtung).md`
 - `Landshuter Erbfolgekrieg (Quelle).md`
-- `Landshuter Erbfolgekrieg.md`
 - `Lernskript Episode 2_ Radikale Frauennetzwerke und die intellektuelle Transformation des Ausseerlandes.md`
 - `Lernskript Folge 12_ Topographie der Moderne im Ausseerland – Der Jung-Wien-Kreis.md`
 - `Lernskript Folge 13_ Stratigraphie des Glaubens – Sakrale Architektur im Ausseerland 1.md`
@@ -557,15 +555,12 @@ Beachte folgende Regeln:
 - `Tektonik Bad Aussee.md`
 - `The epic hiking trail across Europe’s last great wilderness.md`
 - `The Trouble With Trilobites (Quelle).md`
-- `The Trouble With Trilobites.md`
 - `There's An Invisible Ocean Between These Fossils (Quelle).md`
-- `There's An Invisible Ocean Between These Fossils.md`
 - `Trilobiten (Quelle).md`
-- `Trilobiten.md`
 - `Why 99% Of Animals Are Symmetrical (And Why 1% Aren't).md`
 - `Zettelkasten-Notiz_ Sozioökonomische Transformation des Ausseerlandes 1.md`
 - `Zettelkasten-Notiz_ Sozioökonomische Transformation des Ausseerlandes.md`
 
 ---
 
-_Inventar-Summe: 448 Notizen aus 6 Ordnern, 71 Rohquellen._
+_Inventar-Summe: 447 Notizen aus 6 Ordnern, 67 Rohquellen._

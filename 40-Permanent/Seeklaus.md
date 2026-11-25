@@ -8,12 +8,9 @@ tags:
 - u/general
 summary: "Seeklaus am Altausseer See: Absperrbauwerk in Trockenmauerwerk aus Tressensteinkalk zur stoßweisen Wasserabgabe für die Holztrift — Just-in-time-Brennstofflogistik der Saline, unabhängig von Niederschlägen."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Wald als industrielle Kernressource]]"
 - "[[Das Salzkammergut als grüne Industriemaschine - Vom Holzenergiesystem zur Fossilisierung]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: supplies}"
 Rel_AI: 2
 Rel_User:
 provenance:

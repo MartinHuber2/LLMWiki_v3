@@ -5,16 +5,14 @@ tags:
 - geisteswissenschaften/archaeologie
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Michlhallberg]]\", type: elaborates}"]
 summary: "Der Michlhallberg: die einzige alpine Salzbergbau- und Verarbeitungsstation des Römischen Reiches — militärisch überwacht, versorgt über die Saumstraße im Leisling mit Hipposandalen-Logistik."
 tier: peripheral
-related:
 - "[[Michlhallberg]]"
 - "[[Römische Salzproduktion in den Ostalpen]]"
 - "[[Bergkristallstraße]]"
 - "[[Podcast Bad Aussee Folge 2]]"
-relationships:
-- "{target: \"[[Michlhallberg]]\", type: elaborates}"
-- "{target: \"[[Römische Salzproduktion in den Ostalpen]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

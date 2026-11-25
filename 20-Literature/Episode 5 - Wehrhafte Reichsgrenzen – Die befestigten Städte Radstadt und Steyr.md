@@ -3,21 +3,19 @@ type: literature
 tags:
 - geisteswissenschaften/geschichte/renaissance
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Rundturm (Stadtbefestigung)]]", type: exemplifies}"]
 summary: "Mittelalterliche Ringmauern und Spornstädte am Ennsfluss: Radstadt (Rundtürmer Ringmauer) und Steyr (Promontory Town); Doppelturmtore, Wachtürme, schmale/breite Mauern, Opus spicatum; Territorialpolitik der Babenberger (Ostarrîchi)."
 source-type: ai-chat
 source-ref: "[[10-Raw/Episode 5_ Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr.md]]"
 author: ""
 year: ""
 tier: supporting
-related:
 - "[[30-Narrative/Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]]"
 - "[[40-Permanent/Doppelturmtor]]"
 - "[[40-Permanent/Wachturm]]"
 - "[[40-Permanent/Rundturm (Stadtbefestigung)]]"
 - "[[40-Permanent/Spornstadt]]"
-relationships:
-- {target: "[[40-Permanent/Rundturm (Stadtbefestigung)]]", type: exemplifies}
-- {target: "[[40-Permanent/Spornstadt]]", type: exemplifies}
 Rel_AI: 1
 Rel_User:
 provenance:

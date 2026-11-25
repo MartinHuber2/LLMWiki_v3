@@ -7,13 +7,10 @@ tags:
 - u/general
 summary: "Traungletscher: Würm-zeitlicher Gletscher des Salzkammerguts, der das Ausseer Becken als Zungenbecken übertiefte und die quartäre Sedimentfüllung (lokale und extralokale Komponenten) transportierte."
 tier: supporting
-related:
 - "[[Glaziale Übertiefung]]"
 - "[[Reiterner Aufschlussbohrung]]"
 - "[[Totes Gebirge]]"
 - "[[Schlamm statt Salz - Die geologische Anatomie des Ausseer Beckens]]"
-relationships:
-- "{target: \"[[Glaziale Übertiefung]]\", type: caused}"
 Rel_AI: 2
 Rel_User:
 provenance:

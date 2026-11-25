@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Nördliche Kalkalpen]]", "[[40-Permanent/Tirolikum]]", "[[40-Permanent/Allgäu-Decke]]"]
 summary: Das Bajuvarikum ist das unterste tektonische Deckenstockwerk der Nördlichen Kalkalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-  - "[[40-Permanent/Tirolikum]]"
-  - "[[40-Permanent/Allgäu-Decke]]"
-relationships:
-  - {target: "[[40-Permanent/Nördliche Kalkalpen]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

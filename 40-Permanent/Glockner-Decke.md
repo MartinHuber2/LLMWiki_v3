@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Bündnerschiefer]]", "[[40-Permanent/Tektonisches Fenster]]"]
 summary: Die Glockner-Decke ist die obere penninische Decke des Tauernfensters mit mächtigen Bündnerschiefern und Ophiolithen.
 tier: supporting
-related:
-  - "[[40-Permanent/Bündnerschiefer]]"
-  - "[[40-Permanent/Tektonisches Fenster]]"
-relationships:
-  - {target: "[[40-Permanent/Bündnerschiefer]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

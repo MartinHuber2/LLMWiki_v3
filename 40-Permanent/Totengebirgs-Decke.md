@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tirolikum]]"]
 summary: Die Totengebirgs-Decke bildet das Plateau des Toten Gebirges im Tirolikum der Ostalpen.
 tier: supporting
-related:
-  - "[[40-Permanent/Tirolikum]]"
-relationships:
-  - {target: "[[40-Permanent/Tirolikum]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

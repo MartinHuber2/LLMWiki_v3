@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tektonisches Fenster]]", "[[40-Permanent/Piemont-Ligurischer Ozean]]"]
 summary: Das Rechnitzer Fenster bildet das östlichste penninische Fenster am Alpenostrand im Burgenland.
 tier: supporting
-related:
-  - "[[40-Permanent/Tektonisches Fenster]]"
-  - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-relationships:
-  - {target: "[[40-Permanent/Tektonisches Fenster]]", type: "exemplifies"}
 Rel_AI: 1
 Rel_User:
 provenance:

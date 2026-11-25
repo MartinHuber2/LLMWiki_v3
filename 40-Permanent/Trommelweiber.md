@@ -5,14 +5,12 @@ tags:
 - gesellschaft/soziologie
 - geisteswissenschaften/geschichte
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Ausseer Fasching]]\", type: part_of}"]
 summary: "Trommelweiber: lärmende Maskengruppe des Ausseer Faschings (Männer in Nachtgewändern, 1928 gegründet) — akustische Dominanz des Brauchgeschehens, Umzug am Faschingsmontag in Bad Aussee, sichtbare soziale Klassengrenze seit 1928."
 tier: supporting
-related:
 - "[[Ausseer Fasching]]"
 - "[[Lernskript 11 Ethnologische Analyse des Ausseer Faschings]]"
-relationships:
-- "{target: \"[[Ausseer Fasching]]\", type: part_of}"
-- "{target: \"[[Lernskript 11 Ethnologische Analyse des Ausseer Faschings]]\", type: documented_in}"
 Rel_AI: 2
 Rel_User:
 provenance:

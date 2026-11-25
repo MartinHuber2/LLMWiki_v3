@@ -5,11 +5,8 @@ tags:
 - biowissenschaften/zoologie
 summary: "Der Biber gestaltet durch Dammbau aktiv seinen Lebensraum (Stillwasser, Totholz) und erzeugt so Auen-Habitatvielfalt; im Projekt ReNatur Enns ist er Leitart."
 tier: supporting
-related:
 - "[[40-Permanent/ReNatur Enns]]"
 - "[[40-Permanent/Störungsereignisse als Motor der Nischenbildung]]"
-relationships:
-- {target: "[[40-Permanent/ReNatur Enns]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

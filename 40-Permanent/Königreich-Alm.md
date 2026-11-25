@@ -3,15 +3,13 @@ type: permanent
 tags:
 - geisteswissenschaften/archaeologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Dachstein (Hochgebirge)]]", type: part_of}"]
 summary: "Königreich-Alm am Dachstein als Leitfossil 3500-jähriger Kontinuität: Bronzezeit bis Gegenwart, radiokarbondatierte Fire-Contexts, Anbindung an die Salzlogistik des Salzkammerguts."
 tier: supporting
-related:
 - "[[40-Permanent/Dachstein (Hochgebirge)]]"
 - "[[40-Permanent/Transhumanz]]"
 - "[[40-Permanent/Bronzezeitliche Almhütte]]"
-relationships:
-- {target: "[[40-Permanent/Dachstein (Hochgebirge)]]", type: part_of}
-- {target: "[[40-Permanent/Transhumanz]]", type: enabled_by}
 Rel_AI: 3
 Rel_User:
 provenance:

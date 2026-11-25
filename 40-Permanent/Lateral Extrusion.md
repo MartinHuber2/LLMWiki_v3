@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Pannonisches Beckensystem]]"]
 summary: Die Lateral Extrusion bezeichnet das miozäne Ausweichen alpiner Krustenblöcke nach Osten in Richtung Pannonisches Becken.
 tier: supporting
-related:
-  - "[[40-Permanent/Pannonisches Beckensystem]]"
-relationships:
-  - {target: "[[40-Permanent/Pannonisches Beckensystem]]", type: "causes"}
 Rel_AI: 1
 Rel_User:
 provenance:

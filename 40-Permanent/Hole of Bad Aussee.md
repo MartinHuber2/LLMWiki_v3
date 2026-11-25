@@ -7,11 +7,9 @@ tags:
 - u/general
 summary: "Hole of Bad Aussee: morphologische Besonderheit im Ausseer Becken, deren subaquatische Prozesse (Sedimentumlagerung, Strömungen) die rezente Beckenmorphologie prägen."
 tier: supporting
-related:
 - "[[Reiterner Aufschlussbohrung]]"
 - "[[Glaziale Übertiefung]]"
 - "[[Schlamm statt Salz - Die geologische Anatomie des Ausseer Beckens]]"
-relationships: []
 Rel_AI: 4
 Rel_User:
 provenance:

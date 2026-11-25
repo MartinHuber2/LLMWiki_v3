@@ -11,7 +11,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Das Salzkammergut als grüne Industriemaschine: institutionelle Absicherung (Pflegamt/Hallamt), materialtechnische Energetik der Holzverfeuerung, Ingenieurwesen der Holzlogistik (Seeklaus) und die Fossilisierung 1877 (Bahn, Braunkohle, Bundesforste) — Nachhaltigkeitsparadigma und technische Resilienz."
 tier: supporting
-related:
 - "[[Hallamt]]"
 - "[[Seeklaus]]"
 - "[[Wald als industrielle Kernressource]]"
@@ -19,7 +18,6 @@ related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Kronprinz-Rudolf-Bahn]]"
 - "[[Herrschaft Pflindsberg]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

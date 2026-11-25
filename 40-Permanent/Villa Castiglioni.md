@@ -6,16 +6,14 @@ tags:
 - geisteswissenschaften/kunstgeschichte
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Sonderauftrag Linz]]\", type: depot_of}"]
 summary: "Villa Castiglioni (Grundlsee): Sommersitz, in dem Hofmannsthal, Reinhardt und Strauss 1918/1919 die Salzburger Festspiele konzipierten; in der NS-Zeit evakuiert und als Depot der Führerbibliothek des Sonderauftrags Linz genutzt."
 tier: supporting
-related:
 - "[[Wiener Moderne]]"
 - "[[Sonderauftrag Linz]]"
 - "[[Villenarchitektur des Großbürgertums]]"
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
-relationships:
-- "{target: \"[[Sonderauftrag Linz]]\", type: depot_of}"
-- "{target: \"[[Wiener Moderne]]\", type: scene_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -5,9 +5,10 @@ tags:
 - geowissenschaften/geologie
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Abscherhorizont]]\", type: role_of}", "\"[[Nördliche Kalkalpen]]\", type: part_of}"]
 summary: "Haselgebirge-Formation (Oberperm bis Untertrias, ca. 255–251 Mio. Jahre BP): evaporitische tektonische Mélange aus Steinsalz-Matrix und spröden Nebengesteins-Einschlüssen — tektonostratigraphisches Fundament und Abscherhorizont der Nördlichen Kalkalpen; permisches Schwefelisotopen-Signal δ³⁴S +11,6 ‰; wissenschaftlich erstbeschrieben von Leopold von Buch 1802."
 tier: supporting
-related:
 - "[[Abscherhorizont]]"
 - "[[Nördliche Kalkalpen]]"
 - "[[Diapirismus von Salzkörpern]]"
@@ -16,10 +17,6 @@ related:
 - "[[Reichenhall-Formation]]"
 - "[[Tektonik Bad Aussee]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Abscherhorizont]]\", type: role_of}"
-- "{target: \"[[Nördliche Kalkalpen]]\", type: part_of}"
-- "{target: \"[[Alpine Deckentektonik]]\", type: related_to}"
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -7,11 +7,8 @@ tags:
 - gesellschaft/politik
 summary: "Fauna-Flora-Habitat-Richtlinie (92/43/EWG): zentrales Naturschutzinstrument der EU; Grundlage der europäischen Schutzgebietskategorie Natura 2000; sichert Lebensraumtypen (Anhang I) und Arten von gemeinschaftlichem Interesse; nationale Umsetzung über Landesnaturschutzgesetze (z. B. Steiermärkisches NSG)."
 tier: supporting
-related:
 - "[[Natura 2000]]"
 - "[[Totes Gebirge mit Altausseer See (Natura 2000)]]"
-relationships:
-- "{target: \"[[Natura 2000]]\", type: legal_basis_of}"
 Rel_AI: 2
 Rel_User:
 provenance:

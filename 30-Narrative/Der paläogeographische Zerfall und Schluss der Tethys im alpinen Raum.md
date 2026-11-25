@@ -3,14 +3,10 @@ type: narrative
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Meliata-Ozean]]", "[[40-Permanent/Piemont-Ligurischer Ozean]]", "[[40-Permanent/Valais-Ozean]]", "[[40-Permanent/Alpine Orogenese]]"]
 summary: Umfassende geodynamische Synthese über die Sequenz der Ozeanöffnungen und deren Schließung durch Subduktion von Jura bis Tertiär.
 tier: supporting
-related:
-  - "[[40-Permanent/Meliata-Ozean]]"
-  - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-  - "[[40-Permanent/Valais-Ozean]]"
-  - "[[40-Permanent/Alpine Orogenese]]"
-relationships:
 Rel_AI: 1
 Rel_User:
 provenance:

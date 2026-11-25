@@ -12,14 +12,12 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Stratigraphie der Sakralarchitektur des Ausseerlandes von ottonischen Fundationen bis zur politischen Sakralisierung des 20. Jahrhunderts: Pfarrkirche hl. Ägidius (Fischerndorf), Burg Pflindsberg als Wehrarchitektur, Rekatholisierung ab 1599, Maria-Theresianisches Vikariat 1770, neugotischer Umbau 1859–61, Barbarakapelle 1935 und Sonderauftrag-Linz-Depot."
 tier: supporting
-related:
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Herrschaft Pflindsberg]]"
 - "[[Barbarakapelle]]"
 - "[[Sonderauftrag Linz]]"
 - "[[Salzbergwerk Altaussee]]"
 - "[[Sakrale Architektur des Ausseerlandes - Vom Gnadenstuhl zum Steinsalzmonument]]"
-relationships: []
 Rel_AI: 3
 Rel_User:
 provenance:

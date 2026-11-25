@@ -10,8 +10,6 @@ source-ref: "[[10-Raw/Episode 2_ Der Sölkpass als prähistorischer Korridor.md]
 author: ""
 year: ""
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 1
 Rel_User:
 provenance:

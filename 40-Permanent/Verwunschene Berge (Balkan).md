@@ -5,8 +5,6 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 summary: "Die Verwunschenen Berge (Prokletije / Bjeshkët e Nemuna) sind ein verkarstetes Kalksteingebirge im Westbalkan, geprägt durch extreme Saisonalität."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 3
 Rel_User: 
 provenance:

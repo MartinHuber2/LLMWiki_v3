@@ -5,11 +5,8 @@ tags:
 - geowissenschaften/hydrologie
 summary: "Ökologische Trittsteine sind verteilte Habitatinseln, die trotz Barrieren die Konnektivität fragmentierter Landschaften sichern, etwa in der durch Infrastruktur zerteilten Ennsaue."
 tier: peripheral
-related:
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
 - "[[40-Permanent/ReNatur Enns]]"
-relationships:
-- {target: "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]", type: related_to}
 Rel_AI: 4
 Rel_User:
 provenance:

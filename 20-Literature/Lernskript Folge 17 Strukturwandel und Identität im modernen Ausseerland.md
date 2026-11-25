@@ -12,7 +12,6 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Strukturwandel des modernen Ausseerlandes: Dienstleistungstransformation (Bergbau 4,5 %, Auspendlerquote 63 %, 80,4 % Einpendler aus Bezirk Liezen), Tourismus (133.345 Ãœbernachtungen 2011), Zweitwohnsitz-Gentrifizierung (38,7 % 2006, Bodenpreise bis 400 EUR/mÂ²), Politischer Wandel (SPÃ–-Hegemonie bis 2010, LKH-Kontroverse, DLA 28,5 % 2020), Brauchtum als immaterielles Erbe (MiglÃ¥tÃ¥g, GlÃ¶ckÃ¶tÃ¥g, Ausseea G'wÃ¥nd)."
 tier: supporting
-related:
 - "[[Strukturwandel im modernen Ausseerland]]"
 - "[[Tourismus und Zweitwohnsitze]]"
 - "[[Dialog Lebenswertes Altaussee]]"
@@ -22,7 +21,6 @@ related:
 - "[[Salinen Austria AG]]"
 - "[[Ausseer Tracht]]"
 - "[[GlÃ¶ckler]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

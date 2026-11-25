@@ -6,12 +6,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Katastrophale Störungen (Lawinen, Massenbewegungen) schaffen Rohböden und Lichtungen für Pionierarten und erhöhen so die Nischendichte; Beispiel: „Vielfalt Lawine“ an der Knallwand."
 tier: supporting
-related:
 - "[[40-Permanent/Burgstall]]"
 - "[[40-Permanent/Biber als Ökosystem-Ingenieur]]"
 - "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]"
-relationships:
-- {target: "[[40-Permanent/Infrastrukturelle Fixierung der Enns]]", type: contradicts}
 Rel_AI: 2
 Rel_User:
 provenance:

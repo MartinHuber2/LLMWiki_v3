@@ -4,16 +4,14 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Haselgebirge (Oberostalpin)]]\", type: elaborates}"]
 summary: "Vom bergmännischen Geheimnis zur isotopischen Diagnose: Wissenschaftsgeschichte des Haselgebirges (1598 Leop . von Buch 1802) und die Schwefelisotopen-Abgrenzung gegen die Reichenhall-Formation."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Reichenhall-Formation]]"
 - "[[Meliata-Ozean]]"
 - "[[Podcast 1 bis 3]]"
-relationships:
-- "{target: \"[[Haselgebirge (Oberostalpin)]]\", type: elaborates}"
-- "{target: \"[[Reichenhall-Formation]]\", type: compares}"
 Rel_AI: 2
 Rel_User:
 provenance:

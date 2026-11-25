@@ -12,13 +12,11 @@ author: NotebookLM (Lernskript-Reihe)
 year: 2026
 summary: "Ethnologische Analyse des Ausseer Faschings (UNESCO 2017) als rituelles RÃ¼gegericht: Akteurstypologie (Trommelweiber, Knopferln, MiglÃ¥n), Faschingsbriefe als Sozialkontrolle, Chronologie der drei Faschingstage und Einbettung in den Winterbrauch-Zyklus (MiglÃ¥tÃ¥g, GlÃ¶ckÃ¶tÃ¥g)."
 tier: supporting
-related:
 - "[[Ausseer Fasching]]"
 - "[[Trommelweiber]]"
 - "[[MiglÃ¥n]]"
 - "[[Faschingsbriefe]]"
 - "[[GlÃ¶ckÃ¶tÃ¥g]]"
-relationships: []
 Rel_AI: 2
 Rel_User:
 provenance:

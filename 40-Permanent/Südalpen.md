@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Periadriatische Naht]]", "[[40-Permanent/Adriatische Platte]]", "[[40-Permanent/Nördliche Kalkalpen]]"]
 summary: Die Südalpen bilden den südlich der Periadriatischen Naht gelegenen Teil der Alpen mit verkehrter (südgerichteter) Tektonik.
 tier: supporting
-related:
-  - "[[40-Permanent/Periadriatische Naht]]"
-  - "[[40-Permanent/Adriatische Platte]]"
-  - "[[40-Permanent/Nördliche Kalkalpen]]"
-relationships:
-  - {target: "[[40-Permanent/Periadriatische Naht]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

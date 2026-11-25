@@ -26,8 +26,8 @@ tags:
 - '[[Konglomeratgneis]]'
 - '[[Geothermobarometrie]]'
 - '[[Diskordanz am Pfitscher Joch]]'
-created: 2026-08-09
-updated: 2026-08-10
+created: 2026-08-09 00:00:00
+updated: 2026-08-10 00:00:00
 ---
 
 # Tauernfenster und Ostalpen

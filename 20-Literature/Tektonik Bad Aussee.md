@@ -4,13 +4,14 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Alpine Deckentektonik]]\", type: extends}"]
 source-type: ai-chat
 source-ref: "10-Raw/Tektonik Bad Aussee.md"
 author: "NotebookLM (Auftrag: Nutzer)"
 year: ""
 summary: "Haselgebirge-Formation als Abscherhorizont der Nördlichen Kalkalpen: Salztektonik, Diapirismus, Deformationsgefüge und Exhumierung im Salzkammergut."
 tier: supporting
-related:
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Abscherhorizont]]"
 - "[[Diapirismus von Salzkörpern]]"
@@ -19,9 +20,6 @@ related:
 - "[[Exhumierung der Salzlagerstätten]]"
 - "[[Alpine Deckentektonik]]"
 - "[[Tauernfenster und Ostalpen]]"
-relationships:
-- "{target: \"[[Alpine Deckentektonik]]\", type: extends}"
-- "{target: \"[[Laterale Extrusion der Ostalpen]]\", type: related_to}"
 Rel_AI: 1
 Rel_User:
 provenance:

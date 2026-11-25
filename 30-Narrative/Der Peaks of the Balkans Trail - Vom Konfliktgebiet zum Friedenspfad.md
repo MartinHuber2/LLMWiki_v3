@@ -7,8 +7,6 @@ tags:
 - gesellschaft/tourismus
 sources: ["[[20-Literature/The epic hiking trail across Europe’s last great wilderness.md]]"]
 summary: "Die Etablierung des Peaks of the Balkans Trail zeigt den Wandel einer ehemaligen Cold-War-Militärgrenze hin zu einem transnationalen Ökotourismus-Projekt, das zur wirtschaftlichen Stabilisierung und Imageverbesserung beiträgt."
-related: []
-relationships: []
 Rel_AI: 2
 Rel_User: 
 created: 2026-08-25 22:01:00

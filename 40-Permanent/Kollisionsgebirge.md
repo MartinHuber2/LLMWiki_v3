@@ -3,14 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Alpine Orogenese]]", "[[40-Permanent/Deckengebirge]]", "[[40-Permanent/Adriatische Platte]]"]
 summary: Ein Kollisionsgebirge entsteht durch die tektonische Kollision zweier kontinentaler Platten nach der Subduktion dazwischenliegender Ozeanbecken.
 tier: supporting
-related:
-  - "[[40-Permanent/Alpine Orogenese]]"
-  - "[[40-Permanent/Deckengebirge]]"
-  - "[[40-Permanent/Adriatische Platte]]"
-relationships:
-  - {target: "[[40-Permanent/Alpine Orogenese]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

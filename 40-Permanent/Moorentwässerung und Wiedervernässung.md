@@ -6,10 +6,7 @@ tags:
 - geowissenschaften/geologie/geomorphologie
 summary: "Entwässerung senkt den Moorwasserspiegel, der Torf oxidiert und die Kohlenstoffsenke geht verloren; Wiedervernässung ist aktives hydrologisches Management zur Umkehr."
 tier: supporting
-related:
 - "[[40-Permanent/Pürgschachen Moor]]"
-relationships:
-- {target: "[[40-Permanent/Pürgschachen Moor]]", type: related_to}
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -4,15 +4,13 @@ tags:
 - geisteswissenschaften/geschichte/frühneuzeit
 - geisteswissenschaften/recht
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Bauernkrieg 1525]]", type: superseded_by}"]
 summary: "Schladminger Bergbrief (1408) als Gewohnheitsrecht→Kodifizierung: Feuersetzen-Zeitpläne, terminierte Raitungen, Frone (Bergzeugnis) — Balance Froner vs. Gewerke."
 tier: reference
-related:
 - "[[40-Permanent/Bauernkrieg 1525]]"
 - "[[40-Permanent/Reichbleischmelzen]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[40-Permanent/Bauernkrieg 1525]]", type: superseded_by}
-- {target: "[[40-Permanent/Reichbleischmelzen]]", type: enables}
 Rel_AI: 3
 Rel_User:
 provenance:

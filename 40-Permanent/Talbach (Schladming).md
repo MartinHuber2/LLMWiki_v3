@@ -6,12 +6,9 @@ tags:
 - geisteswissenschaften/geschichte
 summary: "Der Talbach bei Schladming ist Energie- und Geschiebequelle der Enns; er trieb den Silber- und Kupferbergbau an, dessen Entwaldung (Feuersetzen) und Schwermetalle bis heute nachwirken."
 tier: supporting
-related:
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Enns-Rinne (Geomorphologie)]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Tektonisches Fenster]]", "[[40-Permanent/Deckengebirge]]"]
 summary: Eine tektonische Klippe ist ein erodierter Rest einer überschobenen Decke, der isoliert auf einer tieferen Decke liegt.
 tier: supporting
-related:
-  - "[[40-Permanent/Tektonisches Fenster]]"
-  - "[[40-Permanent/Deckengebirge]]"
-relationships:
-  - {target: "[[40-Permanent/Tektonisches Fenster]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

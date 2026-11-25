@@ -3,13 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Piemont-Ligurischer Ozean]]", "[[40-Permanent/Glockner-Decke]]"]
 summary: Bündnerschiefer sind die charakteristischen pelagischen Calcschiefer und Tonmergel des penninischen Ozeans.
 tier: supporting
-related:
-  - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
-  - "[[40-Permanent/Glockner-Decke]]"
-relationships:
-  - {target: "[[40-Permanent/Piemont-Ligurischer Ozean]]", type: "part_of"}
 Rel_AI: 1
 Rel_User:
 provenance:

@@ -16,8 +16,8 @@ tags:
 - '[[Maximilian I. (Wikipedia)]]'
 - '[[Landshuter Erbfolgekrieg]]'
 - '[[Inn und Militärtransport]]'
-created: 2026-08-09
-updated: 2026-08-09
+created: 2026-08-09 00:00:00
+updated: 2026-08-09 00:00:00
 ---
 
 # Aufstieg des Hauses Habsburg

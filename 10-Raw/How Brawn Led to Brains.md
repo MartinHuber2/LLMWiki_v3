@@ -3,7 +3,7 @@ title: How Brawn Led to Brains
 source: https://www.youtube.com/watch?v=mbG8-ejz-WE
 author:
 published: 2026-01-13
-created: 2026-08-15
+created: 2026-08-15 00:00:00
 description: While we often think of brains as some kind of triumph over brawn, it
   turns out that those two things might not be mutually exclusive, and in fact, they’ve
   been linked for far longer than we might ima

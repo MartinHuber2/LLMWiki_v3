@@ -6,11 +6,8 @@ tags:
 - geisteswissenschaften/geschichte
 summary: "Salinenmusik Altaussee: 1852 gegründete Berg- bzw. Salinenkapelle — institutionelles Zeugnis der engen Verflechtung von Salzindustrie und kultureller Identität im Ausseerland."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Volksmusik des Ausseerlandes - Vom Rasplwerk zum Pfeifertag]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: related_to}"
 Rel_AI: 2
 Rel_User:
 provenance:

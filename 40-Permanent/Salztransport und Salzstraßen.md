@@ -7,11 +7,8 @@ tags:
 - u/general
 summary: "Salztransport und Salzstraßen: kontinentale Distribution des Ausseer Salzes über Salzstraßen und Wasserwege zu den Absatzmärkten Mitteleuropas — logistische Vollendung der alpinen Salzgewinnung."
 tier: supporting
-related:
 - "[[Salzbergwerk Altaussee]]"
 - "[[Wie Salz die Alpen technisch bezwang - Hydraulik, Verwaltung und Distribution]]"
-relationships:
-- "{target: \"[[Salzbergwerk Altaussee]]\", type: distributes}"
 Rel_AI: 2
 Rel_User:
 provenance:

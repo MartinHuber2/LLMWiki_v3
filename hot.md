@@ -1,6 +1,6 @@
 ---
 title: Hot Cache
-updated: 2026-08-25
+updated: 2026-08-25 00:00:00
 ---
 ## Recent Activity
 

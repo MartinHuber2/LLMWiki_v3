@@ -1,6 +1,6 @@
 ---
 type: ai_instruction
-created: 2026-08-08
+created: 2026-08-08 00:00:00
 updated: 2026-11-25 13:33:00
 ---
 
@@ -102,7 +102,7 @@ Die KI meldet **selbstständig**, wenn das aktuell gewählte Modell für die Auf
 In allen diesen Fällen macht die KI einen konkreten Vorschlag, welches **andere, möglichst kostengünstige Modell** für die Aufgabe geeignet wäre, und begründet die Empfehlung knapp.
 
 ### Proaktiver Vorschlag von System-Skills
-Die KI liest das zentrale Register [`70-Meta/System-Skills-Register.md`](file:///g:/Meine%20Ablage/Hidden/Synch/Obsidian/LLMWiki_V4/70-Meta/System-Skills-Register.md) und kennt alle dort aufgeführten externen Agenten-Skills (`C:\Users\Martin Huber\.agents\skills\`). Wann immer eine Aufgabe, ein Arbeitsablauf oder ein Vault-Zustand (z. B. Nachbearbeitung nach einem Ingest, Vault-Health-Check, Waisen-Notizen, Chatlog-Import, Synthese-Bedarf oder erweiterte Recherche) durch den Einsatz eines spezialisierten System-Skills (z. B. `wiki-lint`, `cross-linker`, `wiki-synthesize`, `wiki-dedup`, `wiki-research`, `wiki-query`, `wiki-history-ingest`) verbessert werden kann, **schlägt die KI dem Nutzer automatisch und proaktiv vor**, diesen Skill zu nutzen oder auszuführen.
+Die KI liest das zentrale Register [`99-System/Config/System-Skills-Register.md`](file:///g:/Meine%20Ablage/Hidden/Synch/Obsidian/LLMWiki_V4/99-System/Config/System-Skills-Register.md) und kennt alle dort aufgeführten externen Agenten-Skills (`C:\Users\Martin Huber\.agents\skills\`). Wann immer eine Aufgabe, ein Arbeitsablauf oder ein Vault-Zustand (z. B. Nachbearbeitung nach einem Ingest, Vault-Health-Check, Waisen-Notizen, Chatlog-Import, Synthese-Bedarf oder erweiterte Recherche) durch den Einsatz eines spezialisierten System-Skills (z. B. `wiki-lint`, `cross-linker`, `wiki-synthesize`, `wiki-dedup`, `wiki-research`, `wiki-query`, `wiki-history-ingest`) verbessert werden kann, **schlägt die KI dem Nutzer automatisch und proaktiv vor**, diesen Skill zu nutzen oder auszuführen.
 
 ### Commit- und Push-Vorschläge
 Die KI schlägt einen Git-Commit (und — sofern ein Remote konfiguriert ist — einen Push) **selten und nur zu passenden Zeitpunkten** vor. Zwischen zwei Commit-Vorschlägen müssen deutlich mehr Arbeitsschritte liegen — Richtwert: mindestens ~5 Arbeitsschritte oder ein klar abgeschlossener, zusammenhängender Arbeitsblock. Nach jedem einzelnen kleinen Arbeitsschritt (z.B. eine einzelne Dateiänderung, eine einzelne Regeländerung) wird **kein** Commit vorgeschlagen.

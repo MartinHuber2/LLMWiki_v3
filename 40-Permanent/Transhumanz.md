@@ -6,13 +6,10 @@ tags:
 - gesellschaft/soziologie
 summary: Transhumanz als getriebener Viehwechsel zwischen Tal- und Hochweiden; treibt die Entwicklung alpiner Saumpfade von ursprünglichen Pfaden zu langfristigen Transportachsen.
 tier: supporting
-related:
 - "[[40-Permanent/Sölkpass]]"
 - "[[40-Permanent/Hochalpiner Brandopferplatz]]"
 - "[[40-Permanent/Dachstein (Hochgebirge)]]"
 - "[[40-Permanent/Königreich-Alm]]"
-relationships:
-- {target: "[[40-Permanent/Sölkpass]]", type: drives}
 Rel_AI: 3
 Rel_User:
 provenance:

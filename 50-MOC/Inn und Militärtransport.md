@@ -13,8 +13,8 @@ tags:
 - '[[Wilhelm Biener]]'
 - '[[Der Inn als militärischer Transportweg]]'
 - '[[Gefangene und Galeeren auf dem Inn]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 ---
 
 # Inn und Militärtransport

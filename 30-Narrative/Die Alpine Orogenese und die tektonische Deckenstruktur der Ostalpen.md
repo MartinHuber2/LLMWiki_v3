@@ -5,7 +5,6 @@ tags:
 - geowissenschaften/regionen/alpen
 sources: ["[[20-Literature/Alpen (Froitzheim)]]"]
 summary: "Synthese des tektonischen Werdegangs der Alpen: Von der Riftung der Tethys-Ozeane über mehrstufige Subduktionen bis zur kontinentalen Kollision von Europa und Adria."
-related:
 - "[[40-Permanent/Alpine Orogenese]]"
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
 - "[[40-Permanent/Valais-Ozean]]"
@@ -15,8 +14,6 @@ related:
 - "[[40-Permanent/Zentralostalpin]]"
 - "[[40-Permanent/Unterostalpin]]"
 - "[[30-Narrative/Die Deformationsgeschichte des Tauernfensters in vier Phasen]]"
-relationships:
-- {target: "[[30-Narrative/Die Deformationsgeschichte des Tauernfensters in vier Phasen]]", type: extends}
 Rel_AI: 1
 Rel_User:
 created: 2026-10-10 21:46:00

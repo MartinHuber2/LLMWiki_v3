@@ -7,12 +7,9 @@ tags:
 - geisteswissenschaften/geschichte
 summary: "Fanum Laiancorum: wissenschaftliche Hypothese, spätantike Heiligtümer (Fana) seien im Zuge der Christianisierung direkt in die sakrale Infrastruktur der Bajuwaren integriert worden — Kultkontinuität ohne Verlassen der ökonomischen Basis Salz; Zentrum: Pfarrkirche hl. Ägid in Fischerndorf."
 tier: supporting
-related:
 - "[[Pfarrkirche hl. Ägidius (Altaussee)]]"
 - "[[Michlhallberg]]"
 - "[[Römische Salzproduktion in den Ostalpen]]"
-relationships:
-- "{target: \"[[Pfarrkirche hl. Ägidius (Altaussee)]]\", type: relates_to}"
 Rel_AI: 1
 Rel_User:
 provenance:

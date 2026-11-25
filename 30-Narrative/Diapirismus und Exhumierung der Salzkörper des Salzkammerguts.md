@@ -4,9 +4,10 @@ tags:
 - BadAussee
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
+links:
+  related: ["\"[[Diapirismus von Salzkörpern]]\", type: elaborates}"]
 summary: "Wie die Salzkörper des Salzkammerguts an die Oberfläche kamen — Diapirismus-Modelle, Strike-Slip-Überprägung in Hallstatt und die miozäne Exhumierung entlang des Tauernfensters."
 tier: peripheral
-related:
 - "[[Diapirismus von Salzkörpern]]"
 - "[[Haselgebirge (Oberostalpin)]]"
 - "[[Exhumierung der Salzlagerstätten]]"
@@ -14,9 +15,6 @@ related:
 - "[[Laterale Extrusion der Ostalpen]]"
 - "[[Tektonik Bad Aussee]]"
 - "[[Salztektonik im Salzkammergut]]"
-relationships:
-- "{target: \"[[Diapirismus von Salzkörpern]]\", type: elaborates}"
-- "{target: \"[[Exhumierung der Salzlagerstätten]]\", type: elaborates}"
 Rel_AI: 2
 Rel_User:
 provenance:

@@ -3,12 +3,10 @@ type: permanent
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Lateral Extrusion]]"]
 summary: Das Pannonische Becken ist ein neogenes Extensionalbecken östlich der Ostalpen, bedingt durch die Lateral Extrusion.
 tier: supporting
-related:
-  - "[[40-Permanent/Lateral Extrusion]]"
-relationships:
-  - {target: "[[40-Permanent/Lateral Extrusion]]", type: "uses"}
 Rel_AI: 1
 Rel_User:
 provenance:

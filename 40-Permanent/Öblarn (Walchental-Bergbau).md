@@ -5,12 +5,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Öblarn im Walchental (Karlspitz) war im 16. Jh. ein hochspezialisiertes Montanrevier für Kupferkies-Röstung (24–25 Wochen), Krummofen-Verhüttung und Vitriolerzeugung."
 tier: supporting
-related:
 - "[[40-Permanent/Schladminger Bergbrief]]"
 - "[[40-Permanent/Reichbleischmelzen]]"
 - "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-relationships:
-- {target: "[[40-Permanent/Schladminger Bergbrief]]", type: reacts_to}
 Rel_AI: 2
 Rel_User:
 provenance:

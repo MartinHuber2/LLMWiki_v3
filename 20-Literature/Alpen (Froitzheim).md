@@ -3,14 +3,10 @@ type: literature
 tags:
   - geowissenschaften/geologie/tektonik
   - geowissenschaften/regionen/alpen
+links:
+  related: ["[[30-Narrative/Der paläogeographische Zerfall und Schluss der Tethys im alpinen Raum]]", "[[30-Narrative/Die Schichtfolge und Deckentektonik der Nördlichen Kalkalpen]]", "[[50-MOC/Alpentektonik und Geodynamik]]", "[[50-MOC/Ostalpiner Deckenstapel]]"]
 summary: Vollständiges, detailliertes Exzerpt des Vorlesungsskripts von N. Froitzheim über die Geologie der Alpen und den ostalpinen Deckenstapel.
 tier: supporting
-related:
-  - "[[30-Narrative/Der paläogeographische Zerfall und Schluss der Tethys im alpinen Raum]]"
-  - "[[30-Narrative/Die Schichtfolge und Deckentektonik der Nördlichen Kalkalpen]]"
-  - "[[50-MOC/Alpentektonik und Geodynamik]]"
-  - "[[50-MOC/Ostalpiner Deckenstapel]]"
-relationships:
 Rel_AI: 1
 Rel_User:
 provenance:

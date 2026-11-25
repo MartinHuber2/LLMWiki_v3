@@ -8,7 +8,6 @@ tags:
 - u/general
 sources: ["[[Lernskript 3 Das Ausseerland als Infrastruktur der Moderne]]"]
 summary: "Wie Bahn und Denkraum das Ausseerland zum funktionalen Subsystem der Moderne machten: Kronprinz-Rudolf-Bahn 1877 als technologischer Konstituent, Jung-Wien-Kreis als intellektuelle Infrastruktur, Villa Castiglioni als Denkraum der Festspielkonzeption, Wassermanns Sesshaftigkeit als Keimzelle des Museums."
-related:
 - "[[Intellektuelle Infrastruktur]]"
 - "[[Via Artis]]"
 - "[[Villa Castiglioni]]"
@@ -16,8 +15,6 @@ related:
 - "[[Jung-Wien-Kreis]]"
 - "[[Sommerfrische und Wiener Moderne im Ausseerland]]"
 - "[[Literaturmuseum Altaussee]]"
-relationships:
-- "{target: \"[[Sommerfrische und Wiener Moderne im Ausseerland]]\", type: complement}"
 Rel_AI: 2
 Rel_User:
 provenance:

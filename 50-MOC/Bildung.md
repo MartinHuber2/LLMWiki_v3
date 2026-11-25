@@ -3,7 +3,7 @@ tags:
 - meta/moc
 - geisteswissenschaften/paedagogik
 status: permanent
-created: 2026-08-15
+created: 2026-08-15 00:00:00
 ---
 
 # Bildung MOC

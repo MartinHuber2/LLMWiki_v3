@@ -10,8 +10,8 @@ source-type: ai-chat
 source-ref: 10-Raw/Schmirn Podcasts (Quelle).md
 author: 'NotebookLM (Auftrag: Nutzer)'
 year: 2026
-created: 2026-08-09
-updated: 2026-08-09
+created: 2026-08-09 00:00:00
+updated: 2026-08-09 00:00:00
 status: auto
 links:
   related:

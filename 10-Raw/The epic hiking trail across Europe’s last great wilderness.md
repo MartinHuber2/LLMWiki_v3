@@ -4,7 +4,7 @@ source: "https://edition.cnn.com/travel/peaks-of-the-balkans-trail-albania-monte
 author:
   - "[[Lianne Kolirin]]"
 published: 2026-08-19
-created: 2026-08-21
+created: 2026-08-21 00:00:00
 description: "The 120-mile Peaks of the Balkans trail through Albania, Montenegro and Kosovo explores the peaceful beauty of Southern Europe’s Accursed Mountains."
 tags:
   - "clippings"

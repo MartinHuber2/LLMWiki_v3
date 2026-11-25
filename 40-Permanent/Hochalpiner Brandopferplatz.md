@@ -3,14 +3,12 @@ type: permanent
 tags:
 - geisteswissenschaften/archaeologie
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Sölkpass]]", type: associated_with}"]
 summary: "Hochalpiner Brandopferplatz als Sakralstätte in exponierter Lage: rituelle Feuer, Kalzinierung von Knochen und Votivgaben als Liminalritual am Sölkpass."
 tier: supporting
-related:
 - "[[40-Permanent/Sölkpass]]"
 - "[[40-Permanent/Liminalraum]]"
-relationships:
-- {target: "[[40-Permanent/Sölkpass]]", type: associated_with}
-- {target: "[[40-Permanent/Liminalraum]]", type: exemplifies}
 Rel_AI: 3
 Rel_User:
 provenance:

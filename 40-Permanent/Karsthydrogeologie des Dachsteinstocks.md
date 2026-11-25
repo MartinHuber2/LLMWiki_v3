@@ -5,8 +5,6 @@ tags:
 - geowissenschaften/hydrologie
 summary: "Die Karsthydrogeologie des Dachsteinstocks steuert die Entwässerung des Karstplateaus über vertikale Systeme hin zur Enns-Rinne."
 tier: supporting
-related: []
-relationships: []
 Rel_AI: 3
 Rel_User: 
 provenance:

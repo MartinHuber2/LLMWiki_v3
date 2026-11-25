@@ -5,12 +5,9 @@ tags:
 - geowissenschaften/regionen/alpen
 summary: "Das Unterostalpin ist die unterste tektonische Einheit des ostalpinen Deckenstapels am Übergang zum penninischen Ozeanbecken."
 tier: supporting
-related:
 - "[[40-Permanent/Zentralostalpin]]"
 - "[[40-Permanent/Piemont-Ligurischer Ozean]]"
 - "[[40-Permanent/Alpine Orogenese]]"
-relationships:
-- {target: "[[40-Permanent/Zentralostalpin]]", type: related_to}
 Rel_AI: 3
 Rel_User:
 provenance:

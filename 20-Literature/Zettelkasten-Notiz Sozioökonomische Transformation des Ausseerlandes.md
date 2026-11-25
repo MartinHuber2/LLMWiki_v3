@@ -12,7 +12,6 @@ author: Zettelkasten-Eintrag (notizartikel, nach Lechner)
 year: 2026
 summary: "SozioÃ¶konomische Transformation des Ausseerlandes: Fundament des Salinars (1147â€“1852, inkl. Salinenmusik 1852), BeschÃ¤ftigungsstatistik 2009 (Dienstleistungen 71,3 %, Industrie 22,6 %, Land-/Forstwirtschaft 6,1 %), Ã–konomisierung der Volkskultur (EventÃ¶konomie, Trachten-Paradoxon als Cultural Path Dependency), Gentrifizierung (38,7 % Zweitwohnsitze 2006), kommunalpolitische Steuerung (SPÃ–-Dekline, DLA-Aufstieg) und Synthese vom Bergarbeiterdorf zum exklusiven Dienstleistungszentrum."
 tier: supporting
-related:
 - "[[Strukturwandel im modernen Ausseerland]]"
 - "[[Soziale Privilegien der Salinenbelegschaft]]"
 - "[[Salinenmusik Altaussee]]"
@@ -22,7 +21,6 @@ related:
 - "[[Heilquelle im Scheibenstollen]]"
 - "[[Narzissenfest]]"
 - "[[Altausseer KiritÃ¥g]]"
-relationships: []
 Rel_AI: 3
 Rel_User:
 provenance:

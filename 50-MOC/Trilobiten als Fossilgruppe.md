@@ -21,8 +21,8 @@ tags:
 - '[[Perm-Trias-Massenaussterben]]'
 - '[[Der Niedergang der Trilobiten]]'
 - '[[Trilobiten als Zeugen der Evolution]]'
-created: 2026-08-08
-updated: 2026-08-08
+created: 2026-08-08 00:00:00
+updated: 2026-08-08 00:00:00
 ---
 
 # Trilobiten als Fossilgruppe

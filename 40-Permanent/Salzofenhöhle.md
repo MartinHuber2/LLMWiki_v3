@@ -6,18 +6,16 @@ tags:
 - geowissenschaften/palaeontologie
 - geowissenschaften/regionen/alpen
 - u/general
+links:
+  related: ["\"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: preserves}"]
 summary: "Salzofenhöhle: Karsthöhle im Toten Gebirge (Eingang 2.005 m ü. A.), chronostratigraphisches Referenzarchiv der letzten Eiszeit — Höhlenbären-Fundstelle (Ursus spelaeus eremus, AMS 31.000–49.000 BP, MIS 3), Moustérien-Jagdstation (Grabung Ehrenberg 1950–1964), Hibernationssignale im Knochenkollagen."
 tier: supporting
-related:
 - "[[Höhlenbär (Ursus spelaeus eremus)]]"
 - "[[Untere Brettsteinbärenhöhle]]"
 - "[[Isotopenbiogeochemie]]"
 - "[[Refugia]]"
 - "[[Totes Gebirge]]"
 - "[[Die Salzofenhöhle als Archiv der letzten Eiszeit]]"
-relationships:
-- "{target: \"[[Höhlenbär (Ursus spelaeus eremus)]]\", type: preserves}"
-- "{target: \"[[Totes Gebirge]]\", type: located_in}"
 Rel_AI: 1
 Rel_User:
 provenance:

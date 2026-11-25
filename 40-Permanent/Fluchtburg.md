@@ -3,15 +3,13 @@ type: permanent
 tags:
 - geisteswissenschaften/geschichte/antike
 - geowissenschaften/regionen/alpen
+links:
+  related: ["[[40-Permanent/Norischer Limes]]", type: located_on}"]
 summary: "Fluchtburg als zivile Resilienz-Form: von exponierten Talböden zur schwer erreichbaren Rückfallkuppe, oft in Anknüpfung an römische Limes-Transitachsen."
 tier: supporting
-related:
 - "[[40-Permanent/Norischer Limes]]"
 - "[[40-Permanent/Annona militaris]]"
 - "[[40-Permanent/Burgstall]]"
-relationships:
-- {target: "[[40-Permanent/Norischer Limes]]", type: located_on}
-- {target: "[[40-Permanent/Annona militaris]]", type: reacts_to}
 Rel_AI: 3
 Rel_User:
 provenance:

@@ -3,8 +3,8 @@ type: ai_instruction
 tags:
 - meta/instruction
 - meta/skill
-created: 2026-08-20
-updated: 2026-08-20
+created: 2026-08-20 00:00:00
+updated: 2026-08-20 00:00:00
 ---
 
 # Skill: wiki-zip (Vault-Backup als ZIP-Archiv)
