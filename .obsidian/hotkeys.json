@@ -1,0 +1,11 @@
+{
+  "templater-obsidian:70-Meta/Templates/Action - Vault Cleanup.md": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "C"
+    }
+  ]
+}

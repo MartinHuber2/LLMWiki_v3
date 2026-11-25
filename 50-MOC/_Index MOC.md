@@ -48,3 +48,5 @@ updated: 2026-08-08
 - [[Home]] — Zentrales Dashboard
 - [[70-Meta/Vault Guide|Vault Guide]] — Workflow & Dokumentation
 - [[99-System/Config/KI-Anweisungen|KI-Anweisungen]] — Verbindliche KI-Regeln
+
+- [[50-MOC/podcasts/Warte-Ordner Folgenübersicht|Warte-Ordner Folgenübersicht (Podcasts)]]

@@ -15,8 +15,7 @@ updated: 2026-11-25 13:57:00
 
 ## 🎯 Aktive Projekte & Ausbau-Areas
 
-- **[[60-PARA/Areas/Vault-Ausbau|Area: Vault-Ausbau]]** *(laufend)* — Architektur, Dual-Engine-Setup (Antigravity + Gemini) & Workflow-Optimierung
-- **[[60-PARA/Projects/Zettelkasten Aufbau|Projekt: Zettelkasten Aufbau]]** *(aktiv)* — Strukturierung & Vernetzung des Wissensbestands
+- **[[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Area: Vault-Ausbau]]** *(laufend)* — Architektur, Dual-Engine-Setup (Antigravity + Gemini), Strukturierung & Workflow-Optimierung (integriert *Zettelkasten Aufbau*)
 - *(In Vorbereitung)* **Chrome-Add-on & KI-Programmieren** (`60-PARA/Projects/Chrome-Addon.md`)
 
 ---
@@ -81,3 +80,4 @@ updated: 2026-11-25 13:57:00
 - **[[99-System/Config/KI-Anweisungen|99-System/Config/KI-Anweisungen]]** — Verbindliche Regeln für alle KIs
 - **[[99-System/Skills/ZK-ingest|99-System/Skills/ZK-ingest]]** — Ingest-Workflow
 - **[[99-System/Skills/wiki-zip|99-System/Skills/wiki-zip]]** — Vault-Backup als ZIP
+- **[[99-System/Skills/wiki-cleanup|wiki-cleanup]]** — Deterministische Temp-Bereinigung (`_DELETE_ME_*`)

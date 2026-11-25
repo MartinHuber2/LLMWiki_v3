@@ -11,7 +11,7 @@ tags:
 - '[[John Tuzo Wilson]]'
 - '[[Wie Trilobiten den Wilson-Zyklus aufdeckten]]'
 - '[[Die acht Phasen des Wilson-Zyklus]]'
-- '[[There''s An Invisible Ocean Between These Fossils]]'
+- '[[There's An Invisible Ocean Between These Fossils]]'
 created: 2026-08-08
 updated: 2026-08-08
 ---

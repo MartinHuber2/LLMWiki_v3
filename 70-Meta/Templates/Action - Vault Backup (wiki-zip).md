@@ -1,0 +1,1 @@
+<%* await tp.user.run_wikizip(tp) -%>

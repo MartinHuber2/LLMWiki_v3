@@ -7,8 +7,8 @@ updated: 2026-08-25
 
 ## 20-Literature
 - [[20-Literature/Alpen (Froitzheim).md|Alpen (Froitzheim)]] ? Vorlesungsskript von N. Froitzheim zur Geologie, Tethys-Ozeanen und Deckenstruktur der Alpen.
-- [[20-Literature/Kultur- und Naturf?hrer Ennstal (In Flussrichtung).md|Kultur- und Naturf?hrer Ennstal (In Flussrichtung)]] ? Interdisziplin?res Kultur- und Naturregister des Ennstals von Radstadt bis Lauriacum/Enns.
-- [[20-Literature/Episode 8 - Die Enns als dynamisches ?kosystem ? Feuchtgebiete und modernes Flussraummanagement.md|Episode 8 - Die Enns als dynamisches ?kosystem ? Feuchtgebiete und modernes Flussraummanagement]] ? Achte Folge der Ennstal-Podcast-Reihe: Flussraummanagement, P?rgschachen Moor und St?rungs?kologie. (Literature Notes)
+- [[20-Literature/Kultur- und Naturführer Ennstal (In Flussrichtung).md|Kultur- und Naturführer Ennstal (In Flussrichtung)]] ? Interdisziplin?res Kultur- und Naturregister des Ennstals von Radstadt bis Lauriacum/Enns.
+- [[20-Literature/Episode 8 - Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md|Episode 8 - Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement]] ? Achte Folge der Ennstal-Podcast-Reihe: Flussraummanagement, Pürgschachen Moor und St?rungs?kologie. (Literature Notes)
 
 | Datei | Typ | Beschreibung |
 |---|---|---|
@@ -62,8 +62,8 @@ updated: 2026-08-25
 
 ## 30-Narrative
 - [[30-Narrative/Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen.md|Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen]] ? Synthese der alpinen Gebirgsbildung: Rifting, dreifache Subduktion und kontinentale Kollision.
-- [[30-Narrative/Die Kulturachse Ennstal ? Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor.md|Die Kulturachse Ennstal ? Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor]] ? Entwicklungsstrang des Ennstals von pr?historischen Schutz- und Almr?umen zum Industrie- und Kulturkorridor.
-- [[30-Narrative/Die Enns zwischen Fixierung und Revitalisierung ? Flussraummanagement im oberen Ennstal.md|Die Enns zwischen Fixierung und Revitalisierung ? Flussraummanagement im oberen Ennstal]] ? Synthese: Die Enns als System in Rekalibrierung zwischen infrastruktureller Fixierung und ?kologischer Revitalisierung. (Narrative Notes)
+- [[30-Narrative/Die Kulturachse Ennstal – Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor.md|Die Kulturachse Ennstal – Von der alpinen Schutz- und Bergbauzone zum metallurgischen Korridor]] ? Entwicklungsstrang des Ennstals von pr?historischen Schutz- und Almr?umen zum Industrie- und Kulturkorridor.
+- [[30-Narrative/Die Enns zwischen Fixierung und Revitalisierung – Flussraummanagement im oberen Ennstal.md|Die Enns zwischen Fixierung und Revitalisierung – Flussraummanagement im oberen Ennstal]] ? Synthese: Die Enns als System in Rekalibrierung zwischen infrastruktureller Fixierung und ?kologischer Revitalisierung. (Narrative Notes)
 
 | Datei | Beschreibung |
 |---|---|
@@ -133,17 +133,17 @@ updated: 2026-08-25
 - [[40-Permanent/Lauriacum.md|Lauriacum]] ? R?misches Legionslager und logistisches Drehkreuz an der M?ndung der Enns in die Donau.
 - [[40-Permanent/Eisenwurzen.md|Eisenwurzen]] ? Historische Montanregion der 'Schwarzen Grafen' zur Erzeugung und Veredelung steirischen Eisens.
 - [[40-Permanent/Trattenbacher Taschenfeitel.md|Trattenbacher Taschenfeitel]] ? 500-j?hrige UNESCO-Kulturerbe-Handwerkstradition der Feitel-Erzeugung mittels Wasserkraft.
-- [[40-Permanent/?blarn (Walchental-Bergbau).md|?blarn (Walchental-Bergbau)]] ? Hochspezialisiertes Montanrevier im Walchental f?r Kupferkies-R?stung, Verh?ttung und Vitriolerzeugung.
+- [[40-Permanent/Öblarn (Walchental-Bergbau).md|Öblarn (Walchental-Bergbau)]] ? Hochspezialisiertes Montanrevier im Walchental f?r Kupferkies-R?stung, Verh?ttung und Vitriolerzeugung.
 - [[40-Permanent/Ennsburg (Mandling).md|Ennsburg (Mandling)]] ? Mittelalterliche Grenzfestung und hoheitliche Pforte zu den Bergrevieren am Mandlingpass.
 - [[40-Permanent/Denkmalschutz und Flussrevitalisierung.md|Denkmalschutz und Flussrevitalisierung]] ? Spannungsfeld zwischen Flussdynamik und statischem Schutz arch?ologischer Bodendenkm?ler.
-- [[40-Permanent/?kologische Trittsteine.md|?kologische Trittsteine]] ? Biotopvernetzung zur Aufrechterhaltung der Konnektivit?t in fragmentierten Flusslandschaften.
+- [[40-Permanent/Ökologische Trittsteine.md|Ökologische Trittsteine]] ? Biotopvernetzung zur Aufrechterhaltung der Konnektivit?t in fragmentierten Flusslandschaften.
 - [[40-Permanent/Talbach (Schladming).md|Talbach (Schladming)]] ? Energetische und sediment?re Schnittstelle der Enns mit Bergbaualtlasten und Entwaldungsfolgen.
 - [[40-Permanent/Infrastrukturelle Fixierung der Enns.md|Infrastrukturelle Fixierung der Enns]] ? Einengung der Enns durch Bahn und B320 (Pass Mandling) und Fragmentierung der Auen.
-- [[40-Permanent/St?rungsereignisse als Motor der Nischenbildung.md|St?rungsereignisse als Motor der Nischenbildung]] ? ?kologisches Paradoxon: Katastrophale St?rungen als Quelle hoher biologischer Nischendichte.
-- [[40-Permanent/Biber als ?kosystem-Ingenieur.md|Biber als ?kosystem-Ingenieur]] ? Lebensraumgestaltung durch Biberbauten als Schl?ssel zur Auen-Biodiversit?t.
+- [[40-Permanent/Störungsereignisse als Motor der Nischenbildung.md|Störungsereignisse als Motor der Nischenbildung]] ? ?kologisches Paradoxon: Katastrophale St?rungen als Quelle hoher biologischer Nischendichte.
+- [[40-Permanent/Biber als Ökosystem-Ingenieur.md|Biber als Ökosystem-Ingenieur]] ? Lebensraumgestaltung durch Biberbauten als Schl?ssel zur Auen-Biodiversit?t.
 - [[40-Permanent/ReNatur Enns.md|ReNatur Enns]] ? Paradigmenwechsel zum kooperativen Flussraummanagement mit Auendynamik und Leitart Biber.
-- [[40-Permanent/Moorentw?sserung und Wiedervern?ssung.md|Moorentw?sserung und Wiedervern?ssung]] ? Mechanismen der Torfoxidation durch Entw?sserung und aktives hydrologisches Wiedervern?ssungsmanagement.
-- [[40-Permanent/P?rgschachen Moor.md|P?rgschachen Moor]] ? Talhochmoor im oberen Ennstal (Ramsar-Gebiet), zentral f?r Biodiversit?t und Kohlenstoffsequestrierung. (Permanent Notes)
+- [[40-Permanent/Moorentwässerung und Wiedervernässung.md|Moorentwässerung und Wiedervernässung]] ? Mechanismen der Torfoxidation durch Entw?sserung und aktives hydrologisches Wiedervern?ssungsmanagement.
+- [[40-Permanent/Pürgschachen Moor.md|Pürgschachen Moor]] ? Talhochmoor im oberen Ennstal (Ramsar-Gebiet), zentral f?r Biodiversit?t und Kohlenstoffsequestrierung. (Permanent Notes)
 
 | Datei | Tags | Beschreibung |
 |---|---|---|
@@ -233,7 +233,7 @@ updated: 2026-08-25
 | [[Nodal-Cilien]] | Biologie | Rotierende Härchen, deren Strömung die Lage links/rechts festlegt |
 | [[Nervensystem]] | Neurobiologie | Neuronennetz, das elektrische Signale überträgt; Gehirn-Vorstufe |
 | [[Neuronen-Netz]] | Neurobiologie | Neuronen und ihre Vernetzung |
-| [[Orden vom Goldenen Vlies]] | Geschichte | Habsburgischer Ritterorden |
+| Orden vom Goldenen Vlies | Geschichte | Habsburgischer Ritterorden |
 | [[Omomyoiden]] | Paläontologie, Mammalogie | Kleine eozäne Primaten, fast 40 Gattungen |
 | [[Ordnungen der Trilobiten]] | Paläontologie | Systematik der Trilobiten |
 | [[Ordovizium-Silur-Extinktion]] | Paläontologie | Massenaussterben ~445 Ma |
