@@ -11,7 +11,7 @@
       "imagesFromProperty": false,
       "imagesFromEmbeds": false,
       "imagesForAttachments": false,
-      "focus": false,
+      "focus": true,
       "shapes": false,
       "elements-stats": false,
       "names": false,
@@ -30,7 +30,7 @@
       "imagesFromProperty": false,
       "imagesFromEmbeds": false,
       "imagesForAttachments": false,
-      "focus": false,
+      "focus": true,
       "shapes": false,
       "elements-stats": false,
       "names": false,
@@ -90,26 +90,50 @@
   },
   "additionalProperties": {},
   "backupGraphOptions": {
-    "collapse-filter": false,
-    "search": "tag:#geowissenschaften/regionen/balkan  ",
+    "collapse-filter": true,
+    "search": "-file:/^all_notes/",
+    "localJumps": 2,
+    "localBacklinks": true,
+    "localForelinks": true,
+    "localInterlinks": true,
     "showTags": false,
     "showAttachments": false,
     "hideUnresolved": true,
-    "showOrphans": true,
-    "collapse-color-groups": false,
+    "collapse-color-groups": true,
     "colorGroups": [
       {
-        "query": "path:20-Literature  ",
+        "query": "path:50-MOC",
         "color": {
           "a": 1,
-          "rgb": 14701138
+          "rgb": 16753920
         }
       },
       {
-        "query": "path:30-Narrative  ",
+        "query": "path:40-Permanent",
         "color": {
           "a": 1,
-          "rgb": 255
+          "rgb": 3066993
+        }
+      },
+      {
+        "query": "path:30-Narrative",
+        "color": {
+          "a": 1,
+          "rgb": 3447003
+        }
+      },
+      {
+        "query": "path:20-Literature",
+        "color": {
+          "a": 1,
+          "rgb": 10181046
+        }
+      },
+      {
+        "query": "path:60-PARA",
+        "color": {
+          "a": 1,
+          "rgb": 1752220
         }
       }
     ],
@@ -118,13 +142,13 @@
     "textFadeMultiplier": 0,
     "nodeSizeMultiplier": 1,
     "lineSizeMultiplier": 1,
-    "collapse-forces": false,
-    "centerStrength": 0.314934099692796,
-    "repelStrength": 8.00614408879199,
-    "linkStrength": 0.886631651967099,
+    "collapse-forces": true,
+    "centerStrength": 0.518713248970312,
+    "repelStrength": 10,
+    "linkStrength": 1,
     "linkDistance": 250,
-    "scale": 0.6631367744415402,
-    "close": true
+    "scale": 1,
+    "close": false
   },
   "openInNewTab": true,
   "canonicalizePropertiesWithDataview": true,
@@ -135,33 +159,57 @@
       "engineOptions": {
         "colorGroups": [
           {
-            "query": "path:20-Literature  ",
+            "query": "path:50-MOC",
             "color": {
               "a": 1,
-              "rgb": 14701138
+              "rgb": 16753920
             }
           },
           {
-            "query": "path:30-Narrative  ",
+            "query": "path:40-Permanent",
             "color": {
               "a": 1,
-              "rgb": 255
+              "rgb": 3066993
+            }
+          },
+          {
+            "query": "path:30-Narrative",
+            "color": {
+              "a": 1,
+              "rgb": 3447003
+            }
+          },
+          {
+            "query": "path:20-Literature",
+            "color": {
+              "a": 1,
+              "rgb": 10181046
+            }
+          },
+          {
+            "query": "path:60-PARA",
+            "color": {
+              "a": 1,
+              "rgb": 1752220
             }
           }
         ],
-        "search": "tag:#geowissenschaften/regionen/balkan  ",
+        "search": "-file:/^all_notes/",
         "hideUnresolved": true,
         "showAttachments": false,
-        "showOrphans": true,
         "showTags": false,
+        "localBacklinks": true,
+        "localForelinks": true,
+        "localInterlinks": true,
+        "localJumps": 2,
         "lineSizeMultiplier": 1,
         "nodeSizeMultiplier": 1,
         "showArrow": false,
         "textFadeMultiplier": 0,
-        "centerStrength": 0.314934099692796,
+        "centerStrength": 0.518713248970312,
         "linkDistance": 250,
-        "linkStrength": 0.886631651967099,
-        "repelStrength": 8.00614408879199
+        "linkStrength": 1,
+        "repelStrength": 10
       },
       "toggleTypes": {
         "tag": [],
@@ -200,14 +248,42 @@
       "engineOptions": {
         "colorGroups": [
           {
-            "query": "path:30-Narrative ",
+            "query": "path:50-MOC",
             "color": {
               "a": 1,
-              "rgb": 255
+              "rgb": 16753920
+            }
+          },
+          {
+            "query": "path:40-Permanent",
+            "color": {
+              "a": 1,
+              "rgb": 3066993
+            }
+          },
+          {
+            "query": "path:30-Narrative",
+            "color": {
+              "a": 1,
+              "rgb": 3447003
+            }
+          },
+          {
+            "query": "path:20-Literature",
+            "color": {
+              "a": 1,
+              "rgb": 10181046
+            }
+          },
+          {
+            "query": "path:60-PARA",
+            "color": {
+              "a": 1,
+              "rgb": 1752220
             }
           }
         ],
-        "search": "path:30-Narrative OR path:40-Permanent  ",
+        "search": "(path:50-MOC OR path:40-Permanent OR path:30-Narrative) -file:/^all_notes/",
         "hideUnresolved": true,
         "showAttachments": false,
         "showOrphans": false,
@@ -219,7 +295,11 @@
         "centerStrength": 0.518713248970312,
         "linkDistance": 175,
         "linkStrength": 0.843463975592584,
-        "repelStrength": 11.3854460670021
+        "repelStrength": 11.3854460670021,
+        "localJumps": 2,
+        "localBacklinks": true,
+        "localForelinks": true,
+        "localInterlinks": true
       }
     },
     {
@@ -243,21 +323,42 @@
       "engineOptions": {
         "colorGroups": [
           {
-            "query": "path:20-Literature  ",
+            "query": "path:50-MOC",
             "color": {
               "a": 1,
-              "rgb": 14048348
+              "rgb": 16753920
             }
           },
           {
-            "query": "path:30-Narrative  ",
+            "query": "path:40-Permanent",
             "color": {
               "a": 1,
-              "rgb": 255
+              "rgb": 3066993
+            }
+          },
+          {
+            "query": "path:30-Narrative",
+            "color": {
+              "a": 1,
+              "rgb": 3447003
+            }
+          },
+          {
+            "query": "path:20-Literature",
+            "color": {
+              "a": 1,
+              "rgb": 10181046
+            }
+          },
+          {
+            "query": "path:60-PARA",
+            "color": {
+              "a": 1,
+              "rgb": 1752220
             }
           }
         ],
-        "search": "path:30-Narrative OR path:40-Permanent  OR path:20-Literature  ",
+        "search": "(path:50-MOC OR path:40-Permanent OR path:30-Narrative OR path:20-Literature) -file:/^all_notes/",
         "hideUnresolved": true,
         "showAttachments": false,
         "showOrphans": false,
@@ -269,7 +370,11 @@
         "centerStrength": 0.518713248970312,
         "linkDistance": 175,
         "linkStrength": 0.843463975592584,
-        "repelStrength": 11.3854460670021
+        "repelStrength": 11.3854460670021,
+        "localJumps": 2,
+        "localBacklinks": true,
+        "localForelinks": true,
+        "localInterlinks": true
       }
     }
   ],

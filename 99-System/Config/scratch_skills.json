@@ -36,6 +36,12 @@
     "body_snippet": "# Graph Colorize — Color-code the Obsidian Graph View  You are rewriting `$OBSIDIAN_VAULT_PATH/.obsidian/graph.json` so Obsidian's graph view tints nodes by tag, folder, or visibility.  Obsidian stores graph settings in `<vault>/.obsidian/graph.json`. The `colorGroups` array is a list of `{query, co"
   },
   {
+    "folder": "handoff",
+    "name": "handoff",
+    "desc": "Save the current Antigravity session state as a structured handoff Markdown note in 99-System/Handoff_Aktuell.md so work can continue seamlessly on another PC via Google Drive. Use when the user types '/handoff', 'handoff', or wants to save their current progress for switching computers.",
+    "body_snippet": "# Session Handoff — Save State for PC Switch\n\nCreate or overwrite `99-System/Handoff_Aktuell.md` with the current session state so work can resume on another PC via Google Drive.\n\n## Format\nUse exact YAML frontmatter (`type: session-handoff`, `date: YYYY-MM-DD`, `source_pc`, `status: open`) followed by four concise sections:\n1. **Ziel & Kontext** (goal of the current session)\n2. **Bereits erledigt & verifiziert** (modified/created files, executed commands, verified outcomes)\n3. **Offene Punkte & nächster unmittelbarer Schritt** (exact next step to execute on the target PC)\n4. **Wichtige Hinweise / Stolpersteine** (paths, open errors, dependencies, things not to repeat)\n\nConfirm once `99-System/Handoff_Aktuell.md` is written."
+  },
+  {
     "folder": "hermes-history-ingest",
     "name": "hermes-history-ingest",
     "desc": "Ingest Hermes agent history into the Obsidian wiki. Use this skill when the user wants to mine their past Hermes sessions for knowledge, import their ~/.hermes folder, extract insights from previous Hermes conversations, or says things like \"process my Hermes history\", \"add my Hermes memories to the wiki\", \"ingest ~/.hermes\", or \"what have I worked on in Hermes\". Also triggers when the user mentions Hermes memories, Hermes sessions, ~/.hermes/memories, or Hermes skill logs.",
@@ -76,6 +82,12 @@
     "name": "pi-history-ingest",
     "desc": "Ingest Pi coding agent session history into the Obsidian wiki. Use this skill when the user wants to mine their past Pi sessions for knowledge, import their ~/.pi/agent/sessions folder, extract insights from previous coding sessions, or says things like \"process my Pi history\", \"add my Pi sessions to the wiki\", \"ingest ~/.pi\", or \"what have I worked on in Pi\". Also triggers when the user mentions Pi sessions, Pi agent history, ~/.pi/agent/sessions, or Pi conversation logs.",
     "body_snippet": "# Pi History Ingest — Session Mining  You are extracting knowledge from the user's Pi coding agent sessions and distilling it into the Obsidian wiki. Pi sessions are stored as structured JSONL with a tree layout — your job is to follow the active branch, extract durable knowledge, and compile it.  *"
+  },
+  {
+    "folder": "resume",
+    "name": "resume",
+    "desc": "Resume an Antigravity session on a new PC by reading 99-System/Handoff_Aktuell.md and 99-System/Config/KI-Anweisungen.md. Use when the user types '/resume', 'resume', or wants to continue work from another PC.",
+    "body_snippet": "# Session Resume — Continue from Handoff\n\n1. Read `99-System/Handoff_Aktuell.md` and `99-System/Config/KI-Anweisungen.md`.\n2. Summarize the current state in max. 3 concise sentences.\n3. Immediately start executing Section 3 (nächster unmittelbarer Schritt) from the handoff file.\n4. Once all open points from the handoff are completed, set `status: done` in `99-System/Handoff_Aktuell.md`."
   },
   {
     "folder": "session-brain",

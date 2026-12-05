@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "-file:/^all_notes/",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,17 +8,38 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:20-Literature  ",
+      "query": "path:50-MOC",
       "color": {
         "a": 1,
-        "rgb": 14701138
+        "rgb": 16753920
       }
     },
     {
-      "query": "path:30-Narrative  ",
+      "query": "path:40-Permanent",
       "color": {
         "a": 1,
-        "rgb": 255
+        "rgb": 3066993
+      }
+    },
+    {
+      "query": "path:30-Narrative",
+      "color": {
+        "a": 1,
+        "rgb": 3447003
+      }
+    },
+    {
+      "query": "path:20-Literature",
+      "color": {
+        "a": 1,
+        "rgb": 10181046
+      }
+    },
+    {
+      "query": "path:60-PARA",
+      "color": {
+        "a": 1,
+        "rgb": 1752220
       }
     }
   ],

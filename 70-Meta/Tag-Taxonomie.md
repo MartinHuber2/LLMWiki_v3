@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-17 13:23:00
-updated: 2026-08-18 00:00:00
+updated: 2026-12-05 08:40:00
 ---
 
 # Tag-Taxonomie — LLMWiki_V4
@@ -65,6 +65,12 @@ Die folgenden Stamm-Domains bilden die Fachstruktur des Vaults. Neue Sub-Tags we
 * `gesellschaft/digitalisierung`
 * `gesellschaft/politik`
 * `gesellschaft/soziologie`
+
+### `informatik/`
+* `informatik/ki`
+* `informatik/ki/agenten`
+* `informatik/wissensmanagement`
+* `informatik/softwarearchitektur`
 
 ### `meta/`
 * `meta/skill`

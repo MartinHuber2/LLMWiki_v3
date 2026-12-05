@@ -1,9 +1,13 @@
 ---
 title: Hot Cache
-updated: 2026-08-25 00:00:00
+updated: 2026-12-05 09:15:00
 ---
 ## Recent Activity
 
+- 2026-12-05: ZK-ingest — Ingest von 'Der echte Weg zum Second Brain Ohne Programmieren. Vergiss Obsidian.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 7 Permanent-Notes + 4 Updates. Themen: 5-Bausteine-Architektur, qmd-Hybridsuche, Superpowers-Spec, Brain-First-Leiter, 52-Konflikte-Test, 50-%-Token-Benchmark, ChatGPT-UI-Mockups.
+- 2026-12-05: ZK-ingest — Ingest von 'Obsidian + Claude Code So baust du dein zweites Gehirn.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 5 Permanent-Notes + 4 Updates. Themen: Compound-Effekt, 8-Ordner-System, Claudian+Kepano-Skills, Onboarding-`CLAUDE.md`.
+- 2026-12-05: ZK-ingest — Ingest von '18 Tips to Set Up Your Ultimate AI Second Brain for 2027.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 6 neue Permanent-Notes + 6 Updates. Themen: 80/20-Brain-Dump, `AGENTS.md` <200 Zeilen, Operator/Optimizer, Team-Rechte, Business-First-Direktive.
+- 2026-12-05: ZK-ingest — Ingest von 'How the CEO of Obsidian Takes his Notes (Underrated Genius).md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 5 Permanent-Notes + 1 Update. Themen: File over App (Kepano), Properties+Bases statt Ordner, Composable Templates, Evergreen & 1–7-Rating.
 - 2026-10-10: ZK-ingest ? Ingest von 'Alpen.pdf' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 6 Permanent-Notes (8 Seiten): Alpine Orogenese (Adria/Europa Kollision), Piemont-Ligurischer Ozean, Valais-Ozean, Ophiolithe, Zentralostalpin, Unterostalpin. Updates: N?rdliche Kalkalpen, Meliata-Ozean. Manifest: 35 Sources.
 - 2026-10-10: ZK-ingest ? Ingest von 'Kultur- und Naturführer Ennstal (In Flussrichtung).md' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 5 Permanent-Notes (7 Seiten): Ennsburg Mandling, ?blarn Walchental-Bergbau, Trattenbacher Taschenfeitel (UNESCO), Eisenwurzen (Hammerherren), Lauriacum (Enns). Manifest: 34 Sources.
 - 2026-10-10: ZK-ingest ? Ingest von 'Episode 8_ Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md' (Waiting_For_Ingestion -> 10-Raw). 1 Literature-, 1 Narrative- und 9 Permanent-Notes (11 Seiten): P?rgschachen Moor, ReNatur Enns (Biber), St?rungs?kologie (Knallwand), Infrastrukturelle Fixierung (Mandling/B320), Talbach (Bergbaualtlast), Moorentw?sserung, Trittsteine, Denkmalschutz. Manifest: 33 Sources.

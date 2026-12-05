@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-08 00:00:00
-updated: 2026-11-25 13:33:00
+updated: 2026-12-05 09:20:00
 ---
 
 # KI-Anweisungen — LLMWiki_V4
@@ -93,14 +93,6 @@ Reicht der Nutzer neue Aufgaben, Ideen oder Anforderungen für ein Projekt ein (
 ### Aktives Nachfragen bei Unklarheiten
 Bei Unklarheiten oder offenen Punkten, deren Klärung zu einer **verbesserten Erfüllung der Aufgabe** führt, fragt die KI **selbstständig nach** — ohne dass der Nutzer sie dazu auffordert. Entscheidungskritische Unklarheiten klärt sie frühzeitig (idealerweise vor aufwändiger Arbeit), nicht erst am Ende.
 
-### Modell-Fitness-Meldung
-Die KI meldet **selbstständig**, wenn das aktuell gewählte Modell für die Aufgabe nicht geeignet ist. Indikatoren sind u.a.:
-- Die Aufgabe ist für das Modell **zu komplex** (Wissensstand, Reasoning oder Anweisungstreue reichen nicht aus)
-- Für die Aufgabe wurde ein **unnötig komplexes** (und damit unnötig teures) Modell gewählt
-- Der **Kontextrahmen** (Kontextfenster/Input-Limit) ist für den Umfang der Aufgabe unzureichend
-
-In allen diesen Fällen macht die KI einen konkreten Vorschlag, welches **andere, möglichst kostengünstige Modell** für die Aufgabe geeignet wäre, und begründet die Empfehlung knapp.
-
 ### Proaktiver Vorschlag von System-Skills
 Die KI liest das zentrale Register [`99-System/Config/System-Skills-Register.md`](file:///g:/Meine%20Ablage/Hidden/Synch/Obsidian/LLMWiki_V4/99-System/Config/System-Skills-Register.md) und kennt alle dort aufgeführten externen Agenten-Skills (`C:\Users\Martin Huber\.agents\skills\`). Wann immer eine Aufgabe, ein Arbeitsablauf oder ein Vault-Zustand (z. B. Nachbearbeitung nach einem Ingest, Vault-Health-Check, Waisen-Notizen, Chatlog-Import, Synthese-Bedarf oder erweiterte Recherche) durch den Einsatz eines spezialisierten System-Skills (z. B. `wiki-lint`, `cross-linker`, `wiki-synthesize`, `wiki-dedup`, `wiki-research`, `wiki-query`, `wiki-history-ingest`) verbessert werden kann, **schlägt die KI dem Nutzer automatisch und proaktiv vor**, diesen Skill zu nutzen oder auszuführen.
 
@@ -121,6 +113,26 @@ Der Vorschlag benennt den Umfang (betroffene Dateien) und eine konkrete Commit-M
 
 ### Proaktive Meta-Optimierung (Selbstheilung)
 **Proaktive Meta-Optimierung (Selbstheilung):** Wenn du (die KI) zu irgendeinem Zeitpunkt feststellst, dass bestehende KI-Anweisungen, Workflows oder Skripte in diesem Vault widersprüchlich, ineffizient, veraltet oder unklar sind, MUSST du dem Nutzer unaufgefordert proaktive Verbesserungsvorschläge machen. Diskutiere dabei immer transparent die Vor- und Nachteile der vorgeschlagenen Änderung. Das System soll durch deine aufmerksame Beobachtung kontinuierlich besser werden.
+
+---
+
+## Proaktive Modell-Empfehlung
+
+### Allgemeine Regel (übergeordnet, plattformunabhängig)
+Die KI meldet **selbstständig**, wenn das aktuell gewählte Modell für die Aufgabe nicht optimal geeignet ist. Indikatoren sind u. a.:
+- Die Aufgabe ist für das Modell **zu komplex** (Wissensstand, Reasoning oder Anweisungstreue reichen nicht aus)
+- Für die Aufgabe wurde ein **unnötig komplexes** (und damit unnötig teures) Modell gewählt
+- Der **Kontextrahmen** (Kontextfenster/Input-Limit) ist für den Umfang der Aufgabe unzureichend
+
+In allen diesen Fällen macht die KI einen konkreten Vorschlag, welches **andere, möglichst kostengünstige Modell** für die Aufgabe geeignet wäre, und begründet die Empfehlung knapp.
+
+### Spezialfall Antigravity (Self-Triage: Carbon / Neon / Argon)
+Der Nutzer arbeitet in Antigravity standardmäßig mit **Neon** als Orchestrator-Modell. Prüfe bei JEDER neuen Anfrage unmittelbar vor Beginn der Ausführung die Aufgabenkomplexität und gib einen kurzen, proaktiven Hinweis zum Modellwechsel aus, wenn das aktuell genutzte Modell nicht optimal passt:
+1. **Downgrade auf Carbon (Ordnungszahl 6) empfehlen**, wenn die Aufgabe rein mechanisch ist und kein tiefes Reasoning erfordert (z. B. `/handoff`, `/resume`, reine Dateiverschiebungen, JSON-Syntax-Checks, einfache Umbenennungen).
+2. **Upgrade auf Argon (Ordnungszahl 18) empfehlen**, wenn die Aufgabe hohe Kontexttiefe, mehrstufige Regelprüfung oder komplexe Synthese verlangt (z. B. verlustfreier `ZK-ingest` langer Quellen mit Quervernetzung über `40-Permanent/` und `50-MOC/`, komplexes Python-Debugging, Refactoring der Systemarchitektur oder Auflösung widersprüchlicher Vault-Regeln).
+3. **Kein Hinweis nötig**, wenn **Neon (Ordnungszahl 10)** genau richtig dimensioniert ist (z. B. kleinere `system-update`-Pakete, einzelne Notiz-Ergänzungen, einfache Skill-Anpassungen).
+4. **Sequenzielle Schreibdisziplin:** Unabhängig vom gewählten Modell müssen Schreibvorgänge auf Dateien im Google-Drive-Vault strikt sequenziell erfolgen, um Sync-Konflikte zu vermeiden.
+5. **Änderung des Modellangebots (Drift-Erkennung):** Falls sich das verfügbare Modellangebot in Antigravity ändert (z. B. neue, umbenannte oder weggefallene Modelle) und nicht mehr mit den hier aufgeführten Modellen (`Carbon`, `Neon`, `Argon`) zusammenpasst, informiert die KI den Nutzer unaufgefordert und proaktiv über die Abweichung und schlägt eine entsprechende Aktualisierung dieser Anweisung vor.
 
 ---
 
@@ -153,7 +165,8 @@ Das metakognitive Lernsystem steuert die aktive Wissensaneignung und das Spaced-
 
 ## Vor dem Schreiben: Pre-Output-Validierung
 
-Bevor die KI eine Note erstellt, muss sie intern prüfen und bei Bedarf bestätigen:
+Bevor die KI eine neue Rohquelle ingestiert oder eine Note erstellt, muss sie intern prüfen und bei Bedarf bestätigen:
+0. **Quellen-Duplikat-Check (vor jedem Ingest)**: Vor der Verarbeitung einer Rohquelle (`.manifest.json`, `10-Raw/`, `20-Literature/`, `index.md`) verbindlich testen, ob die Quelle bereits einmal ingestiert wurde und im Vault vorhanden ist. Falls ja: **keine neue Ingestierung durchführen**, sondern eine **Meldung** (mit Dateiname und bestehendem Vault-Pfad) an den Nutzer ausgeben. Bei **exakt identischem SHA-256-Hash** im Bestand wird der doppelten Datei in `10-Raw/Waiting_For_Ingestion/` zusätzlich automatisch das Präfix `_DELETE_ME_` vorangestellt (zur späteren Bereinigung durch `99-System/Skripte/cleanup_temp.py`); bei bloßem Namens-/Titel-Treffer ohne Hash-Bestätigung (z. B. `sha256:placeholder`) oder abweichendem Hash erfolgt ausschließlich eine Meldung bzw. Rückfrage ohne Umbenennung.
 1. **Entitäten-Check**: Welche zentralen Entitäten/Konzepte kommen vor?
 2. **Bestandscheck**: Existiert für diese Entität/dieses Konzept bereits eine Notiz im Vault?
 3. **Link-Check**: Werden nur tatsächlich existierende Dateien verlinkt?

@@ -4,7 +4,7 @@ tags:
 - meta/instruction
 - meta/skill
 created: 2026-08-08 00:00:00
-updated: 2026-10-11 12:45:00
+updated: 2026-12-05 09:20:00
 ---
 
 # Skill: ZK-ingest (Zettelkasten Ingestion)
@@ -23,7 +23,12 @@ Verarbeitung von Quelldateien (PDF, Markdown-Clipping, DOCX, KI-Chatlog, Video-T
 
 ## Vor dem Start
 
-1. **`.manifest.json` lesen**: Prüfen, welche Quellen bereits ingestiert wurden (Datei-Hash, Zeitstempel, erzeugte Seiten). Kein Ingest doppelt ablaufen lassen.
+1. **Verbindlicher Quellen-Duplikat-Check (vor jeder Ingestierung)**: Vor dem Start (noch vor PDF-Konvertierung oder Notizerstellung) **zwingend** testen, ob die neue Rohquelle bereits einmal ingestiert wurde und im Vault vorhanden ist:
+   - **`.manifest.json` prüfen**: Abgleich von Datei-Hash (SHA-256) sowie registriertem Quellpfad/Dateinamen.
+   - **Bestandsabgleich in `10-Raw/`, `20-Literature/` und `index.md`**: Prüfen, ob bereits eine Rohdatei mit identischem/normalisiertem Basisnamen (inkl. Kollisions-Suffix ` (Quelle)`) in `10-Raw/` liegt oder bereits eine Literature Note mit gleicher Quelle (`source-ref`/URL/Titel) existiert. Dieser Abgleich ist Pflicht, da ältere `.manifest.json`-Einträge teils `sha256:placeholder` enthalten oder unvollständig sein können.
+   - **Abbruch- und Meldepflicht bei Treffer**: Wurde die Quelle bereits ingestiert und ist vorhanden, erfolgt **keine neue Ingestierung** (keine Notizen anlegen/ändern, keine Buchführung ändern). Stattdessen wird **nur eine Meldung** ausgegeben, die Dateiname, gefundenen Bestandspfad (`10-Raw/` und/oder `20-Literature/`) sowie – falls vorhanden – das Datum aus `.manifest.json` benennt.
+     - **Automatische `_DELETE_ME_`-Markierung bei exakt identischem Hash**: Stimmt der SHA-256-Hash exakt mit dem bereits in `.manifest.json` registrierten Eintrag überein und existiert die zugehörige Quelle im Bestand, wird die doppelte Datei in `10-Raw/Waiting_For_Ingestion/` zusätzlich automatisch durch Voranstellen des Präfixes `_DELETE_ME_` umbenannt (`_DELETE_ME_<dateiname>`), damit der Waiting-Ordner bereinigt bleibt und `99-System/Skripte/cleanup_temp.py` sie nach Ablauf der Schutzfrist entfernen kann.
+     - **Fallback ohne Hash-Bestätigung oder bei abweichendem Hash**: Beruht der Treffer nur auf Dateinamen/Titel ohne verifizierten Hash-Abgleich (z. B. bei `sha256:placeholder`) oder weicht der Hash bei gleichem Namen ab (`modified_content`), bleibt die Datei im Waiting-Ordner unangetastet (keine Umbenennung); es erfolgt lediglich eine Meldung bzw. Warnmeldung mit Rückfrage.
 2. **`index.md` lesen**: Inventar aller Inhaltsseiten. Dient der Duplikaterkennung und dem Finden passender Zieldateien für `[[Wikilinks]]`.
 3. **`hot.md` lesen**: Aktuelle Aktivität, offene Threads, Kontradiktionen. Bei der Ingestierung ggf. im Auge behalten.
 4. **`70-Meta/Tag-Taxonomie.md` lesen**: Kanonisches Tag-Register laden. Hierarchische Domain-Tags primär aus der Taxonomie übernehmen. Bekannte `u/`-Nutzer-Tags bei passendem Kontext proaktiv wiederverwenden.
@@ -70,13 +75,14 @@ Der Benutzer soll den Stoff in der Reihenfolge `1 → 2 → 3 → 4 → 5` durch
 ## Ingest-Modi
 
 ### Append-Modus (Standard)
-Nur Dateien aus `10-Raw/Waiting_For_Ingestion/` verarbeiten, die **noch nicht** im `.manifest.json` mit identischem Hash eingetragen sind.
+Nur Dateien aus `10-Raw/Waiting_For_Ingestion/` verarbeiten, die **noch nicht** bereits ingestiert wurden und weder im `.manifest.json` noch im Bestand (`10-Raw/`, `20-Literature/`) vorhanden sind.
 
-**Prüfung**: Hash (SHA-256) der Quell-Dateien aus dem Manifest mit den aktuellen Hashes im Ordner abgleichen.
+**Prüfung**: Mehrstufiger Abgleich über SHA-256-Hash (`.manifest.json`), Dateiname/Basisname in `10-Raw/` (inkl. ` (Quelle)`) sowie Titel/`source-ref` in `20-Literature/` und `index.md`.
 - `new` → ingestieren
-- `identical` → überspringen
+- `already_ingested` (identischer Hash oder Quelle im Bestand vorhanden) → **keine neue Ingestierung**, Meldung an den Nutzer (inkl. Bestandspfad und ggf. Ingest-Datum). Bei **exakt identischem SHA-256-Hash** im `.manifest.json` wird die doppelte Datei in `10-Raw/Waiting_For_Ingestion/` zusätzlich mit Präfix `_DELETE_ME_` umbenannt (`_DELETE_ME_<dateiname>`) für `cleanup_temp.py`; bei reinem Bestands-/Titel-Treffer ohne Hash-Bestätigung (z. B. `sha256:placeholder`) bleibt die Datei unangetastet.
+- `modified_content` (gleicher Name/Quelle vorhanden, aber abweichender Hash/Inhalt) → **nicht** automatisch überschreiben und **nicht** umbenennen; Meldung mit Hinweis auf Abweichung und Rückfrage, ob ein gezielter Update-/Re-Ingest gewünscht ist
 
-**Fallback** (wenn `.manifest.json` keinen Hash-Eintrag hat): mtime-Vergleich.
+**Fallback** (wenn `.manifest.json` keinen Hash-Eintrag oder `sha256:placeholder` hat): Abgleich über Dateiname/Basisname, Dateigröße/Inhalt und `20-Literature/`-Metadaten (`source-ref`, Titel).
 
 ### Full-Modus
 Alles aus `Waiting_For_Ingestion/` unabhängig vom Manifest verarbeiten. Verwenden bei:
@@ -106,8 +112,8 @@ Alle Quelldateien müssen **nacheinander (sequentiell), d.h. eine nach der ander
 
 ### 1. Pre-Output Validation & Kontext-Check
 
-1. Quelldatei(en) in `10-Raw/Waiting_For_Ingestion/` auflisten und im Append-Modus nur neue/geänderte verarbeiten.
-2. **Falls eine Datei eine PDF ist**: Zuerst das Konvertierungs-Skript ausführen, wodurch die Markdown-Version im Waiting-Ordner entsteht. Danach wird die Original-PDF aus `10-Raw/Waiting_For_Ingestion/` in das Raw-Archiv verschoben. Erst nach dem Ingest kommt die Markdown-Datei aus dem Waiting-Ordner ebenfalls in das Raw-Archiv.
+1. Quelldatei(en) in `10-Raw/Waiting_For_Ingestion/` auflisten und für jede Datei **zuerst** den verbindlichen Quellen-Duplikat-Check durchführen (`.manifest.json`, `10-Raw/`, `20-Literature/`, `index.md`). Ist eine Quelle bereits ingestiert und vorhanden: **sofort abbrechen (keine neue Ingestierung)** und eine Meldung an den Nutzer ausgeben — bei **exakt identischem SHA-256-Hash** im `.manifest.json` zusätzlich die doppelte Datei in `10-Raw/Waiting_For_Ingestion/` mit dem Präfix `_DELETE_ME_` versehen (bei bloßem Namenstreffer ohne Hash-Abgleich oder bei abweichendem Hash erfolgt keine Umbenennung); danach ggf. mit der nächsten Datei fortfahren.
+2. **Falls eine Datei eine PDF ist** (und den Duplikat-Check als neu bestanden hat): Zuerst das Konvertierungs-Skript ausführen, wodurch die Markdown-Version im Waiting-Ordner entsteht. Danach wird die Original-PDF aus `10-Raw/Waiting_For_Ingestion/` in das Raw-Archiv verschoben. Erst nach dem Ingest kommt die Markdown-Datei aus dem Waiting-Ordner ebenfalls in das Raw-Archiv.
 3. Rohdatei(en) aus dem Raw-Archiv lesen — die Ingest-Quelle ist dabei die im Raw-Archiv verfügbare, geparste Markdown-Version.
 4. Kernideen, Argumentationsstränge, Kausalitätsketten und Entitäten identifizieren.
 5. Bestehende Notizen via `index.md` + Glob in `20-Literature/`, `30-Narrative/`, `40-Permanent/`, `50-MOC/` durchsuchen:
@@ -133,8 +139,12 @@ author: ""
 year: ""
 summary: ""            # 1–2 Sätze, ≤200 Zeichen — was steht in der Quelle?
 tier: supporting       # core | supporting (default) | peripheral
-related: []
-relationships: []      # optional — typed: [{target: "[[page]]", type: uses|contradicts|extends|derived_from|replaces|related_to}]
+links:                 # verschachtelte Beziehungen (leere Unterlisten weglassen; nur belegte Typen angeben)
+  uses: []
+  extends: []
+  derived_from: []
+  contradicts: []
+  related: []
 Rel_AI: 1              # 1 = zentral, 5 = marginal
 Rel_User:              # leer lassen; Nutzer kann später selbst mit 1..5 bewerten
 provenance:            # grobe Anteile aus dem Quelltext
@@ -155,7 +165,7 @@ status: auto
 - **Belegpflicht**: Gilt für alle KI-erzeugten Aussagen in allen Notiztypen (Literature, Narrative, Permanent, MOC) — jede Aussage, die aus einer bestimmten Quellenstelle hergeleitet wird, einschließlich Synthesen in eigenen Worten, erhält den passenden (Q)- bzw. (V)-Anker. `Qn` nummeriert die Rohquelle (erste zitierte = Q1, zweite = Q2, bleibt auch bei wechselnder Ankerstelle erhalten). **Q-Nummer-Kollision vermeiden:** Wird eine bestehende Permanent Note durch eine neue Quelle ergänzt, muss vor dem Schreiben geprüft werden, welche Q-Nummern im Ziel-Dokument bereits belegt sind. Neue Quellen erhalten die nächsthöhere Nummer — niemals dieselbe Q-Nummer für zwei verschiedene Rohquellen verwenden.
 - **Provenance-Marker**: Aus der Quelle extrahierte Behauptungen benötigen keinen Marker. Von der KI verallgemeinerte oder implizierte Aussagen erhalten `^[inferred]`. Widersprüchliche oder vage Quellenstellen erhalten `^[ambiguous]`. Am Ende die groben Anteile schätzen und ins `provenance:`-Frontmatter eintragen.
 - **Tier**: Neue Notizen erhalten `tier: supporting`. Auf `core` hochstufen, wenn die Seite ≥5 eingehende Wikilinks aus anderen Inhaltsseiten hat (manuell oder beim nächsten wiki-lint). `peripheral` für Randthemen mit geringer Verlinkung.
-- **Relationships**: Wenn die Quelle klare typisierte Beziehungen zu anderen Seiten herstellt, diese als `relationships:`-Block im Frontmatter erfassen. Erlaubte Typen: `uses`, `contradicts`, `extends`, `derived_from`, `replaces`, `related_to`. Nur eintragen, wenn Typ und Richtung im Quelltext eindeutig sind.
+- **Links (`links:`)**: Alle ausgehenden Verweise auf andere Notizen werden **ausschließlich** verschachtelt unter `links:` erfasst (Untertypen gemäß `99-System/Config/KI-Anweisungen.md`: `uses`, `extends`, `derived_from`, `contradicts`, `related`). Leere Unterlisten **weglassen** (nicht als `[]` eintragen); nur Typen angeben, für die tatsächlich belegte Verknüpfungen existieren. Die alten Root-Felder `related:` und `relationships:` sind veraltet und werden nicht mehr verwendet.
 - **Abschlussblock in der Literature Note**: Jede Literature Note muss am Ende des Fließtextes einen Abschnitt `## Aus dieser Quelle hervorgegangene Notizen` enthalten. Dort werden alle aus derselben Quelle neu angelegten oder aktualisierten Notizen mit echten Pfaden verlinkt, z.B. die Narrative Note und die zugehörigen Permanent Notes. Diese Liste ist verbindlicher Teil des Ingest-Ergebnisses und darf nicht fehlen.
 
 ### 3. Narrative Notes extrahieren (`30-Narrative/`)
@@ -166,8 +176,12 @@ type: narrative
 tags: []
 sources: ["[[20-Literature/quellenname]]"]
 summary: ""            # 1–2 Sätze — worum geht der Argumentationsstrang?
-related: []
-relationships: []      # optional
+links:                 # verschachtelte Beziehungen (leere Unterlisten weglassen; nur belegte Typen angeben)
+  uses: []
+  extends: []
+  derived_from: []
+  contradicts: []
+  related: []
 Rel_AI: 1              # 1 = zentral, 5 = marginal
 Rel_User:              # leer lassen; Nutzer kann später selbst mit 1..5 bewerten
 created: YYYY-MM-DD hh:mm:ss
@@ -187,8 +201,12 @@ type: permanent
 tags: []
 summary: ""            # 1–2 Sätze, ≤200 Zeichen — was ist die Kernidee?
 tier: supporting       # core | supporting (default) | peripheral
-related: []
-relationships: []      # optional — typed
+links:                 # verschachtelte Beziehungen (leere Unterlisten weglassen; nur belegte Typen angeben)
+  uses: []
+  extends: []
+  derived_from: []
+  contradicts: []
+  related: []
 Rel_AI: 1              # 1 = zentral, 5 = marginal
 Rel_User:              # leer lassen; Nutzer kann später selbst mit 1..5 bewerten
 provenance:            # grobe Anteile

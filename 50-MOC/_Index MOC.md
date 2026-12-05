@@ -40,6 +40,7 @@ updated: 2026-08-08 00:00:00
 - [[Ausseerland]] — Regionalgeschichte der Steiermark: Bad-Aussee-Anomalie, Höhlenbären, Michlhallberg
 - [[Kulturgeschichte des Ausseerlandes]] — Kulturgeschichte: Sommerfrische, Wiener Moderne, Fasching, Volksmusik, Architektur, Arisierung
 - [[Salinenlogistik und Montangeschichte]] — Salz- und Holzlogistik: Soleleitung, Hallamtsordnung, Reiflinger Rechen, Salzbergwerk Altaussee, Sonderauftrag Linz
+- [[KI-Wissensmanagement und LLM-Wikis]] — Informatik/Wissensmanagement: Karpathys LLM-Wiki, OKF, Agenten-Steuerung, PKM-Architekturen
 
 ---
 

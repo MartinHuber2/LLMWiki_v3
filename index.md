@@ -1,6 +1,6 @@
 ---
 title: Vault-Index
-updated: 2026-08-25 00:00:00
+updated: 2026-12-05 09:15:00
 ---
 
 # Vault-Index
@@ -59,6 +59,15 @@ updated: 2026-08-25 00:00:00
 | [[Natur, Raum und Geschichte am Ennsfluss – Podcast-Übersicht]] | sonstiges | Projektübersicht der Podcast-Reihe über Natur, Raum und Geschichte am Ennsfluss, die die Enns als gestaltenden Akteur in Geomorphologie, Archäologie und Humangeographie analysiert |
 | [[Episode 5 - Wehrhafte Reichsgrenzen – Die befestigten Städte Radstadt und Steyr]] | ai-chat | Mittelalterliche Ringmauern (Radstadt, Spornstadt Steyr): Doppelturmtore, Wachtürme, Rundtürme, schmale/breite Mauern, Opus spicatum, Babenberger-Ostarrîchi (Ennstal) |
 | [[Episode 6 - Das Recht und der Zorn der Knappen - Schladminger Bergbau und Bauernkrieg 1525]] | ai-chat | Schladminger Bergbrief 1408, Metallurgie (Reichbleischmelzen, Saigern), süddeutsches Kapital, Bauernkrieg 1525, Niederbrennen Schladmings, Gabbrief 1526 (Ennstal) |
+| [[LLM Wiki in Obsidian Ohne das wird es Datenmüll]] | video | Live-Aufbau eines Obsidian-LLM-Wikis nach Karpathys 3-Schichten-Konzept und Googles OKF mit Claude Code |
+| [[SO baust du dir ein SECOND BRAIN 🧠 mit KI (6 Schritte)]] | video | Praxis-Tutorial zu Karpathys LLM-Wiki in 6 Schritten ohne Programmierung (Ingest/Query/Lint, Single Source of Truth) |
+| [[Build an Obsidian BACKEND Not a Second Brain!]] | video | Eric Michaud: Obsidian als Agenten-Backend mit Human/Machine-Split, Frontmatter-Datenbank, API-Kollektoren und Findings |
+| [[Can Gemini Run Skills Stored in Gemini Notebook]] | video | Thoughts Brewing: Auslagerung von Skills nach Gemini Notebook gegen das 100-Skill-Limit inkl. Dateiformat-Adaption |
+| [[I Built a Second Brain That Organises Itself (and you can too!)]] | video | Paul O'Malley: Selbstorganisierendes Second Brain mit Obsidian, Gemini Scribe, Chassis-Engine-Fuel, Setup-Wizard & Daily Review |
+| [[How the CEO of Obsidian Takes his Notes (Underrated Genius)]] | video | Steph Ango (Kepano): File over App, flache Root-Ablage, Properties+Bases, Composable Templates, Evergreen & 1–7-Rating |
+| [[18 Tips to Set Up Your Ultimate AI Second Brain for 2027]] | video | Ben AI: 18 Praxis-Tipps (30-Min-Brain-Dump, AGENTS.md <200 Zeilen, Operator/Optimizer, Team-Sync & Business-First) |
+| [[Obsidian + Claude Code So baust du dein zweites Gehirn]] | video | Julian Ivanov: Obsidian + Claude Code/Cowork (Claudian, Kepano-Skills, 8-Ordner-System, Onboarding-CLAUDE.md, Compound-Effekt) |
+| [[Der echte Weg zum Second Brain Ohne Programmieren. Vergiss Obsidian]] | video | Patrick Tlauka: Lokales Second Brain (Superpowers-Spec, Indexer, qmd-Hybridsuche, Brain-First-Leiter, 09-Wiki-Konflikte, 50-%-Token-Benchmark, ChatGPT-Mockups) |
 
 ## 30-Narrative
 - [[30-Narrative/Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen.md|Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen]] ? Synthese der alpinen Gebirgsbildung: Rifting, dreifache Subduktion und kontinentale Kollision.
@@ -122,6 +131,15 @@ updated: 2026-08-25 00:00:00
 | [[Die mittelalterlichen Ringmauern und Spornstädte am Ennsfluss]] | Radstadt (Rundtürmer Ringmauer), Steyr (Spornstadt); Doppelturmtore, Wachtürme, Holz→Stein, Babenberger-Ostarrîchi (Ennstal) |
 | [[Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]] | Bergbrief 1408 → süddeutsches Kapital → Bauernkrieg 1525 (24 Artikel, Bund/Covenant) → Niederbrennen, Gabbrief 1526 (Ennstal) |
 | [[Der Peaks of the Balkans Trail - Vom Konfliktgebiet zum Friedenspfad]] | Die Etablierung des Peaks of the Balkans Trail zeigt den Wandel einer ehemaligen Cold-War-Militärgrenze hin zu einem transnationalen Ökotourismus-Projekt, das zur wirtschaftlichen Stabilisierung und Imageverbesserung beiträgt |
+| [[Vom Datenmüll zum LLM-Wiki – Struktur, Standardisierung und Grenzen KI-gepflegter Wissensbasen]] | Argumentationskette von Obsidians Dateisystem-Hebel über Karpathys LLM-Wiki und OKF bis zu Halluzinations- und Skalierungsgrenzen |
+| [[Der geschlossene Wissenskreislauf – Wie Ingest, Query, Korrektur und Lint ein Second Brain lebendig halten]] | Kausaler Betriebskreislauf eines KI-Second-Brains von lokaler Ablage über Ingest, Query-Rückspeicherung, Gegenlesen bis zum geplanten Lint |
+| [[Vom passiven Second Brain zum aktiven Obsidian-Backend – Architektur, Human-Machine-Trennung und selbstlernende Agenten]] | Vom passiven Second Brain zum aktiven Backend durch Frontmatter-Datenbank, Human/Machine-Split und Findings-Schleifen |
+| [[Vom 100-Skill-Limit zur kategorisierten Skill-Bibliothek – Auslagerung von Agenten-Skills nach Gemini Notebook]] | Auslagerung von Agenten-Skills in Gemini Notebook durch Format-Adaption und Dateiuploads statt nativer Notizen |
+| [[Das selbstorganisierende Second Brain – Von der Exekutiv-Entlastung zum automatisierten Tageskreislauf]] | Überwindung des 2-Wochen-PKM-Verfalls durch Chassis-Engine-Fuel, PARA-Setup-Wizard und Morning/Evening-Routine |
+| [[Ordnung durch Properties statt Ordner – Die minimal-agile Zettelkasten-Methodik von Steph Ango (Kepano)]] | Kepanos Vault-Philosophie aus File over App, ordnerloser Root-Ablage, Properties/Bases und 6-stufigem Zeitrhythmus |
+| [[Vom 30-Minuten-Brain-Dump zur institutionellen Team-KI – Die 18 Bausteine skalierbarer Second Brains]] | Ben AIs 3-Phasen-Systematik vom 80/20-Brain-Dump über automatisierte Wartung bis zu Team-Governance & Business-First |
+| [[Vom leeren Chat zum kumulativen Kontext-Asset – Aufbau und Compound-Effekt mit Obsidian und Claude Code]] | Julian Ivanovs Praxis-Aufbau mit Claudian, Kepano-Skills, 8-Ordner-System, Onboarding-CLAUDE.md und 6-Monats-Compound-Effekt |
+| [[Vom 2.000-Notizen-Haarball zum lokalen KI-Second-Brain – Architektur, Hybridsuche, Widerspruchsprüfung und visuelle Spezifikation]] | Patrick Tlaukas lokales Second Brain mit Superpowers-Spec, deterministischem Indexer, qmd-Hybridsuche, 09-Wiki-Konflikterkennung, 50-%-Token-Benchmark und ChatGPT-UI-Mockups |
 
 ## 40-Permanent
 - [[40-Permanent/Unterostalpin.md|Unterostalpin]] ? Tiefste ostalpine Deckeneinheit am kontinentalen Schelfrand zum Penninikum.
@@ -359,6 +377,59 @@ updated: 2026-08-25 00:00:00
 | [[Schladminger Bergbrief]] | Geschichte/Frühneuzeit, Recht, Regionen/Alpen | Bergbrief 1408: Gewohnheitsrecht→Kodifizierung; Feuersetzen, Raitungen, Frone |
 | [[Reichbleischmelzen]] | Ressourcen/Exploration, Metamorphose, Regionen/Alpen, Technik/Material | Silber-Blei-Trennverfahren: Abtreiben, Feinbrennen, Brandsilber (>15 Loth) |
 | [[Bauernkrieg 1525]] | Geschichte/Frühneuzeit, Sozialgeschichte, Regionen/Alpen | Schladminger Aufstand: Priester Franz, Bund/Covenant, 24 Artikel, Niederbrennen, Gabbrief 1526 |
+| [[LLM-Wiki (Karpathy-Architektur)]] | Informatik/KI, Wissensmanagement | Dreischichtige Architektur (raw/, wiki/, CLAUDE.md) zur einmaligen Quellen-Kompilierung |
+| [[RAG vs. LLM-Wiki]] | Informatik/KI, Wissensmanagement | Zustandslose Ad-hoc-Vektorsuche vs. persistente Wissensakkumulation im Wiki |
+| [[Open Knowledge Format (OKF)]] | Informatik/KI, Softwarearchitektur | Googles offener Strukturstandard für austauschbare und teamfähige LLM-Wikis |
+| [[CLAUDE.md als Verhaltensschicht für KI-Agenten]] | Informatik/KI/Agenten, Meta | Zentrale Verhaltens- und Regeldatei als Kurator-Steuerung für KI-Agenten |
+| [[Halluzinationsverfestigung in LLM-Wikis]] | Informatik/KI, Wissensmanagement | Fehlerverstärkung bei Folgedurchläufen und Relevanz unveränderter Roharchive |
+| [[Skalierungsgrenzen und Multi-Vault-Strategie bei LLM-Wikis]] | Informatik/KI, Softwarearchitektur | Kontextfenster-Limits, Cloud-Datenschutz und domänengetrennte Multi-Vault-Strategie |
+| [[Obsidian-Setup für KI-Agenten (Terminal-Plugin und Claude Code)]] | Informatik/KI/Agenten | Live-Einrichtung mit Terminal-Plugin, Karpathy-Gist und OKF-Schema |
+| [[Obsidian als dateibasierte Schnittstelle ohne Plugin-Zwang]] | Informatik/Wissensmanagement | Lokaler Markdown-Ordner als direkter Dateisystem-Hebel ohne API/Plugin-Zwang |
+| [[Die drei Grundoperationen eines LLM-Wikis (Ingest, Query, Lint)]] | Informatik/KI, Wissensmanagement | Karpathys drei Kernfunktionen: Ingest (10–15 Seiten), Query mit Rückspeicherung und periodischer Lint |
+| [[Single Source of Truth für Zahlen und Regeln im Wiki]] | Informatik/Wissensmanagement, Softwarearchitektur | Zahlen nur mit Datum/Quelle und jede Zahl/Regel genau einmal im Wiki statt redundant kopiert |
+| [[Human-in-the-Loop-Korrekturschleife und Gegenlesen bei KI-Wikis]] | Informatik/KI/Agenten, Wissensmanagement | Aktives Gegenlesen, doppelte Korrektur (Fakt + Regeldatei), Interviews und MCP-Anbindung |
+| [[6-Schritte-Aufbauplan für ein persönliches KI-Second-Brain]] | Informatik/Wissensmanagement, KI | Programmierfreier 6-Schritte-Aufbau von Ordneranlage über Infodump bis automatisiertem Lint |
+| [[Anbieterunabhängigkeit durch lokales Second Brain]] | Informatik/Wissensmanagement, Softwarearchitektur | Vermeidung von Vendor-Lock-in durch lokale Markdown-Dateien und explizite CLAUDE.md/AGENTS.md |
+| [[Obsidian als Agenten-Backend und Frontmatter-Datenbank]] | Informatik/Softwarearchitektur, KI/Agenten | Daily Notes als Spalten und YAML-Properties als Zeilen einer agentengesteuerten lokalen Datenbank |
+| [[Vault-Trennung in Human vs. Machine]] | Informatik/KI/Agenten, Softwarearchitektur | Schreibschutz für menschliche Notizen vs. freie Sandbox für Agenten-Outputs |
+| [[Selbstverbessernde Agenten-Workflows durch Vault-Map und Findings-Dateien]] | Informatik/KI/Agenten, Softwarearchitektur | Vault-Map (TL;DR) gegen Kontext-Bloat und lernende Findings-Protokolle je Projektordner |
+| [[Deterministische API-Kollektoren statt probabilistischer KI-Datenerfassung]] | Informatik/Softwarearchitektur, KI/Agenten | Zeitgesteuerte API-Skripte befüllen Frontmatter-Metriken reproduzierbar ohne KI-Streuung |
+| [[Custom-Frontends und Action-Dashboards auf Obsidian-Basis]] | Informatik/Softwarearchitektur, KI/Agenten | Ergonomische UI-Schicht mit Hebel-Priorisierung (Needs You) und direkter Aktionsauslösung |
+| [[Die drei Säulen eines Obsidian-Backends]] | Informatik/Softwarearchitektur, Wissensmanagement | Drei Kernbausteine: Markdown+Properties, AGENTS.md pro Ordner und Findings-Tracking |
+| [[Gemini Notebook als skalierbare Skill-Bibliothek]] | Informatik/KI/Agenten, Wissensmanagement | Gemini Notebook (50 Free / 300 Pro Quellen) als kategorisierbare Skill-Bibliothek jenseits des 100-Skill-Limits |
+| [[Adaption des SKILL.md-Formats für Gemini Notebook]] | Informatik/KI/Agenten, Meta | Flache Benennung Skill: [Name].md statt Ordnerstruktur sowie Verkettung sekundärer .txt-Dateien |
+| [[Quelltyp-Restriktion in Gemini Notebook (Dateiquellen vs. native Notizen)]] | Informatik/KI/Agenten, Meta | Native Notes scheitern beim @-Aufruf; ausschließlich hochgeladene .md/.txt-Dateien funktionieren als Skills |
+| [[Aufruf und Kategorisierung von Notebook-Skills im Gemini-Chat]] | Informatik/KI/Agenten, Wissensmanagement | Aufruf via Seitenleiste oder @Gemini Notebook sowie Gruppierung in Kategorien (Marketing, Sales, Ops) |
+| [[Entscheidungskriterien für eine Notebook-Skill-Bibliothek]] | Informatik/KI/Agenten, Softwarearchitektur | Nutzen beim 100-Skill-Limit vs. Ausschluss bei strikter folder/SKILL.md-Policy |
+| [[Executive-Function-Brücke und das Zwei-Wochen-Scheitern von PKM-Systemen]] | Informatik/Wissensmanagement, Pädagogik | Zwei-Wochen-Verfall durch manuelle Reibung (ADHS/Exekutivfunktionen) und KI-Entlastung |
+| [[Chassis-Engine-Fuel-Modell (Obsidian, Gemini Scribe, API-Key)]] | Informatik/Softwarearchitektur, KI/Agenten | Setup-Metapher aus Template-Vault, Gemini Scribe (+Session History) und abgesichertem API-Key |
+| [[Capture Now, Organize Later und tägliche Planungs-Review-Routine]] | Informatik/Wissensmanagement, KI/Agenten | Inbox-Erfassung (Cmd+O) + Inbox Processor, Morning Plan (Voice), de-aiify und Daily Review |
+| [[Setup-Wizard-Onboarding und PARA-Actionability in Obsidian]] | Informatik/Wissensmanagement, KI/Agenten | Interview-gestützter Setup-Wizard mit PARA-Trennung (Projects vs. Areas) und Umbaubarkeit |
+| [[Session History und Create Command als KI-Erweiterungsschleife]] | Informatik/KI/Agenten, Wissensmanagement | Durchsuchbare Chat-Historie zur Musterreflexion und dialogischer Workflow-Generator Create Command |
+| [[ISO-Datumsformat und Sync-Hygiene im lokalen Obsidian-Vault]] | Informatik/Wissensmanagement, Softwarearchitektur | YYYY-MM-DD Sortierlogik, Pflicht-Header in Templates und Entweder-Oder bei Obsidian Sync vs. Cloud |
+| [[File over App und flache Vault-Struktur (Kepano-Prinzip)]] | Informatik/Wissensmanagement, Meta | Kepanos File-over-App-Leitmotiv und No-more-Folders-Ablage im Vault-Root mit Quick Switcher |
+| [[Properties, Categories und Obsidian Bases als Ordnungsersatz]] | Informatik/Wissensmanagement, Softwarearchitektur | Typisierte Properties (inkl. Wikilink-Werte), categories-Feld, Obsidian Bases und Backlinks |
+| [[Composable Templates und Link-First-Mention-Strategie]] | Informatik/Wissensmanagement, Meta | Kombinierbare Teil-Vorlagen mit Hotkeys sowie konsequentes Verlinken jeder Ersterwähnung |
+| [[Evergreen Notes, References und das 7-Punkte-Rating-System]] | Informatik/Wissensmanagement, Meta | Trennung eigener Gedanken von References/Clippings, Evergreen Notes und 1–7-Lebensrelevanz-Rating |
+| [[Mehrstufiger Notiz-Rhythmus von Daily bis Annual Review (Kepano)]] | Informatik/Wissensmanagement, Meta | Zeittakt von leeren Daily Notes als Datumsanker bis Random Revisit und Jahres-40-Fragen |
+| [[80-20-Regel beim Second-Brain-Onboarding (30-Minuten-Brain-Dump)]] | Informatik/Wissensmanagement, KI | Paretoprinzip: 80% Nutzen aus 5–10 Kerndateien per 30-Minuten-Sprachdiktat |
+| [[Gefilterte Erkenntnisse statt Rohdaten-Halde im Second Brain]] | Informatik/Wissensmanagement, KI | Second Brain als gefilterte Erkenntnisschicht inkl. Kopfwissen statt Rohdaten-Dump |
+| [[Institutionelle vs. Individuelle KI (Business-First-Regel gegen Sycophancy)]] | Informatik/KI/Agenten, Soziologie | a16z-Prinzip: Eine Business-First-Zeile in AGENTS.md stoppt Sycophancy in Teams |
+| [[Cloud-Routines und Team-Sync mit Zugriffskontrolle für Second Brains]] | Informatik/Softwarearchitektur, KI/Agenten | Cloud-Schedules, Echtzeit-Sync, 4-Stufen-Rollout, Single Owner und Dateiberechtigungen |
+| [[Referenz-Trennung zwischen Skills und Second-Brain-Kontext]] | Informatik/KI/Agenten, Softwarearchitektur | Geteilte Referenzdokumente zentral im Second Brain statt Kopien in 10 einzelnen Skills |
+| [[Second-Brain-Optimizer und Health-Score-Wartung]] | Informatik/Wissensmanagement, KI/Agenten | Wöchentlicher Deep Clean (Map/Index, Lint, Token-Diät, Health Score 0–100) |
+| [[Der Compound-Effekt im KI-Wissensmanagement]] | Informatik/Wissensmanagement, KI | Wertsteigerung von Woche 1 (15–20 Dateien) über Monat 3 (~100) bis Monat 6 zum Kontext-Asset |
+| [[Acht-Ordner-Lebenszyklus-Struktur für Obsidian mit Claude Code]] | Informatik/Wissensmanagement, KI/Agenten | 8 funktionale Ordner (Kontext, Inbox, Projekte, Bereiche, Ressourcen, Daily, Archiv, Anhänge) |
+| [[Claudian-Plugin, BRAT und Obsidian Skills (Kepano) für Claude Code]] | Informatik/KI/Agenten, Softwarearchitektur | Direkte Chat-Integration per BRAT+Claudian und Kepanos 5 obsidian-skills (CLI, Canvas, Links) |
+| [[Drei produktive KI-Workflows im Daily-Betrieb (Weekly Review, Calls, Projektkontext)]] | Informatik/Wissensmanagement, KI/Agenten | Weekly Review, Live-Call-Transkript-Extraktion und Muster-Transfer aus archivierten Projekten |
+| [[Visuelle Vault-Ergonomie (AnuPuccin, Style Settings und Graph-Farbgruppen)]] | Informatik/Wissensmanagement, Meta | Theme AnuPuccin, Style Settings (Rainbow Full) und pfadbasierte Graph-View-Farbgruppen |
+| [[Brain-First-Leiter und deterministische Indexierung vor KI-Nutzung]] | Informatik/KI/Agenten, Wissensmanagement | Deterministischer Code-Indexer (INDEX.md + Landkarte) vor Claude Code & 5-stufige Brain-First-Leiter |
+| [[qmd als lokale Hybridsuche (Stichwort und Bedeutungskarte)]] | Informatik/KI, Wissensmanagement | Tobi Lütkes qmd: Stichwort + Vektor-Bedeutungskarte über 3 Lokalmodelle (< 3 GB), offline & 0 API-Token |
+| [[Superpowers-Entwicklungsprozess und Referenz-Trias (Baustein, Muster, Messlatte)]] | Informatik/Softwarearchitektur, Agenten | 6-Schritte-Prozess (Cluster, Brainstorming, Vertrag-Spec, 14-Task-Plan, Subagenten, Benchmark) + Baustein/Muster/Messlatte |
+| [[Widerspruchserkennung ohne Überschreiben im KI-Wiki (52-Konflikte-Test)]] | Informatik/KI, Wissensmanagement | 09 Wiki mit schema.md & menschlichem Schreibverbot, 3/3 Fallen & 52 Alt-Konflikte markiert ohne Überschreiben |
+| [[Fünf-Bausteine-Architektur lokaler KI-Wissenssysteme und Token-Benchmark]] | Informatik/Softwarearchitektur, KI | 5-Bausteine-System & 5-Fragen-Benchmark (~50 % weniger Token, ~40 % schneller) + Web-App-Begründung |
+| [[Fähigkeiten-zuerst-Prinzip und UI-Mockup-Workflow (Sieben Lektionen)]] | Informatik/Softwarearchitektur, KI | 4 Fähigkeiten + ChatGPT-Zielbilder als Bauvorlage für Claude Code sowie die 7 Projekt-Lektionen |
+| [[Einstündiger Vier-Schritte-Schnellstart ins lokale Second Brain]] | Informatik/Wissensmanagement, Agenten | 1-h-Einstieg ohne Programmieren (Cluster, INDEX.md, qmd, Brain-First in CLAUDE.md) |
 
 ## 50-MOC (Maps of Content)
 
@@ -379,3 +450,4 @@ updated: 2026-08-25 00:00:00
 | [[Tauernfenster und Ostalpen]] | Alpengeologie |
 | [[Trilobiten als Fossilgruppe]] | Paläontologie |
 | [[Wilson-Zyklus und Ozeanreinkarnation]] | Geologie/Paläontologie |
+| [[KI-Wissensmanagement und LLM-Wikis]] | Informatik/KI & Wissensmanagement: LLM-Wikis, Agenten-Workflows, PKM-Architekturen |
