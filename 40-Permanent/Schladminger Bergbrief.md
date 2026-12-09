@@ -5,20 +5,21 @@ tags:
 - geisteswissenschaften/recht
 - geowissenschaften/regionen/alpen
 links:
-  related: ["[[40-Permanent/Bauernkrieg 1525]]", type: superseded_by}"]
+  related:
+    - "[[40-Permanent/Bauernkrieg 1525]]"
+    - "[[40-Permanent/Reichbleischmelzen]]"
+    - "[[Haselgebirge (Oberostalpin)]]"
+    - "[[Auseer Hallamtsordnung]]"
 summary: "Schladminger Bergbrief (1408) als Gewohnheitsrecht→Kodifizierung: Feuersetzen-Zeitpläne, terminierte Raitungen, Frone (Bergzeugnis) — Balance Froner vs. Gewerke."
 tier: reference
-- "[[40-Permanent/Bauernkrieg 1525]]"
-- "[[40-Permanent/Reichbleischmelzen]]"
-- "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
 Rel_AI: 3
 Rel_User:
 provenance:
-  extracted: 0.92
-  inferred: 0.07
+  extracted: 0.85
+  inferred: 0.14
   ambiguous: 0.01
 created: 2026-08-25 23:30:00
-updated: 2026-08-25 23:50:00
+updated: 2026-12-08 11:50:00
 status: auto
 ---
 
@@ -46,10 +47,15 @@ Der Bergbrief leistete eine **funktionale Balance** zwischen dem landesfürstlic
 
 Doch die Balance hatte eine strukturelle Grenze: Als im 16. Jahrhundert die steigenden Kosten der Wasserhebung in größeren Tiefen permanente **Zubußen** (Nachschüsse) der Gewerken erforderten, konnte der Bergbrief das Eindringen des süddeutschen Kapitals nicht verhindern (Q6#`## 3. Sozio-ökonomischer Strukturwandel...`). Die dadurch entstehende frühkapitalistische Abhängigkeit nährte das soziale Misstrauen der Knappschaft — ein Spannungsfeld, das sich im [[Bauernkrieg 1525|Bauernkrieg 1525]] entlud.
 
+## System-Kontrast: Gewerkenwesen (Schladming) vs. Zentralisierte Salinenregie (Salzkammergut)
+
+Im kontrastierenden Vergleich zu den Salzkammergut-Lagerstätten des [[Haselgebirge (Oberostalpin)|Haselgebirges]] ([[Hallamt]], [[Auseer Hallamtsordnung]]) zeigt der Schladminger Bergbrief die Grenzen dezentraler Risikoallokation ([[90-Archive/System-Updates/Update.md|Lernsession 2026-10-11]])^[inferred]: Während der untertägige **Nassabbau** im Steinsalz durch landesfürstliche Direktregie und versorgungsseitige **Proviantierung** der Belegschaft abgesichert war, stützte sich Schladming auf **private Gewerken mit Fremdkapital**, deren wachsende Tiefbau- und Zubußenlasten die im Bergbrief kodifizierte Balance unterhöhlten^[inferred].
+
 ## System-Bezug
 
 - [[Bauernkrieg 1525|Bauernkrieg 1525]] — als gewaltsame Aufhebung der Bergbrief-Balance durch soziale Explosion
 - [[Reichbleischmelzen|Reichbleischmelzen]] — als technischer Prozess, den der Bergbrief rechtsförmig ermöglichte
 - [[Reichsreform von 1495|Reichsreform]] — als übergeordneter rechtlicher Kontext der territorialen Ordnung
+- [[Haselgebirge (Oberostalpin)]] / [[Auseer Hallamtsordnung]] — landesfürstliches Gegenmodell (Proviantierung & Nassabbau)
 
 [^1]: Quelle: [[10-Raw/Episode 6_ Das Recht und der Zorn der Knappen – Schladminger Bergbau und Bauernkrieg 1525.md]] (Q6); &"SAGEN.at - Schladminger Bergbau"

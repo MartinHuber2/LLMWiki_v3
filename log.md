@@ -71,3 +71,27 @@ Ausgangspunkt: LLM-Wiki angelegt nach https://github.com/Ar9av/obsidian-wiki
   - Narrative: `30-Narrative/Vom 2.000-Notizen-Haarball zum lokalen KI-Second-Brain – Architektur, Hybridsuche, Widerspruchsprüfung und visuelle Spezifikation.md`
   - Permanent (`Rel_AI: 1–5`): `Brain-First-Leiter und deterministische Indexierung vor KI-Nutzung.md`, `qmd als lokale Hybridsuche (Stichwort und Bedeutungskarte).md`, `Superpowers-Entwicklungsprozess und Referenz-Trias (Baustein, Muster, Messlatte).md`, `Widerspruchserkennung ohne Überschreiben im KI-Wiki (52-Konflikte-Test).md`, `Fünf-Bausteine-Architektur lokaler KI-Wissenssysteme und Token-Benchmark.md`, `Fähigkeiten-zuerst-Prinzip und UI-Mockup-Workflow (Sieben Lektionen).md`, `Einstündiger Vier-Schritte-Schnellstart ins lokale Second Brain.md`
 - **Aktualisiert (5 Notizen):** `Obsidian als dateibasierte Schnittstelle ohne Plugin-Zwang.md` (`Q6`), `Halluzinationsverfestigung in LLM-Wikis.md` (`Q2`), `CLAUDE.md als Verhaltensschicht für KI-Agenten.md` (`Q6`), `LLM-Wiki (Karpathy-Architektur).md` (`Q3`), `50-MOC/KI-Wissensmanagement und LLM-Wikis.md`
+
+## [2026-12-08 11:50:00] ZK-ingest | Obsidian in 3 Minutes.md
+- **Quelle verschoben:** `10-Raw/Waiting_For_Ingestion/Obsidian in 3 Minutes.md` → `10-Raw/Obsidian in 3 Minutes (Quelle).md`
+- **Erstellt (7 Notizen):**
+  - Literature: `20-Literature/Obsidian in 3 Minutes.md`
+  - Narrative: `30-Narrative/Obsidian in 3 Minuten – Zwischen lokaler Datenhoheit, Baukasten-Freiheit und strukturellen Grenzen.md`
+  - Permanent (`Rel_AI: 1–5`): `Obsidian-Kernkonzept (Markdown, Bidirektionale Backlinks und Graph View).md`, `Obsidian-Stärken, Nachteile und Abgrenzung zu Apple Notes und Notion.md`, `Obsidian-Geschäftsmodell (Kostenlose Nutzung, Sync, Publish und freie Sync-Alternativen).md`, `Obsidian-Baukastenprinzip (Core-Module, Canvas und Customizing-Falle).md`, `Plattformverfügbarkeit und Offline-Architektur von Obsidian.md`
+- **Aktualisiert (3 Notizen):** `Obsidian als dateibasierte Schnittstelle ohne Plugin-Zwang.md` (`Q7`), `Executive-Function-Brücke und das Zwei-Wochen-Scheitern von PKM-Systemen.md` (`Q2`), `50-MOC/KI-Wissensmanagement und LLM-Wikis.md`
+- **Übersprungene Duplikate (`_DELETE_ME_`):** `Episode 8_ Die Enns als dynamisches Ökosystem – Feuchtgebiete und modernes Flussraummanagement.md`, `Kultur- und Naturführer Ennstal (In Flussrichtung).md`
+
+## [2026-12-08 11:50:00] System-Update | Update.md (Lernsession 2026-10-11)
+- **Weiche (`ZK-ingest` 1.1):** `type: system-update` direkt ausgeführt und archiviert (`10-Raw/Waiting_For_Ingestion/Update.md` → `90-Archive/System-Updates/Update.md`).
+- **Systemdateien aktualisiert (2 Dateien):** `99-System/Config/KI-Anweisungen.md` (Lerncoach-Regeln: 8 Themen, Hintergrund-Verifikation, Patch-Cache, sachlicher Stil, Fachbegriffs-Tracking), `99-System/Config/Lernprofil.md` (Synthese-Zeile Bloom 5 / 14 Tage, Beobachtung 2026-10-11, Sektion `3. Fachbegriffs-Tracking`).
+- **Permanent Notes aktualisiert (9 Dateien + YAML-Bereinigung):** `Nördliche Kalkalpen.md`, `Hauptdolomit.md`, `Dachsteinkalk.md`, `Wettersteinkalk.md`, `Tauernfenster.md`, `Lateral Extrusion.md`, `Haselgebirge (Oberostalpin).md`, `Bauernkrieg 1525.md`, `Schladminger Bergbrief.md`.
+
+## [2026-12-09 13:45:00] ZK-ingest (DA-Routing) | DA1.pdf (Feynman)
+- **Weiche (`ZK-ingest` 1.1):** Inhaltsbasiert zugeordnet zu `60-PARA/Projects/DA-2026-27_Feynman/` (genehmigter ABA-Antrag, `21.10.2026`).
+- **Quellen archiviert:** `10-Raw/DA1.pdf`, `10-Raw/DA1.md` (`sha256:EBB1825D808BF225...`).
+- **Erstellt / Aktualisiert:** `60-PARA/Projects/DA-2026-27_Feynman/Berichte/2026-10-21_Antrag_Feynman.md` (neu), `60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman.md` (aktualisiert: 12 personengenaue Meilensteine & Genehmigungsstatus).
+
+## [2026-12-09 13:45:00] ZK-ingest (DA-Routing) | DA2.pdf (HTLearn)
+- **Weiche (`ZK-ingest` 1.1):** Inhaltsbasiert zugeordnet zu `60-PARA/Projects/DA-2026-27_HTLearn/` (genehmigter ABA-Antrag, `09.10.2026`).
+- **Quellen archiviert:** `10-Raw/DA2.pdf`, `10-Raw/DA2.md` (`sha256:24532C9914683184...`).
+- **Erstellt / Aktualisiert:** `60-PARA/Projects/DA-2026-27_HTLearn/Berichte/2026-10-09_Antrag_HTLearn.md` (neu), `60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn.md` (aktualisiert: 12 personengenaue Meilensteine & Genehmigungsstatus).

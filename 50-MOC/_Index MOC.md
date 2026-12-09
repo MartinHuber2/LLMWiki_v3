@@ -4,7 +4,7 @@ tags:
 - meta/instruction
 - meta/index
 created: 2026-08-08 00:00:00
-updated: 2026-08-08 00:00:00
+updated: 2026-12-09 12:52:00
 ---
 
 # 🗺 Index der Maps of Content (MOCs)
@@ -48,6 +48,16 @@ updated: 2026-08-08 00:00:00
 
 - [[Home]] — Zentrales Dashboard
 - [[70-Meta/Vault Guide|Vault Guide]] — Workflow & Dokumentation
+- [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]] — Praxis-Leitfaden für tägliche Workflows & Lernsessions
 - [[99-System/Config/KI-Anweisungen|KI-Anweisungen]] — Verbindliche KI-Regeln
+- [[99-System/Config/YouTube-Playlist-Staging|YouTube-Playlist-Staging]] — Spezifikation für geplantes YouTube-Playlist-Staging
+- [[99-System/Technisches-Handbuch|Technisches Handbuch]] — Architektur-, Skript-, Automatisierungs- & Obsidian-Dokumentation
 
 - [[50-MOC/podcasts/Warte-Ordner Folgenübersicht|Warte-Ordner Folgenübersicht (Podcasts)]]
+
+---
+
+## Aktive Projekte (60-PARA)
+
+- [[60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn|DA HTLearn]] — Diplomarbeit 5BHWII (Grafenstätter, Eberhardt, Kainz; Abgabe 26.03.2027)
+- [[60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman|DA Feynman]] — Diplomarbeit 5BHWII (Camgöz, Bardakci; Abgabe 02.04.2027)

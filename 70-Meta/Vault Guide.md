@@ -3,7 +3,7 @@ type: meta
 tags:
 - meta/instruction
 created: 2026-08-08 00:00:00
-updated: 2026-08-09 00:00:00
+updated: 2026-12-05 13:05:00
 ---
 
 # Vault Guide — LLMWiki_V4
@@ -13,6 +13,10 @@ updated: 2026-08-09 00:00:00
 Ein **molekularer Zettelkasten** für gemischte Wissensquellen (PDFs, Videos, Bücher, KI-Chats, Urlaubs-Notizen, Transkripte), kombiniert mit PARA-Projektverwaltung. Alle Notizen werden **KI-generiert** und vom Nutzer nach Bedarf überarbeitet oder ergänzt.
 
 > **Architektur-Basis & Herkunft**: Die Grundstruktur und das Systemkonzept dieses Vaults basieren auf dem Open-Source-Template [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) (Obsidian AI Wiki Framework).
+
+> **Weiterführende Handbücher:**
+> - **Alltag & Workflows:** Das [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]] beschreibt Schritt für Schritt die tägliche Arbeit mit YouTube-Playlists, PDFs, Extended Graph, Lernsessions und Multi-PC-Wechsel (`/handoff` / `/resume`).
+> - **Maschinenraum & Technik:** Das [[99-System/Technisches-Handbuch|Technisches Handbuch]] dokumentiert alle Cloud-Trigger, das Google Apps Script, lokale Python-Skripte in `99-System/Skripte/`, Agenten-Configs und die `.obsidian/`-Einstellungen.
 
 ---
 

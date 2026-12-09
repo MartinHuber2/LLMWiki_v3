@@ -2,7 +2,7 @@
 type: area
 status: active
 created: 2026-11-25 12:24:34
-updated: 2026-11-25 14:56:00
+updated: 2026-12-09 12:52:00
 tags:
   - meta/area
   - architektur
@@ -60,6 +60,13 @@ tags:
 - **Templater-Integration (PC-sicher):**
   - User-Scripts in `99-System/Templater-Skripte/` (`run_cleanup.js`, `run_wikizip.js`) mit eingebautem `Platform.isDesktopApp`-Schutz und Fehleranzeige bei `WARNUNG`/`FEHLER`.
   - Auslöser-Templates in `70-Meta/Templates/` (`Action - Vault Cleanup.md`, `Action - Vault Backup (wiki-zip).md`) für Obsidian-Hotkeys und Buttons.
+
+### Zweistufiges YouTube-Playlist-Staging
+- **Steuerungsdatei (`99-System/Config/YouTube-Playlist-Staging.md`):** Verbindliche Spezifikation für den geplanten Gemini-Task zur täglichen Übernahme neuer Videos aus einer nicht gelisteten YouTube-Playlist im Chrome-Clipper-Format nach `10-Raw/Waiting_For_Ingestion/` (strikt sequenziell, dreistufiger Duplikat-Check über die 11-stellige `<VIDEO_ID>`, Halluzinationsschutz ohne Rekonstruktion fehlender Transkripte; Kollisions-Suffix ` (Quelle)` bleibt erst dem nachgelagerten `ZK-ingest` vorbehalten) — verankert über [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]] und [[99-System/Config/YouTube-Playlist-Staging|YouTube-Playlist-Staging.md]].
+
+### Diplomarbeit-Betreuung & Inhaltsbasiertes DA-Routing
+- **Vertrauliche Projektakten (`60-PARA/Projects/`):** Etabliert für [[60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn|DA HTLearn]] (`5BHWII`, Abgabe `26.03.2027`) und [[60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman|DA Feynman]] (`5BHWII`, Abgabe `02.04.2027`) mit getrennten Unterordnern `Berichte/` und `Protokolle/` sowie Meilenstein-, Forderungs- und Ausrichtungstabellen.
+- **Inhaltsbasiertes Routing, Nachfragepflicht & Betreuungs-Impuls:** Rohdateien in `10-Raw/Waiting_For_Ingestion/` benötigen kein separates DA-Frontmatter; [[99-System/Skills/ZK-ingest|ZK-ingest.md]] (Abschnitte `1.1` & `1.2`) und [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]] erkennen Projektbezüge inhaltsbasiert, erzwingen bei Unklarheiten zu Zuordnung, Meilensteinstatus oder Widersprüchen aktives Nachfragen vor Festschreibung und liefern nach der internen Ablage unmittelbar einen kompakten Betreuungs-Impuls.
 
 ---
 

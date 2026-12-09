@@ -1,6 +1,6 @@
 ---
 title: Vault-Index
-updated: 2026-12-05 09:15:00
+updated: 2026-12-08 11:50:00
 ---
 
 # Vault-Index
@@ -68,6 +68,7 @@ updated: 2026-12-05 09:15:00
 | [[18 Tips to Set Up Your Ultimate AI Second Brain for 2027]] | video | Ben AI: 18 Praxis-Tipps (30-Min-Brain-Dump, AGENTS.md <200 Zeilen, Operator/Optimizer, Team-Sync & Business-First) |
 | [[Obsidian + Claude Code So baust du dein zweites Gehirn]] | video | Julian Ivanov: Obsidian + Claude Code/Cowork (Claudian, Kepano-Skills, 8-Ordner-System, Onboarding-CLAUDE.md, Compound-Effekt) |
 | [[Der echte Weg zum Second Brain Ohne Programmieren. Vergiss Obsidian]] | video | Patrick Tlauka: Lokales Second Brain (Superpowers-Spec, Indexer, qmd-Hybridsuche, Brain-First-Leiter, 09-Wiki-Konflikte, 50-%-Token-Benchmark, ChatGPT-Mockups) |
+| [[Obsidian in 3 Minutes]] | video | 3 Minute Tech: Kompakte Obsidian-Einordnung (Markdown, Backlinks, Graph View, Plugins, Sync/Publish, Nachteile vs. Apple Notes & Notion) |
 
 ## 30-Narrative
 - [[30-Narrative/Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen.md|Die Alpine Orogenese und die tektonische Deckenstruktur der Ostalpen]] ? Synthese der alpinen Gebirgsbildung: Rifting, dreifache Subduktion und kontinentale Kollision.
@@ -140,6 +141,7 @@ updated: 2026-12-05 09:15:00
 | [[Vom 30-Minuten-Brain-Dump zur institutionellen Team-KI – Die 18 Bausteine skalierbarer Second Brains]] | Ben AIs 3-Phasen-Systematik vom 80/20-Brain-Dump über automatisierte Wartung bis zu Team-Governance & Business-First |
 | [[Vom leeren Chat zum kumulativen Kontext-Asset – Aufbau und Compound-Effekt mit Obsidian und Claude Code]] | Julian Ivanovs Praxis-Aufbau mit Claudian, Kepano-Skills, 8-Ordner-System, Onboarding-CLAUDE.md und 6-Monats-Compound-Effekt |
 | [[Vom 2.000-Notizen-Haarball zum lokalen KI-Second-Brain – Architektur, Hybridsuche, Widerspruchsprüfung und visuelle Spezifikation]] | Patrick Tlaukas lokales Second Brain mit Superpowers-Spec, deterministischem Indexer, qmd-Hybridsuche, 09-Wiki-Konflikterkennung, 50-%-Token-Benchmark und ChatGPT-UI-Mockups |
+| [[Obsidian in 3 Minuten – Zwischen lokaler Datenhoheit, Baukasten-Freiheit und strukturellen Grenzen]] | Kompakte Einordnung von Obsidian nach 3 Minute Tech (Markdown, Wikilinks/Backlinks, Offline/Sync-Modell, Blank-Screen- und Customizing-Grenzen) |
 
 ## 40-Permanent
 - [[40-Permanent/Unterostalpin.md|Unterostalpin]] ? Tiefste ostalpine Deckeneinheit am kontinentalen Schelfrand zum Penninikum.
@@ -430,6 +432,11 @@ updated: 2026-12-05 09:15:00
 | [[Fünf-Bausteine-Architektur lokaler KI-Wissenssysteme und Token-Benchmark]] | Informatik/Softwarearchitektur, KI | 5-Bausteine-System & 5-Fragen-Benchmark (~50 % weniger Token, ~40 % schneller) + Web-App-Begründung |
 | [[Fähigkeiten-zuerst-Prinzip und UI-Mockup-Workflow (Sieben Lektionen)]] | Informatik/Softwarearchitektur, KI | 4 Fähigkeiten + ChatGPT-Zielbilder als Bauvorlage für Claude Code sowie die 7 Projekt-Lektionen |
 | [[Einstündiger Vier-Schritte-Schnellstart ins lokale Second Brain]] | Informatik/Wissensmanagement, Agenten | 1-h-Einstieg ohne Programmieren (Cluster, INDEX.md, qmd, Brain-First in CLAUDE.md) |
+| [[Obsidian-Kernkonzept (Markdown, Bidirektionale Backlinks und Graph View)]] | Informatik/Wissensmanagement, Meta | Markdown-Live-Formatierung, Wikilinks mit automatischen Backlinks und Graph View |
+| [[Obsidian-Stärken, Nachteile und Abgrenzung zu Apple Notes und Notion]] | Informatik/Wissensmanagement | Langzeit-Datenhoheit (20 Jahre) vs. Blank Screen, fehlende Team-Kollaboration, Closed Source & Apple Notes/Notion |
+| [[Obsidian-Geschäftsmodell (Kostenlose Nutzung, Sync, Publish und freie Sync-Alternativen)]] | Informatik/Wissensmanagement | Beruflich kostenlose Basis-App, Sync/Publish-Add-ons sowie iCloud/Dropbox/Git als Alternativen |
+| [[Obsidian-Baukastenprinzip (Core-Module, Canvas und Customizing-Falle)]] | Informatik/Wissensmanagement | Minimale Basis + Core-Module (Daily Notes, Templates, Canvas), Community-Plugins & Customizing-Falle |
+| [[Plattformverfügbarkeit und Offline-Architektur von Obsidian]] | Informatik/Wissensmanagement | Native Apps für Windows, macOS, Linux, iPhone und Android im Offline-Betrieb ohne Konto |
 
 ## 50-MOC (Maps of Content)
 

@@ -1,7 +1,7 @@
 ---
 type: meta/learning_profile
 created: 2026-10-11 12:30:00
-updated: 2026-10-11 12:30:00
+updated: 2026-12-08 11:50:00
 status: active
 version: 1.0
 ---
@@ -31,6 +31,7 @@ Dieses Dokument dient dem dauerhaften, metakognitiven Tracking des individuellen
 | **Ennstal: Kultur-, Natur- & Bergbaugeschichte** | [[20-Literature/Kultur- und Naturführer Ennstal (In Flussrichtung)]], [[40-Permanent/Schladminger Bergbrief]] | 1 (Erinnern) | 2026-08-25 | 2026-10-11 | 1 Tag | Fällig |
 | **Mesozoische Stratigraphie der Kalkalpen** | [[40-Permanent/Hauptdolomit]], [[40-Permanent/Dachsteinkalk]], [[40-Permanent/Lofer-Zyklothem]] | 2 (Verstehen) | 2026-10-10 | 2026-10-13 | 3 Tage | Aktiv |
 | **Miozäne Ost-Extrusion & Tektonische Fenster** | [[40-Permanent/Lateral Extrusion]], [[40-Permanent/Engadiner Fenster]], [[40-Permanent/Tauernfenster]] | 2 (Verstehen) | 2026-10-10 | 2026-10-13 | 3 Tage | Aktiv |
+| **Mesozoische Stratigraphie, Alpine Geodynamik, Historisches Montanwesen** *(Synthese)* | [[40-Permanent/Nördliche Kalkalpen]], [[40-Permanent/Hauptdolomit]], [[40-Permanent/Dachsteinkalk]], [[40-Permanent/Wettersteinkalk]], [[40-Permanent/Tauernfenster]], [[40-Permanent/Lateral Extrusion]], [[40-Permanent/Haselgebirge (Oberostalpin)]], [[40-Permanent/Bauernkrieg 1525]], [[40-Permanent/Schladminger Bergbrief]] | 5 (Evaluieren) | 2026-10-11 | 2026-10-25 | 14 Tage | Fällig |
 
 ---
 
@@ -48,10 +49,20 @@ In diesem Abschnitt hält die KI automatisiert fest, mit welchen Methoden der Nu
 | **Historisch-institutionelle Konflikte** (z. B. Bauernkrieg 1525, Habsburger Monopole) | **Perspektivenwechsel / Rollenspiel** | Das Gegenüberstellen von Interessengruppen (Knappen, Salinendirektion, Landesherr) schärft das Systemverständnis. |
 
 ### Empirische Beobachtungen der KI (Laufendes Log)
-- *2026-10-11:* Initiales Profil angelegt. Der Nutzer schätzt dichte, akademisch präzise Fachprosa ohne weichgespülte Zusammenfassungen. Akademisches Niveau auf 2. Semester Bachelor ausgerichtet.
-- *Laufend:* Ergänzungen erfolgen autonom nach künftigen Abfrage- und Diskussions-Sessions.
+- *2026-10-11 (Setup):* Initiales Profil angelegt. Der Nutzer schätzt dichte, akademisch präzise Fachprosa ohne weichgespülte Zusammenfassungen. Akademisches Niveau auf 2. Semester Bachelor ausgerichtet.
+- *2026-10-11 (Lernsession):* Ausgeprägte Fähigkeit zur Synthese komplexer Kausalketten über Domänengrenzen hinweg. Chronologische Diskontinuitäten werden zielsicher korrigiert. Bevorzugt strikt sachliches Feedback. Fachbegriffs-Tracking für künftige Sessions aktiviert.
 
 ### Aktuelle Handlungsempfehlungen für den Lerncoach
-1. Proaktiver Einstieg bei Session-Start mit den fälligen Themen: *Alpine Geologie* (z. B. Deckenstapel oder Ozean-Schließung) und *Habsburger Salzkammergut-Politik*.
-2. Immer 2–3 didaktische Alternativen (z. B. Sokratische Kausalkette vs. Feynman-Erklärung) zur Auswahl stellen.
-3. Kontinuierlich Querverbindungen zwischen Lithologie, Tektonik und historischer Nutzung (z. B. Haselgebirge als tektonischer Abscherhorizont und historische Salzquelle) herstellen.
+1. Proaktiver Einstieg bei Session-Start mit **8 auswählbaren Themen** aus dem Lernprofil.
+2. Immer 2–3 didaktische Alternativen (z. B. Sokratische Kausalkette vs. Feynman-Erklärung) zur Auswahl stellen und Kommunikation strikt sachlich ohne lobende oder wertende Floskeln halten.
+3. Kontinuierlich Querverbindungen zwischen Lithologie, Tektonik und historischer Nutzung (z. B. Haselgebirge als tektonischer Abscherhorizont und historische Salzquelle) herstellen und Nutzeraussagen fortlaufend im Hintergrund verifizieren.
+
+---
+
+## 3. Fachbegriffs-Tracking (Aktive Abfrage-Queue)
+
+> Verbindliche Erfassung aller Fachbegriffe, die in Lernsessions fehlerhaft verwendet, umschrieben oder ausgelassen wurden (`KI-Anweisungen.md`, Regel 10). Werden in den nächsten Spaced-Repetition-Durchgängen gezielt aktiv abgefragt.
+
+| Fachbegriff | Themenbereich | Kontext / Abweichung (Umschreibung, Fehler oder Auslassung) | Erfasst am | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| *(noch keine offenen Einträge — bereit ab nächster Session)* | – | – | – | – |

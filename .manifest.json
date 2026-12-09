@@ -734,10 +734,48 @@
       ],
       "source_type": "video",
       "project": null
+    },
+    "10-Raw/Obsidian in 3 Minutes (Quelle).md": {
+      "content_hash": "sha256:2A791BE8BC504E2D5708E0B37C174A18390A289B587FA143D51B79756A90F033",
+      "last_ingested": "2026-12-08T11:50:00",
+      "pages_produced": [
+        "20-Literature/Obsidian in 3 Minutes.md",
+        "30-Narrative/Obsidian in 3 Minuten – Zwischen lokaler Datenhoheit, Baukasten-Freiheit und strukturellen Grenzen.md",
+        "40-Permanent/Obsidian-Kernkonzept (Markdown, Bidirektionale Backlinks und Graph View).md",
+        "40-Permanent/Obsidian-Stärken, Nachteile und Abgrenzung zu Apple Notes und Notion.md",
+        "40-Permanent/Obsidian-Geschäftsmodell (Kostenlose Nutzung, Sync, Publish und freie Sync-Alternativen).md",
+        "40-Permanent/Obsidian-Baukastenprinzip (Core-Module, Canvas und Customizing-Falle).md",
+        "40-Permanent/Plattformverfügbarkeit und Offline-Architektur von Obsidian.md",
+        "40-Permanent/Obsidian als dateibasierte Schnittstelle ohne Plugin-Zwang.md",
+        "40-Permanent/Executive-Function-Brücke und das Zwei-Wochen-Scheitern von PKM-Systemen.md",
+        "50-MOC/KI-Wissensmanagement und LLM-Wikis.md"
+      ],
+      "source_type": "video",
+      "project": null
+    },
+    "10-Raw/DA1.pdf": {
+      "content_hash": "sha256:EBB1825D808BF225FB7C587E5F217BBCDF0B1E301D9F160547F41B9386C6BF7E",
+      "last_ingested": "2026-12-09T13:45:00",
+      "pages_produced": [
+        "60-PARA/Projects/DA-2026-27_Feynman/Berichte/2026-10-21_Antrag_Feynman.md",
+        "60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman.md"
+      ],
+      "source_type": "pdf",
+      "project": "DA-2026-27_Feynman"
+    },
+    "10-Raw/DA2.pdf": {
+      "content_hash": "sha256:24532C9914683184705516A4DEE1CC4AECB0C2F390D343EE647E14AFD9FF7486",
+      "last_ingested": "2026-12-09T13:45:00",
+      "pages_produced": [
+        "60-PARA/Projects/DA-2026-27_HTLearn/Berichte/2026-10-09_Antrag_HTLearn.md",
+        "60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn.md"
+      ],
+      "source_type": "pdf",
+      "project": "DA-2026-27_HTLearn"
     }
   },
   "stats": {
-    "total_sources_ingested": 44,
-    "total_pages": 244
+    "total_sources_ingested": 47,
+    "total_pages": 253
   }
 }

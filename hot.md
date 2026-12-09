@@ -1,9 +1,13 @@
 ---
 title: Hot Cache
-updated: 2026-12-05 09:15:00
+updated: 2026-12-09 13:45:00
 ---
 ## Recent Activity
 
+- 2026-12-09: ZK-ingest (DA-Routing) — `DA2.pdf` (→ `10-Raw/DA2.{pdf,md}`) als genehmigter ABA-Antrag für `DA-2026-27_HTLearn` eingearbeitet (`2026-10-09_Antrag_HTLearn.md` + `_Uebersicht_HTLearn.md`).
+- 2026-12-09: ZK-ingest (DA-Routing) — `DA1.pdf` (→ `10-Raw/DA1.{pdf,md}`) als genehmigter ABA-Antrag für `DA-2026-27_Feynman` eingearbeitet (`2026-10-21_Antrag_Feynman.md` + `_Uebersicht_Feynman.md`).
+- 2026-12-08: System-Update (`Update.md` → `90-Archive/System-Updates/Update.md`). Lerncoach-Regeln (`KI-Anweisungen.md`), `Lernprofil.md` (Bloom 5 / Fachbegriffs-Tracking) sowie 9 Kalkalpen-/Tauernfenster-/Montanwesen-Notizen aktualisiert.
+- 2026-12-08: ZK-ingest — Ingest von 'Obsidian in 3 Minutes.md' (→ `10-Raw/Obsidian in 3 Minutes (Quelle).md`). 1 Literature-, 1 Narrative-, 5 Permanent-Notes + 2 Updates. Themen: Wikilinks/Backlinks, Offline/Plattformen, Sync/Publish, Customizing-Falle, Blank Screen. 2 SHA-256-Duplikate als `_DELETE_ME_` markiert.
 - 2026-12-05: ZK-ingest — Ingest von 'Der echte Weg zum Second Brain Ohne Programmieren. Vergiss Obsidian.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 7 Permanent-Notes + 4 Updates. Themen: 5-Bausteine-Architektur, qmd-Hybridsuche, Superpowers-Spec, Brain-First-Leiter, 52-Konflikte-Test, 50-%-Token-Benchmark, ChatGPT-UI-Mockups.
 - 2026-12-05: ZK-ingest — Ingest von 'Obsidian + Claude Code So baust du dein zweites Gehirn.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 5 Permanent-Notes + 4 Updates. Themen: Compound-Effekt, 8-Ordner-System, Claudian+Kepano-Skills, Onboarding-`CLAUDE.md`.
 - 2026-12-05: ZK-ingest — Ingest von '18 Tips to Set Up Your Ultimate AI Second Brain for 2027.md' (→ `10-Raw/... (Quelle).md`). 1 Literature-, 1 Narrative-, 6 neue Permanent-Notes + 6 Updates. Themen: 80/20-Brain-Dump, `AGENTS.md` <200 Zeilen, Operator/Optimizer, Team-Rechte, Business-First-Direktive.

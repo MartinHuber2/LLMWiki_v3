@@ -5,23 +5,27 @@ tags:
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
 links:
-  related: ["[[40-Permanent/Alpine Deckentektonik]]", type: part_of}", "[[40-Permanent/Haselgebirge (Oberostalpin)]]", type: rests_on}"]
+  uses:
+    - "[[Haselgebirge (Oberostalpin)]]"
+    - "[[Abscherhorizont]]"
+  related:
+    - "[[Alpine Deckentektonik]]"
+    - "[[Tektonik Bad Aussee]]"
+    - "[[Diapirismus von Salzkörpern]]"
+    - "[[Zentralostalpin]]"
+    - "[[Hauptdolomit]]"
+    - "[[Dachsteinkalk]]"
+    - "[[Wettersteinkalk]]"
 summary: "Nördliche Kalkalpen: oberostalpiner Deckenstapel (Bajuvarikum, Tirolikum, Juvavikum), der auf dem evaporitischen Abscherhorizont des Haselgebirges abglitt."
 tier: supporting
-- "[[40-Permanent/Haselgebirge (Oberostalpin)]]"
-- "[[40-Permanent/Abscherhorizont]]"
-- "[[40-Permanent/Alpine Deckentektonik]]"
-- "[[40-Permanent/Tektonik Bad Aussee]]"
-- "[[40-Permanent/Diapirismus von Salzkörpern]]"
-- "[[40-Permanent/Zentralostalpin]]"
 Rel_AI: 1
 Rel_User:
 provenance:
-  extracted: 0.85
-  inferred: 0.1
+  extracted: 0.75
+  inferred: 0.2
   ambiguous: 0.05
 created: 2026-08-17 19:53:22
-updated: 2026-10-10 21:46:00
+updated: 2026-12-08 11:50:00
 status: auto
 ---
 
@@ -42,12 +46,17 @@ Die Deckenstapelung der Nördlichen Kalkalpen glitt während der kretazisch-pal�
 
 Die bedeutendsten Salzlagerstätten der Nördlichen Kalkalpen liegen im Salzkammergut: Altaussee und Hallstatt (Österreich) sowie Berchtesgaden (Deutschland) (Abs. 1, [[10-Raw/Tektonik Bad Aussee.md|Q1]])[^2] — sie dokumentieren [[40-Permanent/Diapirismus von Salzkörpern|Salzdiapirismus]] und Deformationsgeschichte des Haselgebirges.
 
+## Nor-Paläogeographie, Riff-Barriere & Fazies-Differenzierung (Synthese)
+
+Stratigraphisch und paläogeographisch baut sich der mesozoische Karbonatkomplex der Nördlichen Kalkalpen über zyklische Riff- und Lagunensysteme auf ([[90-Archive/System-Updates/Update.md|Lernsession 2026-10-11]])^[inferred]: Auf das mitteltriadische Riffkarbonat des [[40-Permanent/Wettersteinkalk|Wettersteinkalks]] (Ladinium) folgen in der Oberen Trias (Norium–Rätium) die ausgedehnten Plattformen aus [[40-Permanent/Dachsteinkalk]] und [[40-Permanent/Hauptdolomit]]^[inferred]. Durch die **Barrierewirkung der äußeren Riffgürtel** gegen die offene Tethys entstand dahinter eine klare **Lagunen-Differenzierung** (offen-mariner, korallen- und megalodontenführender Dachsteinkalk vs. landnäherer, hypersalinar geprägter Hauptdolomit), die später in die tektonische Differenzierung von [[Bajuvarikum]], [[Tirolikum]] und [[Juvavikum]] (etwa [[Dachstein-Decke]] und [[Hallstätter Decke]]) einging^[inferred].
+
 ## Kontext
 
 - [[40-Permanent/Alpine Deckentektonik]] — der übergeordnete Deckenbau
 - [[40-Permanent/Haselgebirge (Oberostalpin)]] — das Abschergestein im Liegenden
 - [[40-Permanent/Abscherhorizont]] — das konzeptionelle Fundament
 - [[40-Permanent/Zentralostalpin]] — das unterlagernde ostalpine Grundgebirge
+- [[40-Permanent/Wettersteinkalk]] · [[40-Permanent/Hauptdolomit]] · [[40-Permanent/Dachsteinkalk]] — triassische Riff- und Lagunen-Stockwerke
 
 [^1]: Interdisziplinäre Forschungs- und Strukturanalyse der Geologie, Archäologie, Bergbaugeschichte und Kulturlandschaft des Ausseerlandes
 [^2]: Tectonic significance of structures within the salt deposits Altaussee and Berchtesgaden–Bad Dürrnberg, Northern Calcareous — Austrian Journal of Earth Sciences

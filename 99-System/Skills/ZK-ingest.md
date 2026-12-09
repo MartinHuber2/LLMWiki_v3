@@ -4,7 +4,7 @@ tags:
 - meta/instruction
 - meta/skill
 created: 2026-08-08 00:00:00
-updated: 2026-12-05 09:20:00
+updated: 2026-12-09 12:52:00
 ---
 
 # Skill: ZK-ingest (Zettelkasten Ingestion)
@@ -121,11 +121,26 @@ Alle Quelldateien müssen **nacheinander (sequentiell), d.h. eine nach der ander
    - Passende Zieldateien für `[[Wikilinks]]` finden.
 6. **Q-Nummern-Check bei bestehenden Seiten**: Soll eine Permanent Note mit einer neuen Quelle ergänzt werden → vor dem Schreiben prüfen, welche Q-Nummern bereits belegt sind. Neue Quelle = nächste freie Nummer.
 
-### 1.1 Dateityp-Weiche (Routing: Primärquelle vs. System-Update)
+### 1.1 Dateityp- & Inhalts-Weiche (Routing: Primärquelle vs. System-Update vs. Diplomarbeit)
 
-> **ROUTING-REGEL (Primärquelle vs. System-Update):** Prüfe zuerst das Frontmatter der Datei in der Staging Area. 
-> - Wenn `type: system-update` (oder `learning-session`), handelt es sich NICHT um eine Primärquelle. Führe KEINE Standard-Destillation (20er, 30er, 40er Notizen) durch. Lies stattdessen die in der Datei enthaltenen Anweisungen und führe die geforderten Änderungen an beliebigen Stellen im Vault (Notizen, Lernprofil, Configs, Skripte) direkt aus. Verschiebe die Datei nach erfolgreicher Ausführung nach `90-Archive/System-Updates/`.
-> - Wenn es ein anderer Typ ist (oder kein Frontmatter existiert), fahre mit dem normalen Ingest-Workflow fort.
+> **ROUTING-REGEL (3-Wege-Weiche im Staging-Ordner `10-Raw/Waiting_For_Ingestion/`):** Prüfe vor dem Standard-Ingest sowohl Frontmatter als auch **Inhalt** der neuen Datei:
+> 1. **System-Update (`type: system-update` oder `learning-session`):** Keine Standard-Destillation (`20-`/`30-`/`40-`). Lies die enthaltenen Anweisungen, führe die Änderungen direkt im Vault aus und verschiebe die Datei nach `90-Archive/System-Updates/`.
+> 2. **Inhaltsbasierte Diplomarbeit-Erkennung (ohne zusätzliches Frontmatter):** In Rohdateien ist **kein zusätzliches Frontmatter erforderlich**. Prüfe anhand des **Inhalts**, ob ein konkreter Bezug zu einer betreuten Diplomarbeit vorliegt:
+>    - **HTLearn (`60-PARA/Projects/DA-2026-27_HTLearn/`):** Schülernamen (*Grafenstätter, Eberhardt, Kainz*), Titel/Klasse (*HTLearn, 5BHWII*), Mitbetreuung (*Andrea Reiter*) oder DA-Workflow-Begriffe (*Diplomarbeit, Meilenstein, Besprechung, Schülerbericht, Protokoll*) im Verbund mit Teilthemen/Wirtschaftsanteilen (*Vue.js, Plugin-Schnittstelle, RAG vs. Wiki, Bloom, Produktnutzen/USP, Kostenmodell, Marketingkonzept*).
+>    - **Feynman (`60-PARA/Projects/DA-2026-27_Feynman/`):** Schülernamen (*Camgöz, Bardakci*), Titel (*Feynman - KI-Agent für personalisiertes Lernen, 5BHWII*) oder DA-Workflow-Begriffe (*Diplomarbeit, Meilenstein, Besprechung, Schülerbericht, Protokoll, Entwickler-Logbuch*) im Verbund mit Teilthemen (*Agenten-Memory, Lerntyp-Erkennung/Lerntyp-Test, Schwierigkeitsgradregler, Pausenerkennung, 5-Minuten-Bildschirmsperre, Split-Screen-PDF, Landing Page*).
+>    - *(Reine Fachliteratur oder Videos über RAG, Vue.js oder Bloom ohne Bezug zu den betreuten Diplomarbeiten laufen regulär in den Zettelkasten.)*
+>    - **Ablauf bei erkanntem DA-Bezug:**
+>      1. **Verbindliche Nachfragepflicht (Abschnitt 1.2)** vorab prüfen.
+>      2. Saubere Berichts- bzw. Protokollnotiz unter `60-PARA/Projects/DA-2026-27_<Projekt>/Berichte/` bzw. `Protokolle/` anlegen oder aktualisieren und die zentrale Projektakte (`_Uebersicht_HTLearn.md` bzw. `_Uebersicht_Feynman.md`) samt Meilenstein-/Forderungs-Tabelle und chronologischem Log nachführen. Rohdatei nach `10-Raw/` verschieben sowie `.manifest.json`, `log.md` und `hot.md` aktualisieren. **Vertraulichkeit:** Interne Betreuungs-, Forderungs- und Bewertungsnotizen verbleiben strikt intern unter `60-PARA/Projects/`.
+>      3. **Betreuungs-Impuls ausgeben:** Direkt im Anschluss an den Ingest im Chat einen kompakten Betreuungs-Impuls liefern — Abgleich mit den Meilensteinen, konkrete Vorschläge, welche Nachweise/Leistungen von den Schülern eingefordert werden sollten, sowie Impulse für Ausrichtung und nächste Diskussion.
+> 3. **Reguläre Primärquelle:** Alle übrigen Dateien durchlaufen den normalen Zettelkasten-Ingest (`20-`..`50-`).
+
+### 1.2 Verbindliche Nachfragepflicht bei Unklarheiten im Ingest
+
+Bei **jeder relevanten Unklarheit** während des Ingests muss die KI aktiv und frühzeitig beim Nutzer **nachfragen**, **bevor** endgültige Zuordnungen, Dateien oder Statusänderungen festgeschrieben werden — insbesondere wenn:
+- unklar ist, welcher Diplomarbeit, welchem Teilthema/Wirtschaftsanteil oder welcher Person ein Bericht/Protokoll zuzuordnen ist (bzw. ob ein Dokument überhaupt zur DA-Betreuung oder ins allgemeine Weltwissen gehört),
+- unklar ist, ob ein Meilenstein als *erledigt*, *teilweise erfüllt* oder *verzögert* zu bewerten ist,
+- Widersprüche zwischen einem Schülerbericht/Protokoll und dem bisherigen Stand in `_Uebersicht_*.md` auftreten oder unklar ist, welche Konsequenz bzw. Forderung an die Schüler daraus abgeleitet werden soll.
 
 ### 2. Literature Note erstellen (`20-Literature/`)
 

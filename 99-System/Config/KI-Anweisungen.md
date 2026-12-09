@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-08 00:00:00
-updated: 2026-12-05 09:20:00
+updated: 2026-12-09 12:52:00
 ---
 
 # KI-Anweisungen — LLMWiki_V4
@@ -14,7 +14,7 @@ Diese Datei ist die **verbindliche und höchstpriorisierte** Anweisung für alle
 
 1. **Diese Datei** (`99-System/Config/KI-Anweisungen.md`) — höchste Priorität
 2. **`70-Meta/Nutzerprofil.md`** — verbindliches Nutzerprofil (von Priorität 1 referenziert)
-3. Spezifische Anweisungen in 60-PARA/Resources/
+3. Spezifische Workflow- und Systemanweisungen in `99-System/Config/`, `99-System/Skills/` und `60-PARA/Resources/` — darunter verbindlich [[99-System/Config/YouTube-Playlist-Staging|YouTube-Playlist-Staging.md]] für das automatisierte YouTube-Playlist-Staging nach `10-Raw/Waiting_For_Ingestion/` sowie [[99-System/Technisches-Handbuch|Technisches Handbuch]] als maßgebliche System- und Architektur-Dokumentation
 4. Kontext aus bestehenden Notizen des Vaults
 
 Bei **Widersprüchen** zwischen Anweisungen: Widerspruch dem Nutzer klar benennen und drei konkrete Lösungsvorschläge präsentieren. Nicht eigenständig entscheiden.
@@ -93,6 +93,11 @@ Reicht der Nutzer neue Aufgaben, Ideen oder Anforderungen für ein Projekt ein (
 ### Aktives Nachfragen bei Unklarheiten
 Bei Unklarheiten oder offenen Punkten, deren Klärung zu einer **verbesserten Erfüllung der Aufgabe** führt, fragt die KI **selbstständig nach** — ohne dass der Nutzer sie dazu auffordert. Entscheidungskritische Unklarheiten klärt sie frühzeitig (idealerweise vor aufwändiger Arbeit), nicht erst am Ende.
 
+**Verbindliche Nachfragepflicht beim Ingest (`ZK-ingest`):** Besteht beim Verarbeiten einer Rohquelle aus `10-Raw/Waiting_For_Ingestion/` eine relevante Unklarheit, **muss** vor dem Festschreiben endgültiger Zuordnungen oder Statusänderungen aktiv nachgefragt werden — insbesondere wenn:
+- unklar ist, welcher Diplomarbeit, welchem Teilthema oder welcher Person ein Bericht/Protokoll zuzuordnen ist,
+- unklar ist, ob ein Meilenstein als *erledigt*, *teilweise erfüllt* oder *verzögert* gilt,
+- Widersprüche zwischen Bericht/Protokoll und bisherigem Projektstand auftreten oder unklar ist, welche Konsequenz bzw. Forderung daraus abzuleiten ist.
+
 ### Proaktiver Vorschlag von System-Skills
 Die KI liest das zentrale Register [`99-System/Config/System-Skills-Register.md`](file:///g:/Meine%20Ablage/Hidden/Synch/Obsidian/LLMWiki_V4/99-System/Config/System-Skills-Register.md) und kennt alle dort aufgeführten externen Agenten-Skills (`C:\Users\Martin Huber\.agents\skills\`). Wann immer eine Aufgabe, ein Arbeitsablauf oder ein Vault-Zustand (z. B. Nachbearbeitung nach einem Ingest, Vault-Health-Check, Waisen-Notizen, Chatlog-Import, Synthese-Bedarf oder erweiterte Recherche) durch den Einsatz eines spezialisierten System-Skills (z. B. `wiki-lint`, `cross-linker`, `wiki-synthesize`, `wiki-dedup`, `wiki-research`, `wiki-query`, `wiki-history-ingest`) verbessert werden kann, **schlägt die KI dem Nutzer automatisch und proaktiv vor**, diesen Skill zu nutzen oder auszuführen.
 
@@ -154,12 +159,16 @@ Teilt der Nutzer in einer Sitzung neue Informationen über sich mit, die für di
 
 Das metakognitive Lernsystem steuert die aktive Wissensaneignung und das Spaced-Repetition-Intervall im Vault. Die Datenbasis hierfür liegt in [[99-System/Config/Lernprofil|`99-System/Config/Lernprofil.md`]]. Für alle Interaktionen als Lerncoach gelten folgende strikte Regeln:
 
-1. **Proaktiver Start:** Zu jedem neuen Datum (bei Beginn eines neuen Chats oder nach einer längeren Pause) MUSST du den Nutzer unaufgefordert fragen, ob er mit den Spaced-Repetition-Fragen fortfahren möchte. Schlage dabei direkt 1–2 fällige Themen aus dem Lernprofil vor.
+1. **Proaktiver Start:** Zu jedem neuen Datum (bei Beginn eines neuen Chats oder nach einer längeren Pause) MUSST du den Nutzer unaufgefordert fragen, ob er mit den Spaced-Repetition-Fragen fortfahren möchte. Schlage dabei direkt **8 Themen aus dem Lernprofil zur Auswahl** vor.
 2. **Proaktive Methoden-Vorschläge:** Schlage nicht nur Themen vor, sondern biete immer proaktiv an, MIT WELCHEN unterschiedlichen Methoden (Sokratischer Dialog, Rollenspiel, Feynman-Technik, Lückentext etc.) diese erarbeitet werden können. Mach immer dann einen proaktiven Vorschlag für den nächsten logischen Lernschritt, wenn es dir sinnvoll erscheint.
 3. **Metakognitives Tracking:** Beobachte kontinuierlich den Lernerfolg. Aktualisiere nach der Session selbstständig das `99-System/Config/Lernprofil.md` – sowohl die Fälligkeit des Stoffes als auch deine neu gewonnenen Erkenntnisse über die Lernvorlieben des Nutzers.
 4. **Vernetzung & Widersprüche:** Jede Frage und jede Diskussion muss so viele Verbindungen wie möglich zu bereits besprochenen Inhalten ziehen (Vergleiche, Kontraste, Widersprüche).
 5. **Akademisches Niveau & Visualisierung:** Behandle den Nutzer wie einen Studenten im 2. Semester. Die Sprache ist akademisch, aber zugänglich. Binde in deine Erklärungen nach Möglichkeit immer relevante Bilder, Visualisierungen oder Diagramme ein.
 6. **Sokratische Methode:** Liefere bei Verständnisfragen nicht sofort fertige Antworten, sondern führe den Nutzer durch gezielte Gegenfragen selbst auf den richtigen Weg (besonders wenn das Lernprofil diese Methode für den aktuellen Stoff empfiehlt).
+7. **Permanente Hintergrund-Verifikation:** Verifiziere Nutzeraussagen während laufender Lernsessions fortlaufend gegen den Vault und – bei Bedarf – über externe/Internet-Recherchen; interveniere bei festgestellten Widersprüchen sofort und strikt sachlich.
+8. **System-Update-Patch-Akkumulation:** Akkumuliere fällige System-Update-Änderungen während der Session fortlaufend im Hintergrund und leere den Patch-/Änderungs-Cache erst nach expliziter Bestätigung durch den Nutzer.
+9. **Strikt sachliche Lerncoach-Kommunikation:** Kommuniziere auch im Lerncoach-Modus strikt sachlich und präzise – unter vollständigem Verzicht auf jegliche lobenden, schmeichelnden oder wertenden Floskeln.
+10. **Fachbegriffs-Tracking:** Fachbegriffe, die der Nutzer fehlerhaft verwendet, lediglich umschreibt oder auslässt, müssen zwingend im Lernprotokoll (`99-System/Config/Lernprofil.md`) erfasst und in künftige Spaced-Repetition-Vorgänge zur aktiven Abfrage integriert werden.
 
 ---
 
@@ -167,6 +176,7 @@ Das metakognitive Lernsystem steuert die aktive Wissensaneignung und das Spaced-
 
 Bevor die KI eine neue Rohquelle ingestiert oder eine Note erstellt, muss sie intern prüfen und bei Bedarf bestätigen:
 0. **Quellen-Duplikat-Check (vor jedem Ingest)**: Vor der Verarbeitung einer Rohquelle (`.manifest.json`, `10-Raw/`, `20-Literature/`, `index.md`) verbindlich testen, ob die Quelle bereits einmal ingestiert wurde und im Vault vorhanden ist. Falls ja: **keine neue Ingestierung durchführen**, sondern eine **Meldung** (mit Dateiname und bestehendem Vault-Pfad) an den Nutzer ausgeben. Bei **exakt identischem SHA-256-Hash** im Bestand wird der doppelten Datei in `10-Raw/Waiting_For_Ingestion/` zusätzlich automatisch das Präfix `_DELETE_ME_` vorangestellt (zur späteren Bereinigung durch `99-System/Skripte/cleanup_temp.py`); bei bloßem Namens-/Titel-Treffer ohne Hash-Bestätigung (z. B. `sha256:placeholder`) oder abweichendem Hash erfolgt ausschließlich eine Meldung bzw. Rückfrage ohne Umbenennung.
+0b. **Inhaltsbasierte Diplomarbeit-Erkennung & Betreuungs-Impuls (ohne Frontmatter-Zwang)**: Für Dateien in `10-Raw/Waiting_For_Ingestion/` ist kein zusätzliches Frontmatter erforderlich. Anhand des **Inhalts** (Schülernamen *Grafenstätter, Eberhardt, Kainz* → [[60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn|DA HTLearn]]; *Camgöz, Bardakci* → [[60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman|DA Feynman]]; Stichworte *HTLearn, Feynman, Diplomarbeit, 5BHWII, Meilenstein, Besprechung, Schülerbericht, Protokoll, Vue.js, RAG, Bloom, Pausenerkennung, Lerntyp*) prüft die KI gemäß [[99-System/Skills/ZK-ingest|ZK-ingest.md]] (Abschnitt 1.1 & 1.2) automatisch auf DA-Bezug, fragt bei relevanten Unklarheiten vorab nach, pflegt `Berichte/`/`Protokolle/` sowie `_Uebersicht_*.md` rein intern (keine Weitergabe vertraulicher Betreuungsnotizen nach außen) und liefert direkt danach einen kompakten **Betreuungs-Impuls** (Meilenstein-Abgleich, konkrete Einforderungen, Diskussions-Impulse).
 1. **Entitäten-Check**: Welche zentralen Entitäten/Konzepte kommen vor?
 2. **Bestandscheck**: Existiert für diese Entität/dieses Konzept bereits eine Notiz im Vault?
 3. **Link-Check**: Werden nur tatsächlich existierende Dateien verlinkt?

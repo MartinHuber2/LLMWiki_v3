@@ -5,22 +5,24 @@ tags:
 - geisteswissenschaften/geschichte/sozialgeschichte
 - geowissenschaften/regionen/alpen
 links:
-  related: ["[[40-Permanent/Schladminger Bergbrief]]", type: revolt_against}", "[[40-Permanent/Reichsreform von 1495]]", type: challenged_by}"]
+  derived_from:
+    - "[[Schladminger Bergbrief]]"
+  related:
+    - "[[Reichsreform von 1495]]"
+    - "[[Reichbleischmelzen]]"
+    - "[[Ewiger Landfrieden]]"
+    - "[[Haselgebirge (Oberostalpin)]]"
+    - "[[Auseer Hallamtsordnung]]"
 summary: Bauernkrieg 1525 im Schladminger Ennstal — Priester Franz, Bund/Covenant (Spießritual), 24 Artikel, Peter Klein, Niederbrennen durch Niklas Salm, Gabbrief 1526; Konflikt gegen Froner/Frone des Bergbriefs.
 tier: reference
-- "[[40-Permanent/Schladminger Bergbrief]]"
-- "[[40-Permanent/Reichbleischmelzen]]"
-- "[[30-Narrative/Die montanisches Kapital und der soziale Umsturz – Schladming 1408–1526]]"
-- "[[40-Permanent/Reichsreform von 1495]]"
-- "[[40-Permanent/Ewiger Landfrieden]]"
 Rel_AI: 3
 Rel_User:
 provenance:
-  extracted: 0.92
-  inferred: 0.06
+  extracted: 0.85
+  inferred: 0.13
   ambiguous: 0.02
 created: 2026-08-25 23:32:00
-updated: 2026-08-25 23:52:00
+updated: 2026-12-08 11:50:00
 status: auto
 ---
 
@@ -66,10 +68,15 @@ Die daraufhin angeordnete **Konfiskation aller Berg- und Hüttenwerke** besiegel
 
 Die Zerstörung Schladmings markiert den **Übergang von einer genossenschaftlich geprägten Bergstadt zu einem reviergesteuerten Industriestandort** unter direkter Kontrolle landesfürstlicher Günstlinge und internationaler Kapitalgeber. Zwar erholte sich die Produktion technologisch, doch die **politische und soziale Kraft der Knappen im Ennstal blieb für Generationen gebrochen** (Q6#`## 6. Die Vernichtung Schladmings...`).
 
+## System-Kontrast: Gewerken-Fremdkapital vs. Salzkammergut-Monopol (Synthese)
+
+Im direkten Vergleich zu den salinaren Zentren des [[Haselgebirge (Oberostalpin)|Haselgebirges]] im Salzkammergut ([[Salzbergwerk Altaussee]], [[Hallamt]], [[Auseer Hallamtsordnung]]) zeigt die Schladminger Eskalation von 1525 die strukturelle Krisenanfälligkeit eines durch **Fremdkapital und private Gewerken** geprägten Bergbaureviers ([[90-Archive/System-Updates/Update.md|Lernsession 2026-10-11]])^[inferred]: Im Salzkammergut pufferten staatliche Monopolrente, technologisch simpler **Nassabbau** und landesfürstlich organisierte **Proviantierung** soziale Verwerfungen ab, während in Schladming Zubußen-Druck und Entfremdung zwischen kapitalkräftigen Gewerken und Lohnknappen den Aufstand befeuerten^[inferred]. Erst nach der Vernichtung Schladmings 1525 unterwarf Erzherzog Ferdinand auch das Ennstaler Revier wieder direkter landesfürstlicher Kontrolle^[inferred].
+
 ## System-Bezug
 
 - [[Schladminger Bergbrief|Bergbrief]] — als institutionalisierte Abhängigkeitsbasis, gegen die sich der Aufstand richtete
 - [[Reichsreform von 1495|Reichsreform]] / [[Ewiger Landfrieden]] — als territoriale Ordnung (1495), die das „göttliche Recht" der 24 Artikel herausforderte
 - [[Reichbleischmelzen|Reichbleischmelzen]] — als technischer Prozess, dessen Kapitaldruck den Aufstand auslöste
+- [[Haselgebirge (Oberostalpin)]] / [[Auseer Hallamtsordnung]] — kontrastierendes zentralisiertes Salzkammergut-Montansystem
 
 [^1]: Quelle: [[10-Raw/Episode 6_ Das Recht und der Zorn der Knappen – Schladminger Bergbau und Bauernkrieg 1525.md]] (Q6); &"SAGEN.at - Schladminger Bergbau"

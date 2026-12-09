@@ -6,25 +6,26 @@ tags:
 - geowissenschaften/geologie/tektonik
 - geowissenschaften/regionen/alpen
 links:
-  related: ["\"[[Abscherhorizont]]\", type: role_of}", "\"[[Nördliche Kalkalpen]]\", type: part_of}"]
+  related:
+    - "[[Abscherhorizont]]"
+    - "[[Nördliche Kalkalpen]]"
+    - "[[Diapirismus von Salzkörpern]]"
+    - "[[Deformation und Paläopiezometrie im Steinsalz]]"
+    - "[[Alpine Deckentektonik]]"
+    - "[[Reichenhall-Formation]]"
+    - "[[Tektonik Bad Aussee]]"
+    - "[[Schladminger Bergbrief]]"
+    - "[[Bauernkrieg 1525]]"
 summary: "Haselgebirge-Formation (Oberperm bis Untertrias, ca. 255–251 Mio. Jahre BP): evaporitische tektonische Mélange aus Steinsalz-Matrix und spröden Nebengesteins-Einschlüssen — tektonostratigraphisches Fundament und Abscherhorizont der Nördlichen Kalkalpen; permisches Schwefelisotopen-Signal δ³⁴S +11,6 ‰; wissenschaftlich erstbeschrieben von Leopold von Buch 1802."
 tier: supporting
-- "[[Abscherhorizont]]"
-- "[[Nördliche Kalkalpen]]"
-- "[[Diapirismus von Salzkörpern]]"
-- "[[Deformation und Paläopiezometrie im Steinsalz]]"
-- "[[Alpine Deckentektonik]]"
-- "[[Reichenhall-Formation]]"
-- "[[Tektonik Bad Aussee]]"
-- "[[Podcast 1 bis 3]]"
 Rel_AI: 1
 Rel_User:
 provenance:
-  extracted: 0.85
-  inferred: 0.1
+  extracted: 0.78
+  inferred: 0.17
   ambiguous: 0.05
 created: 2026-08-17 19:53:22
-updated: 2026-08-17 21:15:50
+updated: 2026-12-08 11:50:00
 status: auto
 ---
 
@@ -74,11 +75,16 @@ Das permische Meerwasser-Signal des Haselgebirges liegt bei **δ³⁴S +11,6 ‰
 - **Geochronologie**: die **40Ar/39Ar-Datierung von Polyhalit** löst die mesozoische Evaporitbildung zeitlich auf (Kristallisationsphasen in Trias und Jura, ca. 210–135 Ma) — Rahmen für die spätere Verkarstung und Speleogenese (z. B. [[Schönberg-Höhlensystem]]) (Q4, [[10-Raw/Lernskript Folge 16_ Biogeographie und Natura 2000-Netzwerk im Toten Gebirge.md|Q4]])[^5].
 - **Skalenniveaus der Strukturanalyse** (Steinbergstollen-Aufschlüsse): mikroskalige Halit-Lineationen und Rekristallisationsgefüge als Strain-Indikatoren; **Fasergips-Gänge** als Dokumente von Fluid-Überdruckphasen; mesoskalige Störungszonen mit ausgeprägter tektonischer Segmentierung (Q3)[^4].
 
+## Montanökonomischer Kontrast: Salzkammergut-Nassabbau vs. Schladminger Gewerkenwesen (Synthese)
+
+Geologie und Lagerstättenform des Haselgebirges bedingen ein grundlegend anderes Montansystem als im benachbarten Ennstal ([[90-Archive/System-Updates/Update.md|Lernsession 2026-10-11]])^[inferred]: Während die geringmächtigen silber- und kupferführenden Erzgänge in Schladming ([[Schladminger Bergbrief]]) hohe Wasserhebungs- und [[Reichbleischmelzen]]-Zubußen verlangten und dadurch privates süddeutsches **Fremdkapital über Gewerken** anzogen (mit sozialer Eskalation im [[Bauernkrieg 1525]]), erlaubte das volumenstarke, leicht lösliche Steinsalz-Gemenge des Haselgebirges im Salzkammergut (**[[Salzbergwerk Altaussee]]**, Hallstatt) einen kapitalstabileren **untertägigen Nassabbau (Laugwerk)**^[inferred]. Institutionell steuerte der Landesfürst dieses Monopol direkt über das [[Hallamt]], die [[Auseer Hallamtsordnung]] sowie eine zentralisierte **Proviantierung** und Privilegierung der Salinenbelegschaft^[inferred].
+
 ## Verwandte Konzepte
 
 - [[Abscherhorizont]] — die Décollement-Funktion des Steinsalzes
 - [[Alpine Deckentektonik]] — der übergeordnete Deckenbau
 - [[Meliata-Ozean]] — die ozeanische Schließung zeitgleich zur Überprägung
+- [[Schladminger Bergbrief]] · [[Bauernkrieg 1525]] — kontrastierendes Gewerken-Montanwesen im Ennstal
 
 [^1]: Interdisziplinäre Forschungs- und Strukturanalyse der Geologie, Archäologie, Bergbaugeschichte und Kulturlandschaft des Ausseerlandes
 [^2]: Tectonic significance of structures within the salt deposits Altaussee and Berchtesgaden–Bad Dürrnberg, Northern Calcareous — Austrian Journal of Earth Sciences

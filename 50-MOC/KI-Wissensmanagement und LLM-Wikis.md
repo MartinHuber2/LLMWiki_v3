@@ -9,7 +9,7 @@ links:
     - "[[LLM Wiki in Obsidian Ohne das wird es Datenmüll]]"
     - "[[Vom Datenmüll zum LLM-Wiki – Struktur, Standardisierung und Grenzen KI-gepflegter Wissensbasen]]"
 created: 2026-12-05 08:42:00
-updated: 2026-12-05 09:15:00
+updated: 2026-12-08 11:50:00
 ---
 
 # KI-Wissensmanagement und LLM-Wikis
@@ -38,6 +38,8 @@ updated: 2026-12-05 09:15:00
 - [[Vom leeren Chat zum kumulativen Kontext-Asset – Aufbau und Compound-Effekt mit Obsidian und Claude Code]]
 - [[Der echte Weg zum Second Brain Ohne Programmieren. Vergiss Obsidian]] (Patrick Tlauka / The Node AI)
 - [[Vom 2.000-Notizen-Haarball zum lokalen KI-Second-Brain – Architektur, Hybridsuche, Widerspruchsprüfung und visuelle Spezifikation]]
+- [[Obsidian in 3 Minutes]] (3 Minute Tech)
+- [[Obsidian in 3 Minuten – Zwischen lokaler Datenhoheit, Baukasten-Freiheit und strukturellen Grenzen]]
 
 ---
 
@@ -58,6 +60,7 @@ updated: 2026-12-05 09:15:00
 - [[RAG vs. LLM-Wiki]] (`Rel_AI: 1`)
 - [[Brain-First-Leiter und deterministische Indexierung vor KI-Nutzung]] (`Rel_AI: 1`)
 - [[qmd als lokale Hybridsuche (Stichwort und Bedeutungskarte)]] (`Rel_AI: 1`)
+- [[Obsidian-Kernkonzept (Markdown, Bidirektionale Backlinks und Graph View)]] (`Rel_AI: 1`)
 - [[Open Knowledge Format (OKF)]] (`Rel_AI: 2`)
 - [[CLAUDE.md als Verhaltensschicht für KI-Agenten]] (`Rel_AI: 2`)
 - [[Single Source of Truth für Zahlen und Regeln im Wiki]] (`Rel_AI: 2`)
@@ -69,6 +72,7 @@ updated: 2026-12-05 09:15:00
 - [[Acht-Ordner-Lebenszyklus-Struktur für Obsidian mit Claude Code]] (`Rel_AI: 2`)
 - [[Superpowers-Entwicklungsprozess und Referenz-Trias (Baustein, Muster, Messlatte)]] (`Rel_AI: 2`)
 - [[Widerspruchserkennung ohne Überschreiben im KI-Wiki (52-Konflikte-Test)]] (`Rel_AI: 2`)
+- [[Obsidian-Stärken, Nachteile und Abgrenzung zu Apple Notes und Notion]] (`Rel_AI: 2`)
 - [[Obsidian als dateibasierte Schnittstelle ohne Plugin-Zwang]] (`Rel_AI: 5`)
 - [[Anbieterunabhängigkeit durch lokales Second Brain]] (`Rel_AI: 5`)
 - [[Die drei Säulen eines Obsidian-Backends]] (`Rel_AI: 5`)
@@ -77,6 +81,7 @@ updated: 2026-12-05 09:15:00
 - [[Second-Brain-Optimizer und Health-Score-Wartung]] (`Rel_AI: 5`)
 - [[Visuelle Vault-Ergonomie (AnuPuccin, Style Settings und Graph-Farbgruppen)]] (`Rel_AI: 5`)
 - [[Einstündiger Vier-Schritte-Schnellstart ins lokale Second Brain]] (`Rel_AI: 5`)
+- [[Plattformverfügbarkeit und Offline-Architektur von Obsidian]] (`Rel_AI: 5`)
 
 ## Grenzen, Skalierung & Setup
 
@@ -90,6 +95,7 @@ updated: 2026-12-05 09:15:00
 - [[Cloud-Routines und Team-Sync mit Zugriffskontrolle für Second Brains]] (`Rel_AI: 3`)
 - [[Claudian-Plugin, BRAT und Obsidian Skills (Kepano) für Claude Code]] (`Rel_AI: 3`)
 - [[Fünf-Bausteine-Architektur lokaler KI-Wissenssysteme und Token-Benchmark]] (`Rel_AI: 3`)
+- [[Obsidian-Geschäftsmodell (Kostenlose Nutzung, Sync, Publish und freie Sync-Alternativen)]] (`Rel_AI: 3`)
 - [[Obsidian-Setup für KI-Agenten (Terminal-Plugin und Claude Code)]] (`Rel_AI: 4`)
 - [[6-Schritte-Aufbauplan für ein persönliches KI-Second-Brain]] (`Rel_AI: 4`)
 - [[Custom-Frontends und Action-Dashboards auf Obsidian-Basis]] (`Rel_AI: 4`)
@@ -99,3 +105,4 @@ updated: 2026-12-05 09:15:00
 - [[Referenz-Trennung zwischen Skills und Second-Brain-Kontext]] (`Rel_AI: 4`)
 - [[Drei produktive KI-Workflows im Daily-Betrieb (Weekly Review, Calls, Projektkontext)]] (`Rel_AI: 4`)
 - [[Fähigkeiten-zuerst-Prinzip und UI-Mockup-Workflow (Sieben Lektionen)]] (`Rel_AI: 4`)
+- [[Obsidian-Baukastenprinzip (Core-Module, Canvas und Customizing-Falle)]] (`Rel_AI: 4`)

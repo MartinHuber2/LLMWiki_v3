@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-17 13:23:00
-updated: 2026-12-05 08:40:00
+updated: 2026-12-09 12:52:00
 ---
 
 # Tag-Taxonomie — LLMWiki_V4
@@ -79,6 +79,11 @@ Die folgenden Stamm-Domains bilden die Fachstruktur des Vaults. Neue Sub-Tags we
 * `meta/moc`
 * `meta/clippings`
 * `meta/zettelkasten`
+* `meta/project`
+* `meta/area`
+* `meta/guide`
+* `meta/system`
+* `meta/index`
 
 ---
 
@@ -91,6 +96,7 @@ Wenn die KI beim Ingest eine Rohquelle verarbeitet, gleicht sie deren Kontext mi
 ### Bekannte Nutzer-Tags:
 * `u/general`
 * `u/clippings`
+* `u/diplomarbeit` — Tag für interne Projektakten, Schülerberichte und Betreuungsprotokolle betreuter HTL-Diplomarbeiten unter `60-PARA/Projects/`
 * `BadAussee` — vom Nutzer vorgegebenes Serien-/Regionen-Tag (Groß-/Kleinschreibung vom Nutzer festgelegt, bewusste Ausnahme von Regel 1). Wird auf alle Notizen angewandt, die aus der NotebookLM-Lernskript-Reihe „Interdisziplinäre Analyse des Ausseerlandes" entstanden sind (Stand 2026-08-18: 121 Seiten).
 
 *(Dieses Register wird bei neuen Nutzer-Tags durch die KI kontinuierlich erweitert.)*
