@@ -4,7 +4,7 @@ tags:
   - meta
   - index
 created: 2026-08-08 00:00:00
-updated: 2026-11-25 13:57:00
+updated: 2026-12-09 20:23:00
 ---
 
 # 🏠 LLMWiki_V4 — Cockpit
@@ -16,6 +16,7 @@ updated: 2026-11-25 13:57:00
 ## 🎯 Aktive Projekte & Ausbau-Areas
 
 - **[[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Area: Vault-Ausbau]]** *(laufend)* — Architektur, Dual-Engine-Setup (Antigravity + Gemini), Strukturierung & Workflow-Optimierung (integriert *Zettelkasten Aufbau*)
+- **[[60-PARA/Projects/Berge-3D|Projekt: Berge 3D]]** *(aktiv)* — Lokales 3D-Relief-Studio (`relief_studio`: DGM-Relief-STL, Lithophane-STL & 4-mm-Sperrholz-Lasercut-DXF)
 - *(In Vorbereitung)* **Chrome-Add-on & KI-Programmieren** (`60-PARA/Projects/Chrome-Addon.md`)
 
 ---

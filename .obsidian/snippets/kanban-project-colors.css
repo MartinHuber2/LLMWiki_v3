@@ -1,0 +1,195 @@
+/* ==========================================================================
+   LLMWiki_V4 — Projektfarben für Obsidian Bases Kanban-Board (Tasks.base)
+   Kompatibel mit Desktop (Light & Dark Mode) und Android-Tablet (.is-mobile)
+   ========================================================================== */
+
+:root {
+  --task-color-htlearn: #2563eb;       /* Blau */
+  --task-color-feynman: #7c3aed;       /* Violett */
+  --task-color-vault: #059669;         /* Smaragdgrün */
+  --task-color-unterricht: #d97706;    /* Bernstein/Orange */
+  --task-color-berge3d: #0891b2;       /* Cyan/Petrol */
+  --task-color-allgemein: #64748b;     /* Schiefergrau */
+
+  --task-bg-htlearn: rgba(37, 99, 235, 0.10);
+  --task-bg-feynman: rgba(124, 58, 237, 0.10);
+  --task-bg-vault: rgba(5, 150, 105, 0.10);
+  --task-bg-unterricht: rgba(217, 119, 6, 0.10);
+  --task-bg-berge3d: rgba(8, 145, 178, 0.10);
+  --task-bg-allgemein: rgba(100, 116, 139, 0.10);
+}
+
+.theme-dark {
+  --task-color-htlearn: #60a5fa;
+  --task-color-feynman: #a78bfa;
+  --task-color-vault: #34d399;
+  --task-color-unterricht: #fbbf24;
+  --task-color-berge3d: #22d3ee;
+  --task-color-allgemein: #94a3b8;
+
+  --task-bg-htlearn: rgba(96, 165, 250, 0.14);
+  --task-bg-feynman: rgba(167, 139, 250, 0.14);
+  --task-bg-vault: rgba(52, 211, 153, 0.14);
+  --task-bg-unterricht: rgba(251, 191, 36, 0.14);
+  --task-bg-berge3d: rgba(34, 211, 238, 0.14);
+  --task-bg-allgemein: rgba(148, 163, 184, 0.14);
+}
+
+/* --- Basis-Kartenlayout (Obsidian Bases Cards) --- */
+.bases-cards-item {
+  border-left: 4px solid var(--background-modifier-border);
+  border-radius: 8px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.bases-cards-item:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Projekt-Farbcodierung: HTLearn (Blau) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="HTLearn"]),
+.bases-cards-item:has([data-property*="project"] input[value="HTLearn"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="HTLearn"]) {
+  border-left-color: var(--task-color-htlearn);
+  background-color: var(--task-bg-htlearn);
+}
+
+.bases-cards-item:has([data-property*="project"] [data-value="HTLearn"]) [data-property*="project"],
+.bases-cards-item:has([data-property*="project"] input[value="HTLearn"]) [data-property*="project"],
+.bases-td[data-property*="project"]:has([data-value="HTLearn"]),
+.bases-td[data-property*="project"]:has(input[value="HTLearn"]) {
+  color: var(--task-color-htlearn);
+  font-weight: 600;
+}
+
+/* --- Projekt-Farbcodierung: Feynman (Violett) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="Feynman"]),
+.bases-cards-item:has([data-property*="project"] input[value="Feynman"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="Feynman"]) {
+  border-left-color: var(--task-color-feynman);
+  background-color: var(--task-bg-feynman);
+}
+
+.bases-cards-item:has([data-property*="project"] [data-value="Feynman"]) [data-property*="project"],
+.bases-cards-item:has([data-property*="project"] input[value="Feynman"]) [data-property*="project"],
+.bases-td[data-property*="project"]:has([data-value="Feynman"]),
+.bases-td[data-property*="project"]:has(input[value="Feynman"]) {
+  color: var(--task-color-feynman);
+  font-weight: 600;
+}
+
+/* --- Projekt-Farbcodierung: Vault-Ausbau (Smaragdgrün) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="Vault-Ausbau"]),
+.bases-cards-item:has([data-property*="project"] input[value="Vault-Ausbau"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="Vault-Ausbau"]) {
+  border-left-color: var(--task-color-vault);
+  background-color: var(--task-bg-vault);
+}
+
+.bases-cards-item:has([data-property*="project"] [data-value="Vault-Ausbau"]) [data-property*="project"],
+.bases-cards-item:has([data-property*="project"] input[value="Vault-Ausbau"]) [data-property*="project"],
+.bases-td[data-property*="project"]:has([data-value="Vault-Ausbau"]),
+.bases-td[data-property*="project"]:has(input[value="Vault-Ausbau"]) {
+  color: var(--task-color-vault);
+  font-weight: 600;
+}
+
+/* --- Projekt-Farbcodierung: Unterricht (Bernstein/Orange) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="Unterricht"]),
+.bases-cards-item:has([data-property*="project"] input[value="Unterricht"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="Unterricht"]) {
+  border-left-color: var(--task-color-unterricht);
+  background-color: var(--task-bg-unterricht);
+}
+
+.bases-cards-item:has([data-property*="project"] [data-value="Unterricht"]) [data-property*="project"],
+.bases-cards-item:has([data-property*="project"] input[value="Unterricht"]) [data-property*="project"],
+.bases-td[data-property*="project"]:has([data-value="Unterricht"]),
+.bases-td[data-property*="project"]:has(input[value="Unterricht"]) {
+  color: var(--task-color-unterricht);
+  font-weight: 600;
+}
+
+/* --- Projekt-Farbcodierung: Berge-3D (Cyan/Petrol) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="Berge-3D"]),
+.bases-cards-item:has([data-property*="project"] input[value="Berge-3D"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="Berge-3D"]) {
+  border-left-color: var(--task-color-berge3d);
+  background-color: var(--task-bg-berge3d);
+}
+
+.bases-cards-item:has([data-property*="project"] [data-value="Berge-3D"]) [data-property*="project"],
+.bases-cards-item:has([data-property*="project"] input[value="Berge-3D"]) [data-property*="project"],
+.bases-td[data-property*="project"]:has([data-value="Berge-3D"]),
+.bases-td[data-property*="project"]:has(input[value="Berge-3D"]) {
+  color: var(--task-color-berge3d);
+  font-weight: 600;
+}
+
+/* --- Projekt-Farbcodierung: Allgemein (Schiefergrau) --- */
+.bases-cards-item:has([data-property*="project"] [data-value="Allgemein"]),
+.bases-cards-item:has([data-property*="project"] input[value="Allgemein"]),
+.bases-cards-item:has(.bases-cards-property[data-property*="project"] [title="Allgemein"]) {
+  border-left-color: var(--task-color-allgemein);
+  background-color: var(--task-bg-allgemein);
+}
+
+/* --- Tabellen-Ansicht: Linke Akzentkante pro Projekt --- */
+.bases-tr:has([data-property*="project"] [data-value="HTLearn"]),
+.bases-tr:has([data-property*="project"] input[value="HTLearn"]) {
+  box-shadow: inset 3px 0 0 var(--task-color-htlearn);
+}
+
+.bases-tr:has([data-property*="project"] [data-value="Feynman"]),
+.bases-tr:has([data-property*="project"] input[value="Feynman"]) {
+  box-shadow: inset 3px 0 0 var(--task-color-feynman);
+}
+
+.bases-tr:has([data-property*="project"] [data-value="Vault-Ausbau"]),
+.bases-tr:has([data-property*="project"] input[value="Vault-Ausbau"]) {
+  box-shadow: inset 3px 0 0 var(--task-color-vault);
+}
+
+.bases-tr:has([data-property*="project"] [data-value="Unterricht"]),
+.bases-tr:has([data-property*="project"] input[value="Unterricht"]) {
+  box-shadow: inset 3px 0 0 var(--task-color-unterricht);
+}
+
+.bases-tr:has([data-property*="project"] [data-value="Berge-3D"]),
+.bases-tr:has([data-property*="project"] input[value="Berge-3D"]) {
+  box-shadow: inset 3px 0 0 var(--task-color-berge3d);
+}
+
+/* --- Prioritäts-Badge (hoch) --- */
+.bases-cards-item:has([data-property*="priority"] [data-value="hoch"]) [data-property*="priority"],
+.bases-cards-item:has([data-property*="priority"] input[value="hoch"]) [data-property*="priority"] {
+  color: var(--color-red, #ef4444);
+  font-weight: 700;
+}
+
+/* --- Mobile / Android-Tablet Lesbarkeit --- */
+.is-mobile .bases-cards-item {
+  border-left-width: 5px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.is-mobile .bases-cards-property {
+  padding-top: 2px;
+  padding-bottom: 2px;
+}
+
+@media (max-width: 768px) {
+  .bases-cards-item {
+    border-left-width: 5px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+
+  .bases-cards-property {
+    padding-top: 2px;
+    padding-bottom: 2px;
+  }
+}

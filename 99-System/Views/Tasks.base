@@ -1,0 +1,138 @@
+filters:
+  and:
+    - file.inFolder("60-PARA/Tasks")
+    - note.type == "task"
+
+properties:
+  note.title:
+    displayName: Aufgabe
+  note.project:
+    displayName: Projekt
+  note.status:
+    displayName: Status
+  note.priority:
+    displayName: Priorität
+  note.due:
+    displayName: Fällig
+  note.assignee:
+    displayName: Zuständig
+  note.source_note:
+    displayName: Quelle
+  note.created:
+    displayName: Erstellt
+
+views:
+  - type: cards
+    name: Kanban
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - project
+      - priority
+      - due
+      - assignee
+
+  - type: table
+    name: Offen (Tabelle)
+    filters:
+      and:
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - project
+      - priority
+      - due
+      - assignee
+      - source_note
+
+  - type: cards
+    name: HTLearn
+    filters:
+      and:
+        - 'note.project == "HTLearn"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
+  - type: cards
+    name: Feynman
+    filters:
+      and:
+        - 'note.project == "Feynman"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
+  - type: cards
+    name: Vault-Ausbau
+    filters:
+      and:
+        - 'note.project == "Vault-Ausbau"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
+  - type: cards
+    name: Unterricht
+    filters:
+      and:
+        - 'note.project == "Unterricht"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
+  - type: cards
+    name: Berge-3D
+    filters:
+      and:
+        - 'note.project == "Berge-3D"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
+  - type: table
+    name: Erledigt
+    filters:
+      and:
+        - 'note.status == "Erledigt"'
+    order:
+      - title
+      - project
+      - due
+      - assignee
+      - source_note

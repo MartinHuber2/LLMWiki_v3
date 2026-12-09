@@ -1,7 +1,7 @@
 ---
 type: ai_instruction
 created: 2026-08-08 00:00:00
-updated: 2026-12-09 12:52:00
+updated: 2026-12-09 20:23:00
 ---
 
 # KI-Anweisungen — LLMWiki_V4
@@ -177,6 +177,7 @@ Das metakognitive Lernsystem steuert die aktive Wissensaneignung und das Spaced-
 Bevor die KI eine neue Rohquelle ingestiert oder eine Note erstellt, muss sie intern prüfen und bei Bedarf bestätigen:
 0. **Quellen-Duplikat-Check (vor jedem Ingest)**: Vor der Verarbeitung einer Rohquelle (`.manifest.json`, `10-Raw/`, `20-Literature/`, `index.md`) verbindlich testen, ob die Quelle bereits einmal ingestiert wurde und im Vault vorhanden ist. Falls ja: **keine neue Ingestierung durchführen**, sondern eine **Meldung** (mit Dateiname und bestehendem Vault-Pfad) an den Nutzer ausgeben. Bei **exakt identischem SHA-256-Hash** im Bestand wird der doppelten Datei in `10-Raw/Waiting_For_Ingestion/` zusätzlich automatisch das Präfix `_DELETE_ME_` vorangestellt (zur späteren Bereinigung durch `99-System/Skripte/cleanup_temp.py`); bei bloßem Namens-/Titel-Treffer ohne Hash-Bestätigung (z. B. `sha256:placeholder`) oder abweichendem Hash erfolgt ausschließlich eine Meldung bzw. Rückfrage ohne Umbenennung.
 0b. **Inhaltsbasierte Diplomarbeit-Erkennung & Betreuungs-Impuls (ohne Frontmatter-Zwang)**: Für Dateien in `10-Raw/Waiting_For_Ingestion/` ist kein zusätzliches Frontmatter erforderlich. Anhand des **Inhalts** (Schülernamen *Grafenstätter, Eberhardt, Kainz* → [[60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn|DA HTLearn]]; *Camgöz, Bardakci* → [[60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman|DA Feynman]]; Stichworte *HTLearn, Feynman, Diplomarbeit, 5BHWII, Meilenstein, Besprechung, Schülerbericht, Protokoll, Vue.js, RAG, Bloom, Pausenerkennung, Lerntyp*) prüft die KI gemäß [[99-System/Skills/ZK-ingest|ZK-ingest.md]] (Abschnitt 1.1 & 1.2) automatisch auf DA-Bezug, fragt bei relevanten Unklarheiten vorab nach, pflegt `Berichte/`/`Protokolle/` sowie `_Uebersicht_*.md` rein intern (keine Weitergabe vertraulicher Betreuungsnotizen nach außen) und liefert direkt danach einen kompakten **Betreuungs-Impuls** (Meilenstein-Abgleich, konkrete Einforderungen, Diskussions-Impulse).
+0c. **Aufgaben-Notizen (`type: task`) statt verstreuter Checklisten & KI-Impulse**: Konkrete Arbeitsaufträge, Einforderungspunkte und vereinbarte nächste Schritte aus Besprechungsprotokollen, Schülerberichten, KI-Impulsen und Betreuungs-Checks werden **als eigene `type: task`-Notizen in `60-PARA/Tasks/`** (Vorlage [[99-System/Templates/Template_Task|Template_Task.md]]) angelegt statt als lose `- [ ]`-Checklisten verstreut zu bleiben. Bei Unklarheiten (welches Projekt, welcher Status, welche Person oder welcher Nachweis gemeint ist) gilt weiterhin die **verbindliche Nachfragepflicht** vor der endgültigen Anlage/Zuordnung. Projektakten (`_Uebersicht_HTLearn.md`, `_Uebersicht_Feynman.md`, `Vault-Ausbau.md`) verweisen per gefiltertem Embed auf [[99-System/Views/Tasks.base|Tasks.base]] (`![[99-System/Views/Tasks.base#<Projekt>]]`) statt doppelter statischer Checklisten. Zusätzlich wird [[99-System/Status/KI-Impulse|KI-Impulse.md]] bei jedem **DA-Ingest** sowie beim **wöchentlichen Sonntagabend-Check (20:00 Uhr)** auf den aktuellen Stand gebracht (Meilenstein-Abgleich, fällige Einforderungen, Staging- und Task-Status).
 1. **Entitäten-Check**: Welche zentralen Entitäten/Konzepte kommen vor?
 2. **Bestandscheck**: Existiert für diese Entität/dieses Konzept bereits eine Notiz im Vault?
 3. **Link-Check**: Werden nur tatsächlich existierende Dateien verlinkt?
@@ -198,7 +199,7 @@ Bevor die KI eine neue Rohquelle ingestiert oder eine Note erstellt, muss sie in
 
 ## Frontmatter-Regeln
 
-- **`status`**: Immer `auto` bei KI-Erstellung. `confirmed` und `review` werden **ausschließlich vom Nutzer** vergeben. Ein bestehender `confirmed`- oder `review`-Status darf von der KI **niemals** auf `auto` zurückgesetzt werden
+- **`status`**: Immer `auto` bei KI-Erstellung. `confirmed` und `review` werden **ausschließlich vom Nutzer** vergeben. Ein bestehender `confirmed`- oder `review`-Status darf von der KI **niemals** auf `auto` zurückgesetzt werden. Bei PARA-Steuerungsdateien (`type: project`, `type: area`) wird der operative Projekt-/Area-Lebenszyklus getrennt im eigenen Feld **`project_status`** (`active | paused | completed | archived`) geführt, damit `status` eindeutig dem Review-Status vorbehalten bleibt
 - **Datums- und Zeitformat**: Ausnahmslos `YYYY-MM-DD hh:mm:ss` (z.B. `2026-08-15 14:32:18`). Diese Vorgabe gilt **für alle neuen und aktualisierten Notizen im ganzen Vault** — nicht nur für die aktuelle Quelle oder das aktuelle Gespräch.
 - **`tags`**: Ohne `#`-Zeichen (z.B. `- geowissenschaften/geologie`, nicht `- #geowissenschaften/geologie`). Ausnahmslos Kleinschreibung (`lower-kebab-case`). Ausrichtung an [`70-Meta/Tag-Taxonomie.md`](file:///g:/Meine%20Ablage/Hidden/Synch/Obsidian/LLMWiki_V4/70-Meta/Tag-Taxonomie.md).
   - **Hierarchische Domain-Tags**: Zur systematischen Einordnung des Wissensinhalts (z. B. `- geowissenschaften/geologie/tektonik`). Die KI muss primär bestehende Pfade aus `70-Meta/Tag-Taxonomie.md` verwenden.
@@ -285,6 +286,21 @@ links:
   related: ["[[Zieldatei]]"]
 created: YYYY-MM-DD hh:mm:ss
 updated: YYYY-MM-DD hh:mm:ss
+---
+```
+
+### Task Note (`60-PARA/Tasks/`)
+```yaml
+---
+type: task
+title: ""
+project: "" # HTLearn | Feynman | Vault-Ausbau | Unterricht | Berge-3D | Allgemein (erweiterbar je aktivem Projekt)
+status: "Backlog" # Backlog | In Arbeit | Warten | Erledigt
+priority: "mittel" # niedrig | mittel | hoch
+due: "" # YYYY-MM-DD (optional)
+assignee: "" # optional (z. B. Grafenstätter, Eberhardt, Kainz, Camgöz, Bardakci oder leer)
+source_note: "" # Wikilink auf Ursprungsnotiz, Protokoll oder Projektakte
+created: YYYY-MM-DD
 ---
 ```
 
