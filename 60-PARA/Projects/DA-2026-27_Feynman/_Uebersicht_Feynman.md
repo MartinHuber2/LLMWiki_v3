@@ -15,7 +15,7 @@ links:
   related:
     - "[[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau]]"
 created: 2026-12-09 12:52:00
-updated: 2026-12-09 13:45:00
+updated: 2026-12-09 15:00:00
 ---
 
 # Diplomarbeit Feynman — Interne Betreuungs- & Steuerungsakte
@@ -67,9 +67,11 @@ updated: 2026-12-09 13:45:00
 
 ---
 
-## 4. Offene Betreuungs-Impulse
+## 4. Offene Aufgaben & Betreuungs-Impulse
 
-- *(Stand `2026-12-09` nach Einarbeitung `DA1.pdf`)* 9 von 12 Teil-Meilensteinen lagen zeitlich bis `08.12.2026`. Vor dem nächsten Stichtag `20.12.2026` (Pausensperre & Landing Page) dringend einen konsolidierten Zwischenbericht samt Live-Demo, Git-Stand und beiden Entwickler-Logbüchern (`Camgöz` & `Bardakçi`) einfordern.
+![[99-System/Views/Tasks.base#Feynman]]
+
+- *(Stand `2026-12-09` nach Einarbeitung `DA1.pdf`)* 9 von 12 Teil-Meilensteinen lagen zeitlich bis `08.12.2026`. Vor dem nächsten Stichtag `20.12.2026` (Pausensperre & Landing Page) dringend einen konsolidierten Zwischenbericht samt Live-Demo, Git-Stand und beiden Entwickler-Logbüchern (`Camgöz` & `Bardakçi`) einfordern (als `type: task`-Notizen in `60-PARA/Tasks/` erfasst).
 
 ---
 

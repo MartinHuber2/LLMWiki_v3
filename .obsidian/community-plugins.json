@@ -1,4 +1,6 @@
 [
   "templater-obsidian",
-  "extended-graph"
+  "extended-graph",
+  "dataview",
+  "homepage"
 ]

@@ -1,11 +1,11 @@
 ---
 type: task
-title: "Konkurrenzanalyse für Berge-3D erstellen"
-project: "Berge-3D"
-status: "Backlog"
-priority: "mittel"
-due: ""
-assignee: ""
+title: Konkurrenzanalyse für Berge-3D erstellen
+project: Berge-3D
+status: Backlog
+priority: mittel
+due:
+assignee:
 source_note: "[[60-PARA/Projects/Berge-3D]]"
 created: 2026-12-09
 ---

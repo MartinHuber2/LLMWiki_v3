@@ -11,3 +11,10 @@ Thumbs.db
 
 # Obsidian plugin local state
 .ttxfolder
+
+# Google Drive virtual stubs (not readable by Git on G: mount)
+*.gdoc
+*.gsheet
+*.gslides
+*.gdraw
+*.gform

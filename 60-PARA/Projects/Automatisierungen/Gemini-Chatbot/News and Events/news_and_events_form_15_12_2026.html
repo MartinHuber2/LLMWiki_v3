@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>News &amp; Events — Bewertungsformular (15.12.2026)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; font-size: 13.5px; line-height: 1.45; color: #1a1f24; background: #f5f7f9; padding: 10px; }
+  .wrap { max-width: 960px; margin: 0 auto; background: #fff; border: 1px solid #d6dde5; border-radius: 8px; padding: 12px; }
+  .header-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .header-bar h2 { margin: 0; font-size: 16px; }
+  .badge { font-size: 11.5px; background: #e2e8f0; color: #334155; padding: 2px 8px; border-radius: 999px; }
+  .main-tabs, .sub-tabs, .item-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  button.tab { border: 1px solid #c5d0dc; background: #f0f4f8; color: #1a1f24; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 12.5px; }
+  button.tab.active { background: #1d4ed8; color: #fff; border-color: #1d4ed8; font-weight: 600; }
+  .sub-tabs button.tab.active { background: #0f766e; border-color: #0f766e; }
+  .item-tabs button.tab.active { background: #334155; border-color: #334155; }
+  .card { border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px; margin-bottom: 10px; background: #fafbfd; }
+  .meta { font-size: 12px; color: #475569; margin-bottom: 8px; }
+  .field-row { margin-top: 10px; }
+  .field-label { display: block; font-weight: 600; font-size: 12.5px; margin-bottom: 4px; }
+  .choices { display: flex; flex-wrap: wrap; gap: 10px; }
+  .choices label { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; cursor: pointer; }
+  textarea { width: 100%; min-height: 78px; font-family: inherit; font-size: 12.5px; padding: 6px 8px; border: 1px solid #cbd5e1; border-radius: 6px; resize: vertical; }
+  .export-box { margin-top: 14px; border-top: 2px solid #cbd5e1; padding-top: 10px; }
+  .export-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .export-area { width: 100%; min-height: 130px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; padding: 8px; border: 1px solid #94a3b8; border-radius: 6px; background: #0f172a; color: #e2e8f0; }
+  .copy-btn { background: #1d4ed8; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 12px; }
+  .copy-btn:hover { background: #1e40af; }
+  .bm-list { list-style: none; padding: 0; margin: 4px 0 0 0; font-size: 12.5px; }
+  .bm-list li { padding: 3px 0; border-bottom: 1px solid #e2e8f0; }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+const DATA = {
+  dateLabel: "15.12.2026",
+  news: [
+    {
+      id: "n_wp_1",
+      subCategory: "weltpolitik",
+      shortTabLabel: "G20-Gipfel Miami",
+      title: "G20-Gipfel in Miami: Streit um Putin, Ukraine und Einladungsliste",
+      source: "Weltpolitik / DER SPIEGEL",
+      date: "14.–15.12.2026",
+      url: "https://www.spiegel.de/ausland/",
+      facts: "Beim G20-Treffen in Miami äußerte US-Gastgeber Donald Trump Verständnis für Wladimir Putin und nahm den ukrainischen Präsidenten in die Pflicht; Putin nutzte seinen Videoauftritt für Angriffe gegen Europäer, während Bundeskanzler Friedrich Merz deutliche Worte fand und Wolodymyr Selenskyj erklärte, keine Einladung erhalten zu haben.",
+      assessment: "Die unterschiedlichen Bewertungen der Rolle Russlands und der Ukraine zeigen ein deutliches strategisches Spannungsfeld zwischen den USA, europäischen Partnern und Moskau."
+    },
+    {
+      id: "n_wp_2",
+      subCategory: "weltpolitik",
+      shortTabLabel: "Marokko & Israel",
+      title: "Diplomatie im Nahen Osten: Marokko entsendet erstmals Botschafterin nach Israel",
+      source: "Weltpolitik / DER SPIEGEL",
+      date: "14.12.2026",
+      url: "https://www.spiegel.de/ausland/",
+      facts: "König Mohammed VI. von Marokko ernannte die Diplomatin Zineb Bentahila zur Vertreterin seines Landes in Israel; Israels Regierungschef Gadi Eisenkot bezeichnete den Schritt als historische Entscheidung.",
+      assessment: "Die Ernennung stabilisiert den formellen diplomatischen Kanal zwischen Rabat und Jerusalem trotz anhaltender regionaler Krisen im Nahen Osten."
+    },
+    {
+      id: "n_wi_1",
+      subCategory: "wissenschaft",
+      shortTabLabel: "Fossilbericht 2026 (Fallback)",
+      title: "Fossilbericht 2026: Funktionelle Morphologie und Stammesgeschichte bei Dinosauriern [Fallback-Anzeige]",
+      source: "Paläontologie / Die Weißen Steine",
+      date: "14.–15.12.2026",
+      url: "https://www.dieweissensteine.de/palaeo-news-2026/",
+      facts: "Fachübersichten zur Paläontologieforschung 2026 sowie europäische Initiativen wie Paleo4Alps fassen Studien zur Biomechanik des Gebisses, zur Knochen-/Zahn-Mikrostruktur und zu unterkreidezeitlichen Taxa (u. a. Hadrosauroide aus der Baiyanhua-Formation) zusammen.",
+      assessment: "Mikrostrukturelle Analysen und digitale Bildgebung schärfen funktionelle Hypothesen zu Ernährung und Fortbewegung im großen evolutionären Bild, erfordern aber den Abgleich mit begrenzten Fossilbelegen."
+    },
+    {
+      id: "n_at_1",
+      subCategory: "oesterreich",
+      shortTabLabel: "Erdbeben-Bauvorsorge Tirol",
+      title: "Historische Erdbeben-Bauvorsorge & Klimawandel-Monitoring im Raum Innsbruck/Hall [Fallback-Anzeige]",
+      source: "Österreich / Tirol / Universität Innsbruck & Hall in Tirol",
+      date: "14.–15.12.2026",
+      url: "https://www.uibk.ac.at/de/geographie/igg/programm/",
+      facts: "In Tirol verknüpfen paläoseismische Seesediment-Archive und historische Bauvorschriften (Referenzereignis Erdbeben von 1670 bei Hall/Innsbruck) das langfristige Risikomanagement mit aktuellen alpinen Klimadaten.",
+      assessment: "Die Verbindung aus historischen Bauordnungen und moderner Geodaten-Auswertung bildet die Grundlage für regionale Naturgefahren-Prävention in Österreich."
+    },
+    {
+      id: "n_bs_1",
+      subCategory: "blind-spots-news",
+      shortTabLabel: "Nachruf Raoni Metuktire",
+      title: "Nachruf auf Raoni Metuktire: Tod im Alter von 94 Jahren (Indigene Rechte & Amazonas)",
+      source: "Blind Spot: Indigene Umweltpolitik / DER SPIEGEL",
+      date: "14.12.2026",
+      url: "https://www.spiegel.de/ausland/",
+      facts: "Der indigene Anführer und Umweltaktivist Raoni Metuktire, der sich jahrzehntelang für den Schutz des Amazonas-Regenwalds und die Rechte indigener Gemeinschaften einsetzte, ist im Alter von 94 Jahren gestorben.",
+      assessment: "Perspektivwechsel weg von klassischer Großmacht- und Naturwissenschaftspolitik hin zur Rolle indigener Rechts- und Landnutzungskonflikte für globale Ökosysteme."
+    },
+    {
+      id: "n_bs_2",
+      subCategory: "blind-spots-news",
+      shortTabLabel: "Sachsen-Anhalt & Iran",
+      title: "Regionale Europapolitik & Reformdebatte im Iran: Partnerschaft auf Eis & Appell Chatamis",
+      source: "Blind Spot: Innen- & Regionalpolitik / DER SPIEGEL",
+      date: "14.12.2026",
+      url: "https://www.spiegel.de/ausland/",
+      facts: "Nach der Wahl des AfD-Politikers Ulrich Siegmund in Sachsen-Anhalt legte der Präsident der französischen Region Centre-Val de Loire die seit 2004 bestehende Partnerschaft auf Eis; im Iran forderte Ex-Präsident Mohammed Chatami erneut eine Rückbesinnung auf demokratische Prinzipien.",
+      assessment: "Zeigt die Wechselwirkung zwischen subnationaler europäischer Regionaldiplomatie und autoritären Transformationsdebatten abseits klassischer Gipfeldiplomatie."
+    }
+  ],
+  events: [
+    {
+      id: "e_wg_1",
+      subCategory: "wissenschaft-geschichte",
+      shortTabLabel: "IGG-Vortrag Alpen (15.12.)",
+      title: "IGG-Vortrag: Was historische Photos und High-Tech-Daten über die Folgen des Klimawandels in den Alpen verraten [Fallback-Anzeige]",
+      organizer: "Innsbrucker Geographische Gesellschaft (IGG) / UIBK",
+      startIso: "2026-12-15T19:15:00",
+      dateDisplay: "Heute, Di., 15.12.2026, 19:15 Uhr",
+      location: "HS 7, Universität Innsbruck",
+      url: "https://www.uibk.ac.at/de/geographie/igg/programm/",
+      facts: "Vortrag von Tobias Heckmann (KU Eichstätt-Ingolstadt) zu historischen Fotografien, hochauflösenden Geodaten und Hangprozessen in den Alpen seit 1850.",
+      assessment: "Verbindet alpine Geomorphologie, Klimaforschung und historische Bildarchive direkt am Studienstandort Innsbruck."
+    },
+    {
+      id: "e_wg_2",
+      subCategory: "wissenschaft-geschichte",
+      shortTabLabel: "Schneeschuh Obernberg (15.12.)",
+      title: "Naturkundlich geführte Schneeschuhwanderung in Obernberg [Fallback-Anzeige]",
+      organizer: "TVB Wipptal",
+      startIso: "2026-12-15T09:30:00",
+      dateDisplay: "Heute, Di., 15.12.2026, 09:30 Uhr",
+      location: "Almi’s Berghotel, Obernberg am Brenner (Wipptal)",
+      url: "https://www.wipptal.at/veranstaltungen",
+      facts: "Geführte Wintertour durch das Obernbergtal mit naturkundlichem Schwerpunkt zu alpiner Winterökologie und Geomorphologie.",
+      assessment: "Praxisnahe naturkundliche Geländeführung im Wipptal."
+    },
+    {
+      id: "e_wg_3",
+      subCategory: "wissenschaft-geschichte",
+      shortTabLabel: "Ringvorlesung Museum (16.12.)",
+      title: "Ringvorlesung Museum im Werden: Who Do Museums Listen To?",
+      organizer: "Universität Innsbruck & Tiroler Landesmuseen",
+      startIso: "2026-12-16T17:15:00",
+      dateDisplay: "Morgen, Mi., 16.12.2026, 17:15 Uhr",
+      location: "Universität Innsbruck / Tiroler Landesmuseen, Innsbruck",
+      url: "https://www.uibk.ac.at/de/events/2026/12/museum-im-werden-museumspraxis-und-museologie-10/",
+      facts: "Museologische Ringvorlesung von Universität Innsbruck und Tiroler Landesmuseen zu Sammlungsstrategien und gesellschaftlicher Teilhabe.",
+      assessment: "Zeigt die institutionelle Weiterentwicklung regionaler Sammlungs- und Forschungsarchive."
+    },
+    {
+      id: "e_wg_4",
+      subCategory: "wissenschaft-geschichte",
+      shortTabLabel: "Erdbeben-Ausstellung Innsbruck",
+      title: "Sonderausstellung: Nach den Erdbeben. Innsbruck baut vor [Fallback-Anzeige]",
+      organizer: "Stadtarchiv / Stadtmuseum Innsbruck",
+      startIso: "2026-12-15T10:00:00",
+      dateDisplay: "Laufend bis 26.03.2027",
+      location: "Badgasse 2, Innsbruck",
+      url: "https://www.innsbruck.gv.at/freizeit/kultur/museen-stadtarchiv/stadtmuseum/ausstellungen/nach-den-erdbeben-innsbruck-baut-vor-1",
+      facts: "Historische Stadtansichten (u. a. Folpert van Alten-Allens Vogelschau um 1690) und Dokumente zur seismischen Bauvorsorge in Innsbruck.",
+      assessment: "Verknüpft historische Stadtentwicklung direkt mit der Erdbebengeschichte des Inntals."
+    },
+    {
+      id: "e_bs_1",
+      subCategory: "blind-spots-events",
+      shortTabLabel: "OMG – Maria! (15.12.)",
+      title: "Rundum Weihnacht – Kulturhistorisches Gespräch: OMG – Maria!",
+      organizer: "Tiroler Landesmuseen / Tiroler Volkskunstmuseum",
+      startIso: "2026-12-15T16:30:00",
+      dateDisplay: "Heute, Di., 15.12.2026, 16:30 Uhr",
+      location: "Tiroler Volkskunstmuseum, Universitätsstraße 2, Innsbruck",
+      url: "https://hdb.dibk.at/en/educational-programme/omg-maria",
+      facts: "Kulturhistorisches Gespräch zu historischen Weihnachtsdarstellungen und Bildtraditionen im Tiroler Volkskunstmuseum.",
+      assessment: "Ikonografisch-kulturgeschichtliche Perspektive als Kontrastprogramm zu naturwissenschaftlichen Fachthemen."
+    },
+    {
+      id: "e_bs_2",
+      subCategory: "blind-spots-events",
+      shortTabLabel: "Antrittsvorlesung Herodot (17.12.)",
+      title: "Habilitations-Antrittsvorlesung: Herodot und die Geburt der griechischen Historiographie aus imperialen Wissensordnungen",
+      organizer: "Universität Innsbruck",
+      startIso: "2026-12-17T17:00:00",
+      dateDisplay: "Do., 17.12.2026, 17:00 Uhr",
+      location: "Universität Innsbruck, Innsbruck",
+      url: "https://www.uibk.ac.at/de/events/",
+      facts: "Althistorische Antrittsvorlesung an der UIBK über die Entstehung antiker Geschichtsschreibung im Kontext imperialer Wissenssysteme.",
+      assessment: "Wissenschafts- und wissensgeschichtlicher Blick auf frühe empirische Weltbeschreibung in der Antike."
+    }
+  ]
+};
+
+const NEWS_SUBS = [
+  { id: "weltpolitik", label: "Weltpolitik" },
+  { id: "wissenschaft", label: "Wissenschaft (Großes Bild)" },
+  { id: "oesterreich", label: "Politik Österreich" },
+  { id: "blind-spots-news", label: "Blind Spots / Horizonterweiterung" }
+];
+
+const EVENT_SUBS = [
+  { id: "wissenschaft-geschichte", label: "Wissenschaft, Natur & Geschichte" },
+  { id: "blind-spots-events", label: "Blind Spots / Horizonterweiterung" }
+];
+
+const state = {
+  mainTab: "meldungen",
+  newsSub: "weltpolitik",
+  eventSub: "wissenschaft-geschichte",
+  activeItem: {},
+  items: {},
+  rulesNote: ""
+};
+
+function ensureItemState(id) {
+  if (!state.items[id]) {
+    state.items[id] = { relevance: "", interest: "", difficulty: "", note: "", bookmarks: [], addToCalendar: false };
+  }
+  return state.items[id];
+}
+
+function buildExportText() {
+  const lines = ["[FEEDBACK-EXPORT | " + DATA.dateLabel + "]"];
+  const all = [...DATA.news, ...DATA.events];
+  for (const entry of all) {
+    const s = state.items[entry.id];
+    if (!s) continue;
+    const hasAny = s.relevance || s.interest || s.difficulty || (s.note && s.note.trim()) || (s.bookmarks && s.bookmarks.length) || s.addToCalendar;
+    if (!hasAny) continue;
+    const calPart = entry.startIso ? " | Kalender=" + (s.addToCalendar ? "JA (" + entry.startIso + " | " + (entry.location || "") + " | " + (entry.url || "") + ")" : "NEIN") : "";
+    const bmPart = s.bookmarks.length ? " | Vormerken=" + s.bookmarks.join(",") : "";
+    lines.push("- " + entry.title + ": Rel=" + (s.relevance || "-") + "/5 | Int=" + (s.interest || "-") + "/5 | Anspruch=" + (s.difficulty || "-") + calPart + bmPart + " | Notiz: " + (s.note || "").replace(/
++/g, " ").trim());
+  }
+  if (state.rulesNote && state.rulesNote.trim()) {
+    lines.push("REGELN: " + state.rulesNote.trim());
+  }
+  return lines.join("
+");
+}
+
+function renderBookmarksList() {
+  const all = [...DATA.news, ...DATA.events];
+  const marked = all.filter(entry => {
+    const s = state.items[entry.id];
+    return s && s.bookmarks && s.bookmarks.length > 0;
+  });
+  if (!marked.length) return "<p style='color:#64748b;font-size:12.5px;'>Noch keine Beiträge vorgemerkt.</p>";
+  return "<ul class='bm-list'>" + marked.map(entry => {
+    const s = state.items[entry.id];
+    return "<li><strong>" + entry.title + "</strong> — " + s.bookmarks.join(", ") + "</li>";
+  }).join("") + "</ul>";
+}
+
+function renderCard(item, isEvent) {
+  const s = ensureItemState(item.id);
+  const relHtml = [1,2,3,4,5].map(v => `<label><input type="radio" name="rel_${item.id}" ${s.relevance===String(v)?"checked":""} onchange="upd('${item.id}','relevance','${v}')"> ${v}</label>`).join("");
+  const intHtml = [1,2,3,4,5].map(v => `<label><input type="radio" name="int_${item.id}" ${s.interest===String(v)?"checked":""} onchange="upd('${item.id}','interest','${v}')"> ${v}</label>`).join("");
+  const diffHtml = ["zu niedrig","genau passend","zu hoch"].map(d => `<label><input type="radio" name="diff_${item.id}" ${s.difficulty===d?"checked":""} onchange="upd('${item.id}','difficulty','${d}')"> ${d}</label>`).join("");
+  const bmHtml = [["tiefenanalyse","Tiefere Analyse"],["vergleich-kontrast","Vergleich / Kontrast"],["wiki-notiz","Notiz / Wiki-Übernahme"]].map(([k,lbl]) => `<label><input type="checkbox" ${s.bookmarks.includes(k)?"checked":""} onchange="toggleBm('${item.id}','${k}')"> ${lbl}</label>`).join("");
+  const calHtml = isEvent ? `<div class="field-row"><label><input type="checkbox" ${s.addToCalendar?"checked":""} onchange="upd('${item.id}','addToCalendar',this.checked)"> <strong>Termin (Datum, Uhrzeit, Ort &amp; Link) in meinen Google Kalender übernehmen</strong></label></div>` : "";
+  return `<div class="card">
+    <h3 style="margin:0 0 4px 0;font-size:15px;">${item.title}</h3>
+    <div class="meta">${item.source || item.organizer || ""} · ${item.date || item.dateDisplay || ""} · ${item.location ? item.location + " · " : ""}<a href="${item.url}" target="_blank" rel="noopener noreferrer">Direkter Link</a></div>
+    <p style="margin:6px 0;"><strong>Fakten:</strong> ${item.facts}</p>
+    <p style="margin:6px 0;"><strong>Einschätzung:</strong> ${item.assessment}</p>
+    <div class="field-row"><span class="field-label">Relevanz / Gesamtwert (1–5)</span><div class="choices">${relHtml}</div></div>
+    <div class="field-row"><span class="field-label">Interesse (1–5)</span><div class="choices">${intHtml}</div></div>
+    <div class="field-row"><span class="field-label">Anspruch / Detailgrad</span><div class="choices">${diffHtml}</div></div>
+    ${calHtml}
+    <div class="field-row"><span class="field-label">Kommentar / Notiz (4 Zeilen)</span><textarea rows="4" oninput="upd('${item.id}','note',this.value)">${s.note}</textarea></div>
+    <div class="field-row"><span class="field-label">Vormerken für</span><div class="choices">${bmHtml}</div></div>
+  </div>`;
+}
+
+function render() {
+  const app = document.getElementById("app");
+  const headerHtml = `<div class="header-bar"><h2>News &amp; Events — Bewertungsformular (${DATA.dateLabel})</h2><span class="badge">Inkl. Blind Spots &amp; Fallback</span></div>`;
+  const mainBar = `<div class="main-tabs">${[["meldungen","1. Meldungen"],["veranstaltungen","2. Veranstaltungen"],["regeln","3. Regeln"]].map(([k,lbl]) => `<button class="tab ${state.mainTab===k?"active":""}" onclick="setMain('${k}')">${lbl}</button>`).join("")}</div>`;
+
+  let bodyHtml = "";
+  if (state.mainTab === "meldungen") {
+    const subBar = `<div class="sub-tabs">${NEWS_SUBS.map(sc => `<button class="tab ${state.newsSub===sc.id?"active":""}" onclick="setNewsSub('${sc.id}')">${sc.label}</button>`).join("")}</div>`;
+    const list = DATA.news.filter(n => n.subCategory === state.newsSub);
+    const curId = state.activeItem["news_" + state.newsSub] || (list[0] && list[0].id);
+    const itemBar = `<div class="item-tabs">${list.map(n => `<button class="tab ${curId===n.id?"active":""}" onclick="setItem('news_${state.newsSub}','${n.id}')">${n.shortTabLabel || n.title}</button>`).join("")}</div>`;
+    const current = list.find(n => n.id === curId) || list[0];
+    bodyHtml = subBar + itemBar + (current ? renderCard(current, false) : "<p>Keine Beiträge in diesem Unterreiter.</p>");
+  } else if (state.mainTab === "veranstaltungen") {
+    const subBar = `<div class="sub-tabs">${EVENT_SUBS.map(sc => `<button class="tab ${state.eventSub===sc.id?"active":""}" onclick="setEventSub('${sc.id}')">${sc.label}</button>`).join("")}</div>`;
+    const list = DATA.events.filter(e => e.subCategory === state.eventSub);
+    const curId = state.activeItem["ev_" + state.eventSub] || (list[0] && list[0].id);
+    const itemBar = `<div class="item-tabs">${list.map(e => `<button class="tab ${curId===e.id?"active":""}" onclick="setItem('ev_${state.eventSub}','${e.id}')">${e.shortTabLabel || e.title}</button>`).join("")}</div>`;
+    const current = list.find(e => e.id === curId) || list[0];
+    bodyHtml = subBar + itemBar + (current ? renderCard(current, true) : "<p>Keine Veranstaltungen in diesem Unterreiter.</p>");
+  } else {
+    bodyHtml = `<div class="card"><span class="field-label">Regeln &amp; Filter nachschärfen (4 Zeilen)</span><textarea rows="4" oninput="state.rulesNote=this.value;refreshExport()">${state.rulesNote}</textarea><div class="field-row"><span class="field-label">Vorgemerkte Beiträge</span>${renderBookmarksList()}</div></div>`;
+  }
+
+  const exportHtml = `<div class="export-box"><div class="export-header"><strong>Live-Chat-Export</strong><button class="copy-btn" onclick="copyExport()">Kopieren</button></div><textarea class="export-area" id="exportBox" readonly>${buildExportText()}</textarea></div>`;
+  app.innerHTML = headerHtml + mainBar + bodyHtml + exportHtml;
+}
+
+window.setMain = k => { state.mainTab = k; render(); };
+window.setNewsSub = k => { state.newsSub = k; render(); };
+window.setEventSub = k => { state.eventSub = k; render(); };
+window.setItem = (group, id) => { state.activeItem[group] = id; render(); };
+window.upd = (id, field, val) => { ensureItemState(id)[field] = val; refreshExport(); };
+window.toggleBm = (id, k) => {
+  const bms = ensureItemState(id).bookmarks;
+  const idx = bms.indexOf(k);
+  if (idx >= 0) bms.splice(idx, 1); else bms.push(k);
+  refreshExport();
+};
+window.refreshExport = () => {
+  const el = document.getElementById("exportBox");
+  if (el) el.value = buildExportText();
+};
+window.copyExport = () => {
+  const el = document.getElementById("exportBox");
+  if (el && navigator.clipboard) navigator.clipboard.writeText(el.value);
+};
+render();
+</script>
+</body>
+</html>

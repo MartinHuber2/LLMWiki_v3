@@ -17,7 +17,7 @@ links:
     - "[[LLM-Wiki (Karpathy-Architektur)]]"
     - "[[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau]]"
 created: 2026-12-09 12:52:00
-updated: 2026-12-09 13:45:00
+updated: 2026-12-09 15:00:00
 ---
 
 # Diplomarbeit HTLearn — Interne Betreuungs- & Steuerungsakte
@@ -69,9 +69,11 @@ updated: 2026-12-09 13:45:00
 
 ---
 
-## 4. Offene Betreuungs-Impulse
+## 4. Offene Aufgaben & Betreuungs-Impulse
 
-- *(Stand `2026-12-09` nach Einarbeitung `DA2.pdf`)* Die 6 Meilensteine vom `07.09.2026` und `30.11.2026` liegen vor dem heutigen Datum; bis zum **Prototyp- und Wirtschaftsteil-Stichtag `23.12.2026`** bleiben nur noch 2 Wochen. Umgehend Statusberichte, Usability-Test-Nachweise (`Eberhardt`), Backend-UI-Integration (`Kainz`) und RAG-vs.-Wiki-Ergebnisse (`Grafenstätter`) einfordern sowie Wirtschaftsteile mit Andrea Reiter abstimmen.
+![[99-System/Views/Tasks.base#HTLearn]]
+
+- *(Stand `2026-12-09` nach Einarbeitung `DA2.pdf`)* Die 6 Meilensteine vom `07.09.2026` und `30.11.2026` liegen vor dem heutigen Datum; bis zum **Prototyp- und Wirtschaftsteil-Stichtag `23.12.2026`** bleiben nur noch 2 Wochen. Umgehend Statusberichte, Usability-Test-Nachweise (`Eberhardt`), Backend-UI-Integration (`Kainz`) und RAG-vs.-Wiki-Ergebnisse (`Grafenstätter`) einfordern sowie Wirtschaftsteile mit Andrea Reiter abstimmen (als `type: task`-Notizen in `60-PARA/Tasks/` erfasst).
 
 ---
 

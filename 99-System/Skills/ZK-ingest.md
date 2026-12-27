@@ -4,7 +4,7 @@ tags:
 - meta/instruction
 - meta/skill
 created: 2026-08-08 00:00:00
-updated: 2026-12-09 12:52:00
+updated: 2026-12-09 15:08:00
 ---
 
 # Skill: ZK-ingest (Zettelkasten Ingestion)
@@ -132,7 +132,8 @@ Alle Quelldateien müssen **nacheinander (sequentiell), d.h. eine nach der ander
 >    - **Ablauf bei erkanntem DA-Bezug:**
 >      1. **Verbindliche Nachfragepflicht (Abschnitt 1.2)** vorab prüfen.
 >      2. Saubere Berichts- bzw. Protokollnotiz unter `60-PARA/Projects/DA-2026-27_<Projekt>/Berichte/` bzw. `Protokolle/` anlegen oder aktualisieren und die zentrale Projektakte (`_Uebersicht_HTLearn.md` bzw. `_Uebersicht_Feynman.md`) samt Meilenstein-/Forderungs-Tabelle und chronologischem Log nachführen. Rohdatei nach `10-Raw/` verschieben sowie `.manifest.json`, `log.md` und `hot.md` aktualisieren. **Vertraulichkeit:** Interne Betreuungs-, Forderungs- und Bewertungsnotizen verbleiben strikt intern unter `60-PARA/Projects/`.
->      3. **Betreuungs-Impuls ausgeben:** Direkt im Anschluss an den Ingest im Chat einen kompakten Betreuungs-Impuls liefern — Abgleich mit den Meilensteinen, konkrete Vorschläge, welche Nachweise/Leistungen von den Schülern eingefordert werden sollten, sowie Impulse für Ausrichtung und nächste Diskussion.
+>      3. **Aufgaben-Notizen (`60-PARA/Tasks/`) anlegen statt `- [ ]`-Checklisten:** Alle konkreten Arbeitsaufträge, Einforderungspunkte und vereinbarten nächsten Schritte aus Besprechungsprotokollen, Schülerberichten, KI-Impulsen und Betreuungs-Checks werden als eigene `type: task`-Notizen in `60-PARA/Tasks/` nach [[99-System/Templates/Template_Task|Template_Task.md]] angelegt (mit `project`, `status`, `priority`, `due`, `assignee`, `source_note`, `created`). In den Projektakten (`_Uebersicht_HTLearn.md`, `_Uebersicht_Feynman.md`, `Vault-Ausbau.md`) werden keine doppelten statischen `- [ ]`-Checklisten geführt, sondern gefilterte Embeds aus [[99-System/Views/Tasks.base|Tasks.base]] (`![[99-System/Views/Tasks.base#<Projekt>]]`) genutzt.
+>      4. **Betreuungs-Impuls ausgeben & `KI-Impulse.md` aktualisieren:** Direkt im Anschluss an den Ingest im Chat einen kompakten Betreuungs-Impuls liefern — Abgleich mit den Meilensteinen, konkrete Vorschläge, welche Nachweise/Leistungen von den Schülern eingefordert werden sollten, sowie Impulse für Ausrichtung und nächste Diskussion — und [[99-System/Status/KI-Impulse|99-System/Status/KI-Impulse.md]] direkt auf den neuen Stand bringen (ebenso erfolgt ein wöchentlicher Gesamt-Abgleich beim **Sonntagabend-Check um 20:00 Uhr**).
 > 3. **Reguläre Primärquelle:** Alle übrigen Dateien durchlaufen den normalen Zettelkasten-Ingest (`20-`..`50-`).
 
 ### 1.2 Verbindliche Nachfragepflicht bei Unklarheiten im Ingest
@@ -140,7 +141,8 @@ Alle Quelldateien müssen **nacheinander (sequentiell), d.h. eine nach der ander
 Bei **jeder relevanten Unklarheit** während des Ingests muss die KI aktiv und frühzeitig beim Nutzer **nachfragen**, **bevor** endgültige Zuordnungen, Dateien oder Statusänderungen festgeschrieben werden — insbesondere wenn:
 - unklar ist, welcher Diplomarbeit, welchem Teilthema/Wirtschaftsanteil oder welcher Person ein Bericht/Protokoll zuzuordnen ist (bzw. ob ein Dokument überhaupt zur DA-Betreuung oder ins allgemeine Weltwissen gehört),
 - unklar ist, ob ein Meilenstein als *erledigt*, *teilweise erfüllt* oder *verzögert* zu bewerten ist,
-- Widersprüche zwischen einem Schülerbericht/Protokoll und dem bisherigen Stand in `_Uebersicht_*.md` auftreten oder unklar ist, welche Konsequenz bzw. Forderung an die Schüler daraus abgeleitet werden soll.
+- Widersprüche zwischen einem Schülerbericht/Protokoll und dem bisherigen Stand in `_Uebersicht_*.md` auftreten oder unklar ist, welche Konsequenz bzw. Forderung an die Schüler daraus abgeleitet werden soll,
+- beim Ableiten einer Aufgaben-Notiz (`type: task` in `60-PARA/Tasks/`) unklar ist, welches Projekt, welcher Status, welche zuständige Person (`assignee`) oder welcher konkrete Nachweis gemeint ist.
 
 ### 2. Literature Note erstellen (`20-Literature/`)
 

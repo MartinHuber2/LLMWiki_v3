@@ -4,7 +4,7 @@ tags:
 - meta/instruction
 - meta/index
 created: 2026-08-08 00:00:00
-updated: 2026-12-09 12:52:00
+updated: 2026-12-09 15:08:00
 ---
 
 # 🗺 Index der Maps of Content (MOCs)
@@ -46,12 +46,16 @@ updated: 2026-12-09 12:52:00
 
 ## System-MOCs
 
-- [[Home]] — Zentrales Dashboard
+- [[00-Dashboard|Dashboard]] — Aktives Cockpit (KI-Impulse, Lern- & Entdeckungs-Cockpit, Kanban-Board)
+- [[Home]] — Klassische Startseite (3-Minuten-Wiedereinstieg & Ordner-Übersicht)
+- [[99-System/Status/KI-Impulse|KI-Impulse]] — Laufender Lagebericht (DA-Betreuung, Staging, Aufgaben)
 - [[70-Meta/Vault Guide|Vault Guide]] — Workflow & Dokumentation
 - [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]] — Praxis-Leitfaden für tägliche Workflows & Lernsessions
 - [[99-System/Config/KI-Anweisungen|KI-Anweisungen]] — Verbindliche KI-Regeln
 - [[99-System/Config/YouTube-Playlist-Staging|YouTube-Playlist-Staging]] — Spezifikation für geplantes YouTube-Playlist-Staging
 - [[99-System/Technisches-Handbuch|Technisches Handbuch]] — Architektur-, Skript-, Automatisierungs- & Obsidian-Dokumentation
+- [[99-System/Views/Tasks.base|Kanban-Board (Tasks.base)]] — Projektübergreifendes Aufgaben-Board (`60-PARA/Tasks/`)
+- [[60-PARA/Tasks/README|Aufgaben-Übersicht (60-PARA/Tasks)]] — Schema, Status-Logik & Live-Board für `type: task`-Notizen
 
 - [[50-MOC/podcasts/Warte-Ordner Folgenübersicht|Warte-Ordner Folgenübersicht (Podcasts)]]
 

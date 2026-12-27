@@ -3,7 +3,7 @@ type: meta
 tags:
 - meta/instruction
 created: 2026-08-08 00:00:00
-updated: 2026-12-05 13:05:00
+updated: 2026-12-09 15:15:00
 ---
 
 # Vault Guide — LLMWiki_V4
@@ -14,7 +14,8 @@ Ein **molekularer Zettelkasten** für gemischte Wissensquellen (PDFs, Videos, B�
 
 > **Architektur-Basis & Herkunft**: Die Grundstruktur und das Systemkonzept dieses Vaults basieren auf dem Open-Source-Template [Ar9av/obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) (Obsidian AI Wiki Framework).
 
-> **Weiterführende Handbücher:**
+> **Weiterführende Handbücher & Einstieg:**
+> - **Aktives Cockpit:** [[00-Dashboard|Dashboard]] bündelt [[99-System/Status/KI-Impulse|KI-Impulse]], das Lern- & Entdeckungs-Cockpit ([[99-System/Config/Lernprofil|Lernprofil]] + `40-Permanent/` via `dataviewjs`) sowie das projektübergreifende Kanban-Board ([[99-System/Views/Tasks.base|Tasks.base]]). Über das `Homepage`-Plugin (`separateMobile: false`) öffnet `00-Dashboard.md` beim Start auf Desktop und Android-Tablet automatisch in der Leseansicht.
 > - **Alltag & Workflows:** Das [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]] beschreibt Schritt für Schritt die tägliche Arbeit mit YouTube-Playlists, PDFs, Extended Graph, Lernsessions und Multi-PC-Wechsel (`/handoff` / `/resume`).
 > - **Maschinenraum & Technik:** Das [[99-System/Technisches-Handbuch|Technisches Handbuch]] dokumentiert alle Cloud-Trigger, das Google Apps Script, lokale Python-Skripte in `99-System/Skripte/`, Agenten-Configs und die `.obsidian/`-Einstellungen.
 

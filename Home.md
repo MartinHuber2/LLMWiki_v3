@@ -4,7 +4,7 @@ tags:
   - meta
   - index
 created: 2026-08-08 00:00:00
-updated: 2026-12-09 20:23:00
+updated: 2026-12-19 19:00:00
 ---
 
 # 🏠 LLMWiki_V4 — Cockpit
@@ -17,6 +17,7 @@ updated: 2026-12-09 20:23:00
 
 - **[[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Area: Vault-Ausbau]]** *(laufend)* — Architektur, Dual-Engine-Setup (Antigravity + Gemini), Strukturierung & Workflow-Optimierung (integriert *Zettelkasten Aufbau*)
 - **[[60-PARA/Projects/Berge-3D|Projekt: Berge 3D]]** *(aktiv)* — Lokales 3D-Relief-Studio (`relief_studio`: DGM-Relief-STL, Lithophane-STL & 4-mm-Sperrholz-Lasercut-DXF)
+- **[[60-PARA/Projects/NotebookLM-Podcast-Producer|Projekt: NotebookLM Podcast Producer]]** *(aktiv)* — Lokale Podcast-Produktionspipeline (NotebookLM-Skripte & parallele Audio-Overviews, Google-Drive-Sync, 02:00-Uhr-Nachtlauf) · [[60-PARA/Projects/NotebookLM-Podcast-Producer/NotebookLM-Podcast-Producer_Benutzeranleitung|Benutzeranleitung]] · [[60-PARA/Projects/NotebookLM-Podcast-Producer/NotebookLM-Podcast-Producer_Architektur|Architektur]]
 - *(In Vorbereitung)* **Chrome-Add-on & KI-Programmieren** (`60-PARA/Projects/Chrome-Addon.md`)
 
 ---
@@ -50,11 +51,9 @@ updated: 2026-12-09 20:23:00
 - **Lernpfad im Vault nutzen:** Bei neuen Themen immer mit **`Rel_AI: 1`** (Überblick) starten, danach **`Rel_AI: 2`** (Zusammenhänge) und erst zuletzt **`3–5`** (Vertiefung & Details).
 - **Fortschritt sichern:** Gemini aktualisiert [[99-System/Config/Lernprofil|Lernprofil.md]] nach der Session automatisch.
 
-### 3. Projekt- oder Vault-Ausbau steuern (Single-File-Muster)
-- Jede Area (`60-PARA/Areas/`) und jedes Projekt (`60-PARA/Projects/`) besteht aus **1 Steuerungsdatei** mit 3 Sektionen:
-  1. **Ist-Stand** (verifiziert umgesetzt)
-  2. **Aktive Arbeitsschritte** (aktuell freigegebener Fokus – auch mehrere Teilbereiche parallel)
-  3. **Feature-Backlog** (Zukunftsideen im Blick behalten, nicht ungefragt bauen)
+### 3. Projekt- oder Vault-Ausbau steuern
+- **Areas & kleine Single-File-Projekte:** 1 Steuerungsdatei mit den 3 Sektionen *Ist-Stand*, *Aktive Arbeitsschritte (Scope-Lock)* und *Feature-Backlog*.
+- **Softwareprojekte (Hybrid-3-Dateien-Standard):** `60-PARA/Projects/<Projekt>.md` (KI-Steuerung) + im Unterordner `<Projekt>_Benutzeranleitung.md` (Workflow & Parameter) und `<Projekt>_Architektur.md` (Mermaid-Diagramm, Skripte & Drive-Struktur). Details & Templates: [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]].
 
 ---
 

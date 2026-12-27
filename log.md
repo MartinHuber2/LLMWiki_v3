@@ -95,3 +95,10 @@ Ausgangspunkt: LLM-Wiki angelegt nach https://github.com/Ar9av/obsidian-wiki
 - **Weiche (`ZK-ingest` 1.1):** Inhaltsbasiert zugeordnet zu `60-PARA/Projects/DA-2026-27_HTLearn/` (genehmigter ABA-Antrag, `09.10.2026`).
 - **Quellen archiviert:** `10-Raw/DA2.pdf`, `10-Raw/DA2.md` (`sha256:24532C9914683184...`).
 - **Erstellt / Aktualisiert:** `60-PARA/Projects/DA-2026-27_HTLearn/Berichte/2026-10-09_Antrag_HTLearn.md` (neu), `60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn.md` (aktualisiert: 12 personengenaue Meilensteine & Genehmigungsstatus).
+
+- [2026-12-09 15:00] WIKI_DASHBOARD name="Tasks.base" tool=bases view=cards filter="folder=60-PARA/Tasks AND type=task" tasks_migrated=8
+
+## [2026-12-09 21:10:00] ZK-ingest (System-Update) | Berge-3D Beleuchtung & LED-Optionen
+- **Weiche (`ZK-ingest` 1.1):** 2 `type: system-update`-Pakete sequenziell ausgeführt und nach `90-Archive/System-Updates/` archiviert (`2026-12-09_System-Update_Berge-3D-Beleuchtung.md`, `2026-12-09_System-Update_Berge-3D-LED-Optionen.md`).
+- **Aktualisiert (2 Dateien):** `60-PARA/Projects/Berge-3D.md` (Gehäuseentscheidung: verleimte 4-mm-Box + oben abnehmbares Lithophane-Relief; offener Entscheidungspunkt Beleuchtung inkl. 3×3 Kandidaten), `60-PARA/Tasks/Berge-3D - LED-Quelle recherchieren.md` (Suchkriterien & 9 Kandidaten).
+- **Übersprungen (manuelle Aktion nötig):** `10-Raw/Waiting_For_Ingestion/2026-12-09_System-Update_Berge-3D-Beleuchtung-ohne-Sensor.md.gdoc` (virtuelle Google-Docs-Verknüpfung nicht lokal lesbar; verbleibt im Waiting-Ordner).

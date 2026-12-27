@@ -2,7 +2,7 @@
 type: area
 status: active
 created: 2026-11-25 12:24:34
-updated: 2026-12-09 12:52:00
+updated: 2026-12-09 15:00:00
 tags:
   - meta/area
   - architektur
@@ -68,12 +68,18 @@ tags:
 - **Vertrauliche Projektakten (`60-PARA/Projects/`):** Etabliert für [[60-PARA/Projects/DA-2026-27_HTLearn/_Uebersicht_HTLearn|DA HTLearn]] (`5BHWII`, Abgabe `26.03.2027`) und [[60-PARA/Projects/DA-2026-27_Feynman/_Uebersicht_Feynman|DA Feynman]] (`5BHWII`, Abgabe `02.04.2027`) mit getrennten Unterordnern `Berichte/` und `Protokolle/` sowie Meilenstein-, Forderungs- und Ausrichtungstabellen.
 - **Inhaltsbasiertes Routing, Nachfragepflicht & Betreuungs-Impuls:** Rohdateien in `10-Raw/Waiting_For_Ingestion/` benötigen kein separates DA-Frontmatter; [[99-System/Skills/ZK-ingest|ZK-ingest.md]] (Abschnitte `1.1` & `1.2`) und [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]] erkennen Projektbezüge inhaltsbasiert, erzwingen bei Unklarheiten zu Zuordnung, Meilensteinstatus oder Widersprüchen aktives Nachfragen vor Festschreibung und liefern nach der internen Ablage unmittelbar einen kompakten Betreuungs-Impuls.
 
+### Aufgaben-Notizen (`60-PARA/Tasks/`) & Obsidian-Bases-Kanban
+- **Atomare Aufgaben-Notizen (`type: task`):** Zentraler Aufgabenordner [[60-PARA/Tasks/README|60-PARA/Tasks/]] mit Vorlage [[99-System/Templates/Template_Task|Template_Task.md]] (`project`, `status`, `priority`, `due`, `assignee`, `source_note`, `created`) statt verstreuter `- [ ]`-Checklisten.
+- **Projektübergreifendes Kanban-Board (`99-System/Views/Tasks.base`):** Natives Obsidian-Bases-Board (Core-Plugin `bases: true`) mit Haupt-Kanban nach `status` sowie gefilterten Projektansichten (`HTLearn`, `Feynman`, `Vault-Ausbau`, `Unterricht`, `Erledigt`) für Live-Embeds in Projektakten.
+- **Projektfarben & Graph-Hygiene:** CSS-Snippet `.obsidian/snippets/kanban-project-colors.css` (aktiviert in `.obsidian/appearance.json`, Desktop & Android-Tablet) färbt Karten/Zeilen je Projekt farblich ein; `-path:"60-PARA/Tasks"` ist in `.obsidian/graph.json` sowie den Extended-Graph-States (`Nur Inhalt`, `Inhalt mit Quellen`) als Ausschlussfilter hinterlegt.
+
 ---
 
 ## 2. Aktive Arbeitsschritte (Current Scope)
 
-- [ ] **Teilbereich A – Vault-Bereinigung & Linting (Antigravity):** Läuft aktuell in Antigravity (`wiki-lint` + `wiki-dedup` + Entfernung der `_DELETE_ME_*`- und `(conflict ...)`-Dateien inklusive vorherigem Git-Backup); Workaround/Prüfung für `Operation not permitted` auf dem Google-Drive-Mount einplanen.
-- [ ] **Teilbereich B – Pilotprojekt Google Chrome Add-on:** Konkretisierung des Anwendungsfalls und Anlage der schlanken Projekt-Notiz `60-PARA/Projects/Chrome-Addon.md` nach dem 3-Sektionen-Muster (kombiniert mit dem schrittweisen Erlernen KI-gestützter Programmierprinzipien).
+> *Migration `2026-12-09`:* Die offenen statischen `- [ ]`-Checklisten (Teilbereich A: [[60-PARA/Tasks/Vault-Ausbau - Bereinigung und Linting (Antigravity)|Vault-Bereinigung & Linting]], Teilbereich B: [[60-PARA/Tasks/Vault-Ausbau - Pilotprojekt Google Chrome Add-on konzipieren|Pilotprojekt Google Chrome Add-on]]) wurden als atomare `type: task`-Notizen nach `60-PARA/Tasks/` überführt und werden hier live aus [[99-System/Views/Tasks.base|Tasks.base]] eingeblendet.
+
+![[99-System/Views/Tasks.base#Vault-Ausbau]]
 
 ---
 

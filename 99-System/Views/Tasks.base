@@ -125,6 +125,21 @@ views:
       - due
       - assignee
 
+  - type: cards
+    name: NotebookLM-Podcast-Producer
+    filters:
+      and:
+        - 'note.project == "NotebookLM-Podcast-Producer"'
+        - 'note.status != "Erledigt"'
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - title
+      - priority
+      - due
+      - assignee
+
   - type: table
     name: Erledigt
     filters:

@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "(path:50-MOC OR path:40-Permanent OR path:30-Narrative) -file:/^all_notes/",
+  "search": "(path:50-MOC OR path:40-Permanent OR path:30-Narrative) -file:/^all_notes/ -path:\"60-PARA/Tasks\" -path:99-System/Status/KI-Impulse.md -path:00-Dashboard.md",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,

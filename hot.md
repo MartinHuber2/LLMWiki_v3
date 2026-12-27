@@ -1,9 +1,10 @@
 ---
 title: Hot Cache
-updated: 2026-12-09 13:45:00
+updated: 2026-12-09 21:10:00
 ---
 ## Recent Activity
 
+- 2026-12-09: ZK-ingest (System-Update) — `2026-12-09_System-Update_Berge-3D-Beleuchtung.md` & `2026-12-09_System-Update_Berge-3D-LED-Optionen.md` (→ `90-Archive/System-Updates/`): Gehäuseentscheidung (verleimte 4-mm-Box + oben abnehmbares Lithophane-Relief) und 3×3 LED-Kandidaten in `60-PARA/Projects/Berge-3D.md` sowie `Berge-3D - LED-Quelle recherchieren.md` eingearbeitet. `.gdoc`-Datei blieb mangels lokalem Lesezugriff im Waiting-Ordner.
 - 2026-12-09: ZK-ingest (DA-Routing) — `DA2.pdf` (→ `10-Raw/DA2.{pdf,md}`) als genehmigter ABA-Antrag für `DA-2026-27_HTLearn` eingearbeitet (`2026-10-09_Antrag_HTLearn.md` + `_Uebersicht_HTLearn.md`).
 - 2026-12-09: ZK-ingest (DA-Routing) — `DA1.pdf` (→ `10-Raw/DA1.{pdf,md}`) als genehmigter ABA-Antrag für `DA-2026-27_Feynman` eingearbeitet (`2026-10-21_Antrag_Feynman.md` + `_Uebersicht_Feynman.md`).
 - 2026-12-08: System-Update (`Update.md` → `90-Archive/System-Updates/Update.md`). Lerncoach-Regeln (`KI-Anweisungen.md`), `Lernprofil.md` (Bloom 5 / Fachbegriffs-Tracking) sowie 9 Kalkalpen-/Tauernfenster-/Montanwesen-Notizen aktualisiert.
