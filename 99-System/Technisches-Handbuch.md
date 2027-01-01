@@ -3,12 +3,12 @@ type: meta
 tags:
   - meta/system
 created: 2026-12-05 13:05:00
-updated: 2026-12-05 13:05:00
+updated: 2027-01-01 08:35:00
 ---
 
 # Technisches Handbuch — Systemarchitektur & Maschinenraum (`LLMWiki_V4`)
 
-> **Geltungsbereich:** Technische System-, Skript-, Automatisierungs- und Konfigurationsdokumentation für `99-System/` und `.obsidian/`. Die anwendungsorientierte Alltagsperspektive beschreibt das [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]]; die Grundkonventionen stehen im [[70-Meta/Vault Guide|Vault Guide]], die laufende Ausbau-Historie in [[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Vault-Ausbau]].
+> **Geltungsbereich:** Technische System-, Skript-, Automatisierungs- und Konfigurationsdokumentation für `99-System/` und `.obsidian/`. Die anwendungsorientierte Alltagsperspektive beschreibt das [[70-Meta/Benutzerhandbuch-Workflows|Benutzerhandbuch Workflows]]; den KI-Chat-zu-Antigravity-Steuerungsfluss dokumentieren [[60-PARA/Areas/Vault-Ausbau/KI-Workflow_Architektur|KI-Workflow Architektur]] und [[60-PARA/Areas/Vault-Ausbau/KI-Workflow_Benutzeranleitung|KI-Workflow Benutzeranleitung]]; die Grundkonventionen stehen im [[70-Meta/Vault Guide|Vault Guide]], die laufende Ausbau-Historie in [[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Vault-Ausbau]].
 
 ---
 
@@ -17,12 +17,18 @@ updated: 2026-12-05 13:05:00
 ```mermaid
 flowchart TD
     YT["YouTube-Playlist (unlisted)"] -->|"07:30 Uhr Scheduler"| GEM["Geplanter Gemini-Task\n(YouTube-Playlist-Staging.md)"]
-    GEM -->|"erzeugt Google Doc via Drive"| GD_WAIT["Google Drive Staging\n10-Raw/Waiting_For_Ingestion/"]
-    GAS["Google Apps Script\nconvertGDocsToMarkdown"] -->|"Drive REST-Export (text/markdown)\n+ Encoding-Bereinigung"| GD_WAIT
+    GEM -->|"erzeugt Google Doc via Drive"| GD_WAIT["Wissens-Eingangskanal\n10-Raw/Waiting_For_Ingestion/"]
+    GAS["Google Apps Script\nconvertGDocsToMarkdown\n(nur Wissens-Staging)"] -->|"Drive REST-Export (text/markdown)\n+ Encoding-Bereinigung"| GD_WAIT
 
     WC["Chrome Web Clipper"] -->|"direktes .md-Clipping"| GD_WAIT
     PDF["PDF / Scan / NotebookLM"] -->|"manuell oder Tablet-Gemini"| GD_WAIT
     LC["Gemini Lerncoach\n(llmwiki-lerncoach)"] -->|"Lernstand / Paket"| GD_WAIT
+
+    CHAT["KI-Chat (Gemini / Web-KI)"] -->|"Übergabe-Doc (.gdoc / .md)\nYAML START / END"| AQ["Operationspipeline\n99-System/Agent-Queue/"]
+    AQ -->|"Direkte Aufnahme & YAML-Sanitizing\n(Antigravity, ohne Apps Script)"| TRIAGE{"Modell-Triage\n(Stufe A / B / C)"}
+    TRIAGE -->|"Stufe A / B"| AQ_EXEC["Sequenzielle Vault-Ausführung\n-> log.md & Agent-Queue/Done/"]
+    TRIAGE -->|"Stufe C / Stufe-A-Konflikt"| CQ["99-System/Konsolidierung_Queue.md\n(+ Agent-Queue/Conflict/)"]
+    CQ -->|"Human Approval"| AQ_EXEC
 
     GD_WAIT -->|"Google Drive Sync auf Windows-PC"| ROUTE{"Dateityp-Weiche\n(ZK-ingest 1.1)"}
     ROUTE -->|"type: system-update /\nlearning-session"| EXEC["Direkte Vault-Ausführung\n& Archivierung"]
@@ -38,6 +44,7 @@ flowchart TD
     DISTILL --> REG[".manifest.json, index.md,\nlog.md, hot.md"]
 
     DISTILL --> OBS["Obsidian + Extended Graph\n(.obsidian/graph.json & data.json)"]
+    AQ_EXEC --> OBS
     OBS -->|"PC-Wechsel"| HO["/handoff -> Handoff_Aktuell.md\n/resume auf Ziel-PC"]
 ```
 
@@ -51,17 +58,16 @@ flowchart TD
 - **Halluzinationsschutz:** Ohne abrufbares Transkript darf **keine** Datei angelegt und kein Inhalt aus dem Videotitel rekonstruiert werden; betroffene Videos erscheinen ausschließlich im Abschnitt „Mangels Transkript übersprungene Videos“ des Abschlussberichts.
 - **Chrome-Clipper-Kompatibilitätsformat:** Ausgaben folgen exakt der Chrome-Clipper-Struktur (`title`, `source`, `author`, `published`, `created`, `description`, `tags: ["clippings"]`, Video-Embed, vollständige Beschreibung, `## Transcript`, `### <Kapitel>`, Zeitstempel-Prefix `**M:SS** · <Absatz>`).
 
-### 2.2 Google Apps Script (`convertGDocsToMarkdown`)
-- **Problemstellung:** Die Google-Workspace-/Drive-Anbindung von Gemini legt neue Textausgaben systembedingt als **Google-Docs-Dokumente** statt als reine `.md`-Textdateien ab.
-- **Export-Mechanismus:** Ein zeitgesteuerter Apps-Script-Trigger überwacht den Ordner `10-Raw/Waiting_For_Ingestion/` auf Google-Docs-MimeTypes und ruft über `UrlFetchApp.fetch` den Drive-v3-Export-Endpunkt (`mimeType=text/markdown` mit OAuth-Token via `ScriptApp.getOAuthToken()`) auf, sodass Markdown-Überschriften (`#`, `##`, `###`) und Fettschrift (`**M:SS**`) strukturell erhalten bleiben.
-- **Encoding- & Escape-Bereinigung:** Beim Google-Docs-Markdown-Export entstehende Artefakte werden per RegExp-Nachbearbeitung normalisiert, insbesondere:
-  - UTF-8/Latin-1-Artefakt `Â·` → `·` (wichtig für den Zeitstempel-Trenner `**M:SS** · `)
-  - Überflüssige Backslash-Escapes `\[`, `\]`, `\.`, `\-` → `[`, `]`, `.`, `-` (damit YAML-Listen, Wikilinks `[[...]]` und Aufzählungen sauber bleiben).
-- **Abschluss:** Die erzeugte `.md`-Datei wird im selben Ordner `10-Raw/Waiting_For_Ingestion/` gespeichert und das temporäre Google-Doc bereinigt/archiviert.
+### 2.2 Kanalgrenzen, Google Apps Script (`convertGDocsToMarkdown`) & direkte Antigravity-Aufnahme
+- **Verbindliche Trennung der Eingangskanäle:**
+  - **`10-Raw/Waiting_For_Ingestion/`:** Ausschließlich für **passive, rohe Wissensquellen** (externe Notizen, YouTube-Transkripte, Web-Clippings, PDFs, Recherchematerial). Keine operativen Ausführungsbefehle.
+  - **`99-System/Agent-Queue/`:** Einziger verbindlicher Ablageort (Single Source of Truth, kein paralleler `AgentQ`-Ordner) für **aktive Steuerungsaufträge** (`type: agent-task`), inkl. Unterordner `Done/` und `Conflict/`.
+- **Ablösung des Apps Scripts für Steuerungsaufträge:** Für die `99-System/Agent-Queue/` ist **kein** vorgeschaltetes Google Apps Script mehr erforderlich. Antigravity übernimmt Google-Doc-Übergabeaufträge (`.gdoc`) über [[99-System/Skills/agent-queue|agent-queue.md]] direkt (Export via `gdrive readonly export`), erkennt markierte Blöcke (`--- YAML START ---` / `--- YAML END ---`) nativ und führt vor dem Schreiben ein deterministisches YAML-Sanitizing aus (typografische Quotes → `"`, Gedankenstriche an Listenanfängen → `-`, Bereinigung redundanter Header-Leerzeilen, 2-Space-Einrückung). Details siehe [[60-PARA/Areas/Vault-Ausbau/KI-Workflow_Architektur|KI-Workflow Architektur]].
+- **Verbleibender Einsatzbereich von `convertGDocsToMarkdown` (nur Wissens-Staging):** Lediglich für passive Google-Docs-Wissensquellen in `10-Raw/Waiting_For_Ingestion/` (z. B. tägliches YouTube-Playlist-Staging über die Drive-Anbindung von Gemini) bleibt der optionale Drive-v3-Export (`mimeType=text/markdown` mit OAuth-Token via `ScriptApp.getOAuthToken()`) samt Encoding-/Escape-Bereinigung (`Â·` → `·`, `\[`, `\]`, `\.`, `\-` → `[`, `]`, `.`, `-`) als Komfort-Konverter dokumentiert:
 
 ```javascript
-// Referenz-Platzhalter: Produktiven Apps-Script-Quellcode (`convertGDocsToMarkdown`)
-// hier als exaktes Backup einfügen (Drive-Ordner-ID + Export-URL + Bereinigungs-Regex + Zeit-Trigger).
+// Referenz-Platzhalter (ausschließlich für passives Wissens-Staging in 10-Raw/Waiting_For_Ingestion/):
+// NICHT für Steuerungsaufträge in 99-System/Agent-Queue/ (dort direkte Antigravity-Aufnahme + YAML-Sanitizing).
 function convertGDocsToMarkdown() {
   // 1. Zielordner `10-Raw/Waiting_For_Ingestion/` nach Google Docs durchsuchen
   // 2. REST-Export: UrlFetchApp.fetch(
@@ -85,6 +91,7 @@ Die lokale Skriptausführung erfolgt unter Windows über die virtuelle Umgebung 
 | :--- | :--- | :--- | :--- |
 | `pdf_to_markdown.py` | Extrahiert Text aus digitalen PDFs seitenweise (`## Seite N`) für präzise `Q`-Anker (`#Seite N`); verwaltet das Staging von PDF & Markdown | `python pdf_to_markdown.py <input> [--out PFAD] [--raw-root PFAD] [--archive-pdf] [--finalize]` | **Ein:** PDF in `10-Raw/Waiting_For_Ingestion/`<br>**Aus:** `.md` mit Seiten-Ankern; `--archive-pdf` / `--finalize` verschiebt nach `10-Raw/` |
 | `pdf-ocr.py` | Rendert gescannte PDFs ohne Textebene (Standard `300` DPI) und führt deutsche Tesseract-OCR (`deu.traineddata`) aus (erfordert `pdfplumber`, `pillow`, Tesseract/`TESSDATA_PREFIX`) | `python pdf-ocr.py <input> [--out PFAD] [--dpi 300]` | **Ein:** Gescannte PDF-Datei<br>**Aus:** Durchsuchbare `.md`-Rohdatei (`## Seite N`) |
+| `update_index.py` | Generiert `index.md` im Vault-Root deterministisch & UTF-8-sicher aus allen relevanten Bereichen (`20-Literature/` bis `99-System/` inkl. `60-PARA/`, ohne Sync-Duplikate/Altkopien) | `python update_index.py [--vault PFAD] [--out PFAD] [--check]` | **Ein:** `20-Literature/`..`99-System/`<br>**Aus:** [[index|index.md]] (Vault-Root) |
 | `vault-inventar.py` | Erzeugt das kompakte Gesamtverzeichnis aller Inhalts-, PARA- und Meta-Notizen für NotebookLM | `python vault-inventar.py [--vault PFAD] [--out PFAD]` | **Ein:** `20-Literature/`, `30-Narrative/`, `40-Permanent/`, `50-MOC/`, `60-PARA/`, `70-Meta/`, `Home.md`<br>**Aus:** [[60-PARA/Resources/Vault-Inventar]] |
 | `vault-fulltext.py` | Exportiert den Volltext aller Wissensnotizen (ohne `10-Raw/`, `90-Archive/`, `99-System/`) für NotebookLM-Kontextsessions | `python vault-fulltext.py [--vault PFAD] [--out PFAD]` | **Ein:** `20-Literature/`..`50-MOC/` (plus Kurzinfos `60-PARA/`, `70-Meta/`)<br>**Aus:** `60-PARA/Resources/Vault-Fulltext.md` |
 | `cleanup_temp.py` | Entfernt temporäre Dateien/Ordner mit Präfix `_DELETE_ME_` unter Beachtung einer Cloud-Sync-Schutzfrist (Standard: `5.0` Min.) | `python cleanup_temp.py [--dry-run] [--force] [--min-age MINUTEN]` | **Ein:** Rekursiver Vault-Scan (ohne `.git`, `.venv`)<br>**Aus:** Gelöschte `_DELETE_ME_*`-Objekte |
@@ -120,6 +127,7 @@ Die lokale Skriptausführung erfolgt unter Windows über die virtuelle Umgebung 
 ### 4.2 Skills & Dateityp-Weiche (`99-System/Skills/` & `.opencode/`)
 - **Vault-interne Skills:**
   - [[99-System/Skills/ZK-ingest|ZK-ingest.md]]: Sequenzielle Destillation von `10-Raw/Waiting_For_Ingestion/` mit verpflichtendem Duplikat-Gate vorab (`.manifest.json`, `10-Raw/`, `20-Literature/`, [[index]]). Bei exakt gleichem SHA-256-Hash im `.manifest.json` erhält die Warteschlangen-Datei das Präfix `_DELETE_ME_`; die drei Notiz-Templates erzwingen konsequent das verschachtelte `links:`-Schema.
+  - [[99-System/Skills/agent-queue|agent-queue.md]]: Direkte Aufnahme von `.gdoc`- und `.md`-Aufträgen aus `99-System/Agent-Queue/` inkl. YAML-Sanitizing, 3-Stufen-Triage (A/B/C), `Konsolidierung_Queue.md`, `Done/`-Archivierung und `Conflict/`-Quarantäne.
   - [[99-System/Skills/wiki-cleanup|wiki-cleanup.md]] & [[99-System/Skills/wiki-zip|wiki-zip.md]] (plus Wrapper `.opencode/command/wiki-zip.md`).
 - **Externe System-Skills:** [[99-System/Config/System-Skills-Register|System-Skills-Register.md]] (40 registrierte Agent-Skills unter `C:\Users\Martin Huber\.agents\skills\`, indexiert in `99-System/Config/scratch_skills.json`), u. a. `wiki-lint`, `cross-linker`, `wiki-dedup`, `llm-wiki`, `llmwiki-lerncoach` / Lern-Workflows.
 - **Dateityp-Weiche (`ZK-ingest` Abschnitt 1.1):** Enthält eine Datei im Waiting-Ordner `type: system-update` oder `learning-session`, wird sie **nicht** destilliert, sondern direkt als System-/Lernstands-Auftrag im Vault ausgeführt und nach `90-Archive/System-Updates/` verschoben.
@@ -128,14 +136,14 @@ Die lokale Skriptausführung erfolgt unter Windows über die virtuelle Umgebung 
 - `.opencode/command/handoff.md` (`/handoff`): Sichert den Sitzungszustand in `99-System/Handoff_Aktuell.md` (`type: session-handoff`, `date`, `source_pc`, `status: open`) mit den vier Pflichtsektionen *Ziel & Kontext*, *Bereits erledigt & verifiziert*, *Offene Punkte & nächster unmittelbarer Schritt* und *Wichtige Hinweise / Stolpersteine*.
 - `.opencode/command/resume.md` (`/resume`): Liest auf dem Ziel-PC `99-System/Handoff_Aktuell.md` und [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]], fasst in max. 3 Sätzen zusammen, arbeitet Punkt 3 sofort ab und setzt abschließend `status: done`.
 
-### 4.4 Modell-Triage (`Carbon`, `Neon`, `Argon` & Thinking Effort)
-Entsprechend dem Prompt-Übergabestandard in [[60-PARA/Areas/Vault-Ausbau/Vault-Ausbau|Vault-Ausbau]] werden Modellklasse und Thinking Effort (`Low` / `Medium` / `High`) explizit am Aufgabenprofil ausgerichtet:
+### 4.4 Modell-Triage (`Hydrogen`, `Helium`, `Neon`, `Carbon`, Orchestrator & Denkstufen)
+Entsprechend [[99-System/Config/KI-Anweisungen|KI-Anweisungen.md]] werden Modellklasse, Orchestrator-Modus (`Neon` / `Carbon`) und Denkstufe (`Low` / `Medium` / `High` / `Extra High`) am Aufgabenprofil ausgerichtet (das frühere `Argon` ist entfallen):
 
-| Modellklasse | Thinking Effort | Geeignete Aufgaben im Vault |
+| Modellklasse (Antigravity) | Denkstufe | Geeignete Aufgaben im Vault |
 | :--- | :--- | :--- |
-| **Carbon** | `Low` | Kleinere Textformatierungen, einzelne Tag-/Frontmatter-Korrekturen, einfache Routine-Checks |
-| **Neon** | `Medium` | Standard-Ingests (`/zk-ingest`), Integration einzelner System-Updates, Handbuch- & Dokumentationspflege |
-| **Argon** | `Medium`–`High` | Komplexe Multi-File-Refactorings, Architekturdesign, tiefgehende Vault-Linting-/Synthese-Läufe |
+| **Helium** *(Fallback: Hydrogen)* | `Low`–`Medium` | Rein mechanische Routineaufgaben (Stufe A), `/handoff`, `/resume`, Dateiverschiebungen, JSON-/Syntax-Checks |
+| **Neon** *(Standard; bevorzugt **Orchestrator auf Neon**)* | `Medium`–`High` | Standard-Ingests (`/zk-ingest`), Stufe-B-Patches, kleinere `system-update`-Pakete, Handbuch- & Dokumentationspflege |
+| **Carbon** *(bevorzugt **Orchestrator auf Carbon**)* | `High`–`Extra High` | Komplexe Multi-File-Refactorings, Architekturdesign, verlustfreier `ZK-ingest` langer Quellen, tiefes Debugging & Regelkonflikte |
 
 ---
 
